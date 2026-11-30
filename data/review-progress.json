@@ -1,14 +1,14 @@
 {
   "as_of": "2026-11-30",
-  "remaining_count": 167,
-  "remaining_source_count": 159,
+  "remaining_count": 170,
+  "remaining_source_count": 162,
   "queue": [
     {
       "source": "https://www.date-conference.com/call-for-papers",
       "event_id": "date-2027",
       "reason": "content_changed",
       "message": "deadline seconds: dated rows 23:59:59 vs footer 23:59:00 GMT -12",
-      "content_hash": "a852dda4a175a711a7ce242662eefb111270dc2f3882148350bfe02144f35960",
+      "content_hash": "2c9bf20bd7aa8d8f7df073875c731269026a9ae79566e9a1b42320275e70d514",
       "priority": 0,
       "next_deadline": "2026-11-30",
       "remaining_fields": [
@@ -162,7 +162,7 @@
       "event_id": "icfmce-2027",
       "reason": "content_changed",
       "message": "registration deadline: important-dates 2027-07-11 vs regular-fee window through 2027-09-23",
-      "content_hash": "e922fea89a10a37f544e2e9e2c3d59d0240b6c15df2dc7cac659f0b74bbcf02e",
+      "content_hash": "bfb23288ab450787aa83e04ce1c8f31f06f0b110c60e7cecc99355307d370984",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
@@ -247,7 +247,7 @@
       "event_id": "interpore2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "df77dbd0c7068d79ef8224a09a129f226051123bafadc856b1671ff53e77d3c1",
+      "content_hash": "a321b6d6810f8c6c04a2c6e89ca5a092c3a5d9168875930b578c79a9b25181b9",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
@@ -436,7 +436,7 @@
       "event_id": "modelling-water-across-scales",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "61f7c612477221f9325c9c80571813e46d5b3ea8a4d4620b95485c665f7f3dc2",
+      "content_hash": "e30a4f7bb5c87fc15b3d137225b31196d15ebaa3fb8293f9b2c163f62c671da2",
       "priority": 1,
       "next_deadline": "2026-12-09",
       "remaining_fields": [
@@ -451,7 +451,7 @@
       "event_id": "modelling-water-across-scales",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "438f7641d1d4626b31d75b55807b16f5a58f4dceaf1e988649087274f8ad7254",
+      "content_hash": "1ea2c594305fe391cbf14c634b42f039f29cd96d0abc1edd56c51b0b3bacfa72",
       "priority": 1,
       "next_deadline": "2026-12-09",
       "remaining_fields": [
@@ -469,6 +469,21 @@
       "content_hash": "b8e3e0b58bd45bd385067d2b1d6f9b6f6313570df658d565852049c22f2f2c6d",
       "priority": 1,
       "next_deadline": "2026-12-13",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.chem.iitb.ac.in/ibs2027/program.php",
+      "event_id": "ibs-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "0a589d791ef5aa5410db01c2b5c4e1b0f5dcb9d2cf15e8445595c157ec548c9f",
+      "priority": 1,
+      "next_deadline": "2026-12-15",
       "remaining_fields": [
         "dates",
         "times",
@@ -616,7 +631,7 @@
       "event_id": "chemistry-world-conference-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "02a4b3a756b73fe0e846ec4e61a175c943d79e5c7517a0e751944770292eb82d",
+      "content_hash": "8a0df442606f2e26e72464dda3442a3fdc0dd4999ced2eb848cb707bf1e6cc6f",
       "priority": 1,
       "next_deadline": "2026-12-23",
       "remaining_fields": [
@@ -751,7 +766,7 @@
       "event_id": "advanced-materials-world-congress-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "99a264a61d86990fc7f1675c2118f670fcf982abafe718630038faf5856b7d05",
+      "content_hash": "336d3e98dba3028c511a02e2bb99afa25545cf716c5bbf4f3557b12f2bf5244e",
       "priority": 1,
       "next_deadline": "2026-12-30",
       "remaining_fields": [
@@ -1202,7 +1217,22 @@
       "event_id": "artificial-intelligence-2027-noveltics",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "54e53e6620c8e12abddabf0bdc4f468fd554086adcb04dcfff73178172b04ef6",
+      "content_hash": "0bc7394bf7110bf678c74b1caca70c6e391ccc015b44b621c78250801636154f",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://artificialintelligence.novelticsconferences.com/register",
+      "event_id": "artificial-intelligence-2027-noveltics",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "08f5f6f4c5cc646e443d042f2cf3b1485b758c0c1f7c21ac0a7b7a3e0ca84c19",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1247,7 +1277,7 @@
       "event_id": "biomolecular-dynamics-berlin-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "4effe28dec199cb3d07cb19eb1ed19a6c4e32bc7a6b41025487085b5786fb2f2",
+      "content_hash": "3fb6d3182eae750f41da14c5a179a7d5f2debb8c701510f0a7a4b63fab006933",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1277,7 +1307,7 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "e0727724b2e21b998cef690dacbebf1c7093bcee774dc345991208f48b417ed2",
+      "content_hash": "3687392cd0226b9b0e12bb3b94b9f08bbe529206a074247984e91ea557153c31",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1323,6 +1353,21 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "afaa0984c2f025101fff959e357c08d76f91bc57691f54f7f278399ad249f4d3",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.cecam.org/workshop-details/all-electron-dft-with-fleur-a-hands-on-tutorial-1506",
+      "event_id": "cecam-fleur-school-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "82976c6d9005eae91cd8acaf4a4afc43c08a4ac434163cd18d99913b2ab1c153",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1607,7 +1652,7 @@
       "event_id": "fems-euromat-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "83f316b4f66197290f7377a2fc0a78074699860c02eafd104355ba0f46417261",
+      "content_hash": "9a6dfdcf561ea850826aaf0726b27d7d0f526597332481e073465810d279ec24",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1637,7 +1682,7 @@
       "event_id": "feza2029-11th-conference-of-the-federation-of-european-zeolite-associations",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "1e96aaf64a4b2ace91dc4b0a796e355440358d5e31958f96713994f9a6815603",
+      "content_hash": "05c35efc5336e93b6614175dddc278552ecf22e582badbf425fd59b3115eb7e3",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1847,7 +1892,7 @@
       "event_id": "materials-science-2027-src",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "190579e46f4423511b9daca1387ae78a228467d2e5fe4d6a8f12c4b40d5545e2",
+      "content_hash": "f2d1a49eae33bd08b306817f2ce748698806fdfe093035104891dbd3eede1043",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2012,7 +2057,7 @@
       "event_id": "neurips-2026",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "febf5af69207ef10444d538929cdacf49627f2b638c4e1fbd37ffa5af739dbed",
+      "content_hash": "43858312eb60424193f913ebc514b963ee9e3e44ff87baca81c5d3e9416baa0e",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2087,7 +2132,7 @@
       "event_id": "northern-lights-deep-learning-conference-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "fe2409d6c3cbbcc5ae64dccee3ca1163fc173b21a3ba145ba0dd7eaa46b1fa69",
+      "content_hash": "4512d7f851eee775b4999dbb76cf32ca8e49915c9f2912226df91ec6dc4e8acd",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2102,7 +2147,7 @@
       "event_id": "northern-lights-deep-learning-conference-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "fe2409d6c3cbbcc5ae64dccee3ca1163fc173b21a3ba145ba0dd7eaa46b1fa69",
+      "content_hash": "4512d7f851eee775b4999dbb76cf32ca8e49915c9f2912226df91ec6dc4e8acd",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2475,7 +2520,7 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(158213 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
@@ -2513,77 +2558,12 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
-      "source": "https://github.com/UON-comp-chem/mm2027/blob/main/src/App.jsx",
-      "status": "failed",
-      "reason": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "https://icml.cc/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icml.cc/Conferences/FutureMeetings",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "https://materialscienceconferences.com/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
     },
     {
-      "source": "https://mlsys.org/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://neurips.cc/Conferences/2026/Dates",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://nips.cc/Conferences/2026",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://nips.cc/Conferences/2026/Committees",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://nips.cc/Conferences/2026/InvitedSpeakers",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "https://unibook.upjs.sk/img/cms/2026/PF/pmea-2026.pdf",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://virtual.aistats.org/Conferences/2027/CallForJournalTrack",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://virtual.aistats.org/Conferences/2027/CallForWorkshops",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://virtual.aistats.org/Conferences/2027/Dates",
       "status": "unverifiable",
       "reason": "<urlopen error timed out>"
     },
@@ -2608,19 +2588,14 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
-      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-grs-conference/2027/",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
     },
     {
       "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
@@ -2641,11 +2616,6 @@
       "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.iclr.cc/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
