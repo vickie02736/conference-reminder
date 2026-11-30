@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-29",
-  "remaining_count": 166,
-  "remaining_source_count": 158,
+  "as_of": "2026-11-30",
+  "remaining_count": 167,
+  "remaining_source_count": 159,
   "queue": [
     {
       "source": "https://www.date-conference.com/call-for-papers",
@@ -10,7 +10,7 @@
       "message": "deadline seconds: dated rows 23:59:59 vs footer 23:59:00 GMT -12",
       "content_hash": "a852dda4a175a711a7ce242662eefb111270dc2f3882148350bfe02144f35960",
       "priority": 0,
-      "next_deadline": "2026-11-29",
+      "next_deadline": "2026-11-30",
       "remaining_fields": [
         "dates",
         "times",
@@ -332,6 +332,21 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "1e4eecedb6f83ad6a965e4d638da359d99a5d5ce6d0c417c56186c40a1a0d4b1",
+      "priority": 1,
+      "next_deadline": "2026-11-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.rsc.org/events/find-an-event/rsc-theoretical-chemistry-group-graduate-student-meeting",
+      "event_id": "rsc-theoretical-chemistry-group-graduate-student-meeting",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "925d4422f21b1639519d585443f3d6ca13652cdf7f88bbcc83223130a9187809",
       "priority": 1,
       "next_deadline": "2026-11-30",
       "remaining_fields": [
@@ -717,6 +732,36 @@
       ]
     },
     {
+      "source": "https://www.materialsscienceconference.com/",
+      "event_id": "advanced-materials-world-congress-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "347a85bf9d6b9297a5fd2fb4172eb8ce34da4a822aa642cc2f8d95ee0e683440",
+      "priority": 1,
+      "next_deadline": "2026-12-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.materialsscienceconference.com/registration",
+      "event_id": "advanced-materials-world-congress-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "99a264a61d86990fc7f1675c2118f670fcf982abafe718630038faf5856b7d05",
+      "priority": 1,
+      "next_deadline": "2026-12-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://indico.ictp.it/event/11409",
       "event_id": "23rd-international-workshop-on-computational-physics-and-materials-science-total-energy-and-force-methods",
       "reason": "content_changed",
@@ -751,7 +796,7 @@
       "event_id": "6th-emmc-international-workshop-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "0f428bd8803e7330d0a5118374ab63cce24a1e579274334c3107caf790f759e9",
+      "content_hash": "f2cc2dbb5056f2114d5277aeeedfd54565070d9e040fe66a95eedaa6c83aa01b",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -812,36 +857,6 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "035af14f6de703e66b030b8f5debae62bfb70eb25331a39164f2165f05583d27",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.materialsscienceconference.com/",
-      "event_id": "advanced-materials-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "2eac1558bfa2a0ef882f0b787f2b3395d901cbb1e4a3c4c88f31d8381d88ab1c",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.materialsscienceconference.com/registration",
-      "event_id": "advanced-materials-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "99a264a61d86990fc7f1675c2118f670fcf982abafe718630038faf5856b7d05",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1232,7 +1247,7 @@
       "event_id": "biomolecular-dynamics-berlin-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "d22ca72e74e283f150d89ca6efa17ee0b7a729b1e0ba89c21ca874c953065925",
+      "content_hash": "4effe28dec199cb3d07cb19eb1ed19a6c4e32bc7a6b41025487085b5786fb2f2",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1262,7 +1277,7 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "d81214b3a296410fb19dab95e8010092c740f4062f7cb6aef9be2cb3e2affc0d",
+      "content_hash": "e0727724b2e21b998cef690dacbebf1c7093bcee774dc345991208f48b417ed2",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1592,7 +1607,7 @@
       "event_id": "fems-euromat-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9a6dfdcf561ea850826aaf0726b27d7d0f526597332481e073465810d279ec24",
+      "content_hash": "83f316b4f66197290f7377a2fc0a78074699860c02eafd104355ba0f46417261",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1787,7 +1802,7 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "e9e25cd921127a9e37e4d03a4a7685bf6103e7af24eeb89a8c28c1d7ba3e8a3d",
+      "content_hash": "4e15ed76bacac04aa976040df5c0334dae37c911fe5ddd5c331ba8cfec42577b",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1802,7 +1817,7 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "e9e25cd921127a9e37e4d03a4a7685bf6103e7af24eeb89a8c28c1d7ba3e8a3d",
+      "content_hash": "f7e308d3216c40eb2aed19b54532e23330a67a2d9f752cf6fea8b1d2dba4ac3e",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2460,17 +2475,17 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(15945 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(15940 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
@@ -2498,17 +2513,77 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
+      "source": "https://github.com/UON-comp-chem/mm2027/blob/main/src/App.jsx",
+      "status": "failed",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "https://icml.cc/",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://icml.cc/Conferences/FutureMeetings",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
       "source": "https://materialscienceconferences.com/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
     },
     {
-      "source": "https://sscg.uk/2026-sscg-christmas-meeting",
-      "status": "failed",
-      "reason": "Official source exceeds the 4 MB fetch limit."
+      "source": "https://mlsys.org/",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://mlsys.org/Conferences/2027/CallForResearchPapers",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://neurips.cc/Conferences/2026/Dates",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://nips.cc/Conferences/2026",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://nips.cc/Conferences/2026/Committees",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://nips.cc/Conferences/2026/InvitedSpeakers",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "https://unibook.upjs.sk/img/cms/2026/PF/pmea-2026.pdf",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://virtual.aistats.org/Conferences/2027/CallForJournalTrack",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://virtual.aistats.org/Conferences/2027/CallForPapers",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://virtual.aistats.org/Conferences/2027/CallForWorkshops",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://virtual.aistats.org/Conferences/2027/Dates",
       "status": "unverifiable",
       "reason": "<urlopen error timed out>"
     },
@@ -2531,6 +2606,46 @@
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-grs-conference/2027/",
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.iclr.cc/",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -2571,11 +2686,6 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
-      "status": "unverifiable",
-      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
