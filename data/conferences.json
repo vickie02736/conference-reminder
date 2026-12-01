@@ -4,11 +4,11 @@
     "schema_version": 1,
     "verified_on": "2026-10-27",
     "scope": "AI, AI for Materials, MOF/COF, porous materials, adsorption, computational and molecular-simulation activities worldwide, with priority to the UK and Europe. Activities with closed submissions or registration and past activities specifically retained by the user are included.",
-    "count": 176,
+    "count": 175,
     "watchlist_count": 7,
     "regions": {
       "UK": 33,
-      "Europe": 75,
+      "Europe": 74,
       "Other": 68
     },
     "notes": [
@@ -10496,10 +10496,12 @@
     },
     {
       "id": "aimse2027",
-      "name": "AI MSE 2027",
+      "name": "AIMSE 2027 — 3rd Conference on Artificial Intelligence in Materials Science",
       "tags": [
         "AI for Materials",
-        "Simulation"
+        "Simulation",
+        "Materials Informatics",
+        "Automation"
       ],
       "start": "2027-11-17",
       "end": "2027-11-18",
@@ -10509,7 +10511,7 @@
       "type": "Conference",
       "deadline": "Abstracts (lecture, poster pitch, poster): 12 April 2027. Early-bird rate ends 30 June 2027; standard rate ends 17 October 2027 (late fees afterwards). No cutoff times or time zones published.",
       "status": "Abstract submission open via the DGM Abstract Management System (since 28 October 2026) until 12 April 2027.",
-      "note": "Third DGM conference on AI in materials science and engineering: ML interatomic potentials, generative materials, physics-constrained learning, materials foundation models, high-throughput and autonomous experimentation.",
+      "note": "Third DGM conference on AI in materials science and engineering: ML interatomic potentials, generative materials, physics-constrained learning, materials foundation models, high-throughput and autonomous experimentation. Merged with the former duplicate entry dgm-aimse-2027 (same event, same official site).",
       "sources": [
         "https://dgm.de/aimse/2027/",
         "https://dgm.de/aimse/2027/submission/abstract-submission",
@@ -10518,7 +10520,7 @@
         "https://dgm.de/aimse/2027/about/contact"
       ],
       "url": "https://dgm.de/aimse/2027/",
-      "priority": 2,
+      "priority": 1,
       "verified_on": "2026-11-25",
       "evidence": "",
       "check": {
@@ -17499,173 +17501,6 @@
         "note": "Conference chair and announced plenary/keynote speakers from the official DigiChem27 website; additional confirmations may follow.",
         "sources": [
           "https://digichem27.au/"
-        ]
-      }
-    },
-    {
-      "id": "dgm-aimse-2027",
-      "name": "AIMSE 2027 — 3rd Conference on Artificial Intelligence in Materials Science",
-      "tags": [
-        "AI for Materials",
-        "Materials Informatics",
-        "Simulation",
-        "Automation"
-      ],
-      "start": "2027-11-17",
-      "end": "2027-11-18",
-      "date": "2027-11-17 — 2027-11-18",
-      "location": "Aalen, Germany — Digital Innovation Space, Hochschule Aalen / online",
-      "region": "Europe",
-      "type": "Conference",
-      "deadline": "Abstracts: 12 April 2027 (no time or time zone published). Registration dates have not yet been published.",
-      "status": "Call for papers open (abstracts due 12 April 2027); registration details pending.",
-      "note": "German Materials Society conference focused on machine-learning interatomic potentials, generative and graph models, materials discovery, active learning and automated experimentation.",
-      "sources": [
-        "https://dgm.de/aimse/2027",
-        "https://dgm.de/aimse/2027/",
-        "https://dgm.de/aimse/2027/about/committee",
-        "https://dgm.de/aimse/2027/about/contact"
-      ],
-      "url": "https://dgm.de/aimse/2027",
-      "priority": 1,
-      "verified_on": "2026-11-25",
-      "evidence": "The official DGM page confirms 17–18 November 2027 in Aalen and online and lists the AI-for-materials research themes.",
-      "check": {
-        "status": "checked",
-        "last_checked_at": "2026-12-01T02:10:34Z",
-        "last_verified_at": "2026-11-25T12:30:00Z",
-        "message": null
-      },
-      "milestones": [
-        {
-          "kind": "conference_start",
-          "label": "Conference starts",
-          "date": "2027-11-17",
-          "time": null,
-          "timezone": null,
-          "id": "dgm-aimse-2027:conference_start",
-          "version": 1,
-          "source": "https://dgm.de/aimse/2027",
-          "precision": "date",
-          "status": "verified",
-          "evidence": "Official DGM page lists 17 November 2027."
-        },
-        {
-          "kind": "conference_end",
-          "label": "Conference ends",
-          "date": "2027-11-18",
-          "time": null,
-          "timezone": null,
-          "id": "dgm-aimse-2027:conference_end",
-          "version": 1,
-          "source": "https://dgm.de/aimse/2027",
-          "precision": "date",
-          "status": "verified",
-          "evidence": "Official DGM page lists 18 November 2027."
-        },
-        {
-          "kind": "abstract",
-          "label": "Abstracts",
-          "date": "2027-04-12",
-          "time": null,
-          "timezone": null,
-          "id": "dgm-aimse-2027:abstract",
-          "version": 4,
-          "source": "https://dgm.de/aimse/2027",
-          "precision": "date",
-          "status": "verified",
-          "evidence": "No submission deadline is published on the official page."
-        },
-        {
-          "kind": "registration",
-          "label": "Registration",
-          "date": null,
-          "time": null,
-          "timezone": null,
-          "id": "dgm-aimse-2027:registration",
-          "version": 1,
-          "source": "https://dgm.de/aimse/2027",
-          "precision": "unknown",
-          "status": "unknown",
-          "evidence": "Registration details are not yet published on the official page.",
-          "availability": "not_published",
-          "availability_checked_on": "2026-11-23"
-        }
-      ],
-      "people": {
-        "organizers": [
-          {
-            "name": "Deutsche Gesellschaft für Materialkunde e.V. (DGM / German Society for Materials Science)",
-            "role": "Organising society",
-            "source": "https://dgm.de/aimse/2027/about/contact"
-          },
-          {
-            "name": "Thorsten Weber",
-            "role": "Conference office",
-            "source": "https://dgm.de/aimse/2027/about/contact",
-            "affiliation": "DGM"
-          },
-          {
-            "name": "Petra von der Bey",
-            "role": "Conference office",
-            "affiliation": "DGM",
-            "source": "https://dgm.de/aimse/2027/about/contact"
-          }
-        ],
-        "committee": [
-          {
-            "name": "Timo Bernthaler",
-            "role": "Chairperson",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Aalen University"
-          },
-          {
-            "name": "Andreas Jansche",
-            "role": "Vice chairperson",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Aalen University"
-          },
-          {
-            "name": "Richard Ankerhold",
-            "role": "Programme committee",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Carl Zeiss Microscopy GmbH"
-          },
-          {
-            "name": "Dominik Britz",
-            "role": "Programme committee",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Material Engineering Center Saarland"
-          },
-          {
-            "name": "Tim Dahmen",
-            "role": "Programme committee",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Aalen University"
-          },
-          {
-            "name": "Martin Müller",
-            "role": "Programme committee",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Material Engineering Center Saarland"
-          },
-          {
-            "name": "Markus Stricker",
-            "role": "Programme committee",
-            "source": "https://dgm.de/aimse/2027/about/committee",
-            "affiliation": "Ruhr University Bochum"
-          }
-        ],
-        "speakers": [],
-        "participants": [],
-        "checked_on": "2026-11-25",
-        "status": "published",
-        "note": "Published organising society, conference office and the seven named chairs/programme committee members. Speaker names were not found in the reviewed 2027 pages.",
-        "sources": [
-          "https://dgm.de/aimse/2027/",
-          "https://dgm.de/aimse/2027/about/committee",
-          "https://dgm.de/aimse/2027",
-          "https://dgm.de/aimse/2027/about/contact"
         ]
       }
     },
@@ -28378,6 +28213,15 @@
   ],
   "updates": [
     {
+      "at": "2026-12-01T09:00:00+00:00",
+      "event_id": "aimse2027",
+      "event_name": "AIMSE 2027 — 3rd Conference on Artificial Intelligence in Materials Science",
+      "field": "id",
+      "source": "https://dgm.de/aimse/2027/",
+      "message": "Duplicate entry dgm-aimse-2027 merged into aimse2027 at the owner's request; priority 1 and the extra tags kept.",
+      "evidence": "Both entries described the same DGM conference: Aalen, 17–18 November 2027, https://dgm.de/aimse/2027/."
+    },
+    {
       "at": "2026-12-01T02:45:00+00:00",
       "event_id": "metfoam2027",
       "event_name": "MetFoam2027",
@@ -31144,72 +30988,6 @@
       },
       "source": "https://www.machinelearning.theiconicmeetings.com/",
       "message": "The official site's current deadlines are one week later than the original record; no dated extension notice was found, so the record follows the current explicit dates without inferring times or time zones."
-    },
-    {
-      "at": "2026-11-03T09:14:25Z",
-      "event_id": "ai-machine-learning-2027-conference-series",
-      "event_name": "8th International Congress on AI and Machine Learning 2027",
-      "field": "registration_dates",
-      "before": {
-        "id": "ai-machine-learning-2027-conference-series:registration-2",
-        "version": 1,
-        "kind": "registration",
-        "label": "Registration fee dates — labels unconfirmed",
-        "date": null,
-        "time": null,
-        "timezone": null,
-        "candidates": [
-          "2026-11-22",
-          "2027-01-22"
-        ],
-        "evidence": "Dates are printed in the fee table, but their column labels have not been verified. Do not interpret either as a final registration cutoff.",
-        "source": "https://artificialintelligence.conferenceseries.com/registration.php",
-        "precision": "unknown",
-        "status": "conflict"
-      },
-      "after": [
-        {
-          "id": "ai-machine-learning-2027-conference-series:registration-2",
-          "version": 2,
-          "kind": "early_registration",
-          "label": "Early-bird registration",
-          "date": "2026-11-22",
-          "time": null,
-          "timezone": null,
-          "evidence": "Browser-visible card on 3 November 2026: Early Bird Registration is on or before 22 November 2026; no time or time zone.",
-          "source": "https://artificialintelligence.conferenceseries.com/registration.php",
-          "precision": "date",
-          "status": "verified"
-        },
-        {
-          "id": "ai-machine-learning-2027-conference-series:normal-registration",
-          "version": 1,
-          "kind": "other",
-          "label": "Normal registration fee cutoff",
-          "date": "2027-01-22",
-          "time": null,
-          "timezone": null,
-          "source": "https://artificialintelligence.conferenceseries.com/registration.php",
-          "precision": "date",
-          "status": "verified",
-          "evidence": "Browser-visible registration cards checked column by column on 3 November 2026 for the On or Before date and the Normal registration fee cutoff label; no time or time zone."
-        },
-        {
-          "id": "ai-machine-learning-2027-conference-series:final-registration",
-          "version": 1,
-          "kind": "registration",
-          "label": "Final registration deadline",
-          "date": "2027-03-22",
-          "time": null,
-          "timezone": null,
-          "source": "https://artificialintelligence.conferenceseries.com/registration.php",
-          "precision": "date",
-          "status": "verified",
-          "evidence": "Browser-visible registration cards checked column by column on 3 November 2026 for the On or Before date and the Final registration deadline label; no time or time zone."
-        }
-      ],
-      "source": "https://artificialintelligence.conferenceseries.com/registration.php",
-      "message": "The browser-visible registration cards resolve the date-label conflict; the three fee-tier dates are verified, which does not confirm that a booking can be completed."
     }
   ]
 }

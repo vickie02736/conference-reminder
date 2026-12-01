@@ -751,25 +751,6 @@
             "event_status",
             "location"
           ]
-        },
-        "dgm-aimse-2027": {
-          "review_required": false,
-          "message": null,
-          "reason": null,
-          "reviewed_at": "2026-11-25T12:30:00+00:00",
-          "reviewed_hash": "443bf6f9ce1a8dbdd315bd2ee928c81c2237b98689524dd90ff7a59b3621eb95",
-          "evidence": "The full current text (no previous text) was read. It states 'Submit your abstract! Deadline: 12 Apr 2027' (matches abstract milestone 2027-04-12; no time or time zone published), 'When 17 - 18 Nov 2027' (matches start/end 2027-11-17/18), 'Where Aalen & online' and 'Conference venue Digital Innovation Space · Hochschule Aalen ... Anton-Huber-Straße 73430 Aalen' (matches location), and '3rd Conference on Artificial Intelligence in Materials Science and Engineering · Call for papers open' (matches status). No registration dates are published, which is consistent with the stored 'unknown' registration milestone. This page has no stored people sourced from it. Its text is byte-identical to the runner text for https://dgm.de/aimse/2027.",
-          "review_method": "runner_text",
-          "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-11-21T08:19:11Z",
-          "remaining_fields": [],
-          "review_run": 45584848221,
-          "reviewed_fields": [
-            "associated_dates",
-            "cutoff_times_and_timezones",
-            "event_status",
-            "location"
-          ]
         }
       },
       "fingerprint_version": 2
@@ -4794,25 +4775,6 @@
       "message": null,
       "changed_at": "2026-11-21T08:19:11Z",
       "checks": {
-        "dgm-aimse-2027": {
-          "review_required": false,
-          "message": null,
-          "reason": null,
-          "reviewed_at": "2026-11-25T12:30:00+00:00",
-          "reviewed_hash": "443bf6f9ce1a8dbdd315bd2ee928c81c2237b98689524dd90ff7a59b3621eb95",
-          "evidence": "The full current text (no previous text) was read. It states 'Submit your abstract! Deadline: 12 Apr 2027' (matches abstract milestone 2027-04-12; no time or time zone published), 'When 17 - 18 Nov 2027' (matches start/end 2027-11-17/18), 'Where Aalen & online' and 'Conference venue Digital Innovation Space · Hochschule Aalen ... Anton-Huber-Straße 73430 Aalen' (matches location), and '3rd Conference on Artificial Intelligence in Materials Science and Engineering · Call for papers open' (matches status). No registration dates are published, which is consistent with the stored 'unknown' registration milestone. This page has no stored people sourced from it.",
-          "review_method": "runner_text",
-          "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-11-21T08:19:11Z",
-          "remaining_fields": [],
-          "review_run": 45584848221,
-          "reviewed_fields": [
-            "associated_dates",
-            "cutoff_times_and_timezones",
-            "event_status",
-            "location"
-          ]
-        },
         "aimse2027": {
           "review_required": false,
           "message": null,
@@ -5145,11 +5107,6 @@
           "review_required": false,
           "message": null,
           "reason": null
-        },
-        "dgm-aimse-2027": {
-          "review_required": false,
-          "message": null,
-          "reason": null
         }
       }
     },
@@ -5172,20 +5129,6 @@
           "review_method": "runner_text",
           "review_run": 45584848221,
           "evidence": "No previous text; read contact page in full. \"Conference Chair Dr. Timo Bernthaler Aalen University\" matches stored chairperson/Aalen University (stored from committee page). \"Organizing Society Deutsche Gesellschaft für Materialkunde e.V.\" matches stored organising society. \"Conference Office Thorsten Weber Petra von der Bey aimse@dgm.de\" confirms Thorsten Weber but the page lists a second conference-office person, Petra von der Bey, who is not in the stored organizers. No dates/deadlines on this page.",
-          "reviewed_fields": [
-            "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": []
-        },
-        "dgm-aimse-2027": {
-          "review_required": false,
-          "message": null,
-          "reason": null,
-          "reviewed_hash": "fafe6218ce82fe51b5702be06e0594a8525793a782c30d5053355ed8b86108f1",
-          "reviewed_at": "2026-11-25T12:30:00+00:00",
-          "review_method": "runner_text",
-          "review_run": 45584848221,
-          "evidence": "The full current text (no previous text) was read. Stored people from this URL match: the organising society 'Deutsche Gesellschaft für Materialkunde e.V. Kamillenweg 16-18, 53757 Sankt Augustin, Germany' ('The German Society for Materials Science (DGM) runs AI MSE 2027') and Thorsten Weber under 'Conference Office'. The page also lists 'Conference Chair Dr. Timo Bernthaler Aalen University', which agrees with the committee entry sourced from the committee page. The conference office now also lists Petra von der Bey, who is not in the catalogue. No dates, deadlines or venue appear on this page.",
           "reviewed_fields": [
             "stored_people_roles_affiliations"
           ],
