@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "remaining_count": 45,
   "remaining_source_count": 43,
   "queue": [
@@ -301,51 +301,6 @@
       ]
     },
     {
-      "source": "https://cpm-workshop.org/",
-      "event_id": "cpm10",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "806d97a4d4fc2bfcac9bb47cc3cbff6635790032aa305e4395b61b6b5f340f67",
-      "priority": 1,
-      "next_deadline": "2026-12-01",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://cpm-workshop.org/cfp.html",
-      "event_id": "cpm10",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a8169f6e5a83d1d7394de14d58aebc8d778351fc2d40dc5b6475a56c03c624a6",
-      "priority": 1,
-      "next_deadline": "2026-12-01",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://dechema.de/en/cpm10.html",
-      "event_id": "cpm10",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "bd25d4cf285dbecff9be492624941c07931f5ee88d73c853fe4053d38c28cd89",
-      "priority": 1,
-      "next_deadline": "2026-12-01",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://psi-k.net/workshops/",
       "event_id": "defects2027",
       "reason": "content_changed",
@@ -452,6 +407,51 @@
         "location",
         "registration opening/deadline",
         "people"
+      ]
+    },
+    {
+      "source": "https://cpm-workshop.org/",
+      "event_id": "cpm10",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "806d97a4d4fc2bfcac9bb47cc3cbff6635790032aa305e4395b61b6b5f340f67",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://cpm-workshop.org/cfp.html",
+      "event_id": "cpm10",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "a8169f6e5a83d1d7394de14d58aebc8d778351fc2d40dc5b6475a56c03c624a6",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://dechema.de/en/cpm10.html",
+      "event_id": "cpm10",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "bd25d4cf285dbecff9be492624941c07931f5ee88d73c853fe4053d38c28cd89",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
@@ -608,7 +608,7 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15920 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
@@ -616,19 +616,9 @@
       "reason": "IncompleteRead(7625 bytes read)"
     },
     {
-      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
-    },
-    {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
       "status": "unverifiable",
-      "reason": "IncompleteRead(13032 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(7641 bytes read)"
+      "reason": "IncompleteRead(14719 bytes read)"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -654,6 +644,11 @@
       "source": "https://estore.kcl.ac.uk/conferences-and-events/academic-faculties/faculty-of-natural-mathematical-sciences/department-of-physics/tyc20-celebration-of-the-thomas-young-centre-at-20?token=e83fd11fa6d4e9ba026f4abc11256bce",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://github.com/UON-comp-chem/mm2027/blob/main/src/App.jsx",
+      "status": "failed",
+      "reason": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "https://materialscienceconferences.com/",
@@ -684,36 +679,6 @@
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -754,14 +719,15 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
-      "status": "unverifiable",
-      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
+    {
+      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(7761 bytes read)",
+      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552"
+    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
@@ -813,6 +779,18 @@
       ]
     },
     {
+      "source": "https://events.polyu.edu.hk/ecomat2026/home",
+      "event_ids": [
+        "ecomat-conference-2026"
+      ]
+    },
+    {
+      "source": "https://events.polyu.edu.hk/ecomat2026/organizers",
+      "event_ids": [
+        "ecomat-conference-2026"
+      ]
+    },
+    {
       "source": "https://interpore.org/event/9th-norway-national-workshop-porous-media",
       "event_ids": [
         "9th-norway-national-workshop-in-porous-media"
@@ -858,6 +836,12 @@
       "source": "https://spaininterpore.webs.upv.es/vii-annual-meeting-registration-open/",
       "event_ids": [
         "vii-annual-spain-interpore-meeting"
+      ]
+    },
+    {
+      "source": "https://wmt2026workshop.github.io/",
+      "event_ids": [
+        "wmt-2026-when-materials-think"
       ]
     },
     {
