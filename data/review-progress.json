@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "remaining_count": 45,
   "remaining_source_count": 43,
   "queue": [
@@ -116,18 +116,6 @@
       "next_deadline": null,
       "remaining_fields": [
         "registration/submission platform availability: homepage 'Registration is now open' vs registration page 'Registration SOON available'"
-      ]
-    },
-    {
-      "source": "https://euromof2027.com/registration/",
-      "event_id": "euromof2027",
-      "reason": "content_conflict",
-      "message": "Unresolved after runner-text review: registration platform availability: registration page 'Registration SOON available' vs homepage 'Registration is now open'",
-      "content_hash": "41ba85926f12011c53cfef32a5f76b464adb315dbb04573e20be3df82f7f7bf5",
-      "priority": 0,
-      "next_deadline": null,
-      "remaining_fields": [
-        "registration platform availability: registration page 'Registration SOON available' vs homepage 'Registration is now open'"
       ]
     },
     {
@@ -278,7 +266,7 @@
       "event_id": "tyc20-celebration-of-the-thomas-young-centre-at-20",
       "reason": "content_changed",
       "message": "registration deadline: TYC 2026-11-01 vs KCL eStore 2026-11-08; no official extension explanation; student-ticket availability: historical Fully Booked vs current runner Book Event; current acceptance not verified; end clock: event page 17:00 vs programme closing remarks 16:40; timezone unpublished",
-      "content_hash": "8ad3406ed9f62205c5a71544543b4a4d401b77a8fb21655780517dde5e19d681",
+      "content_hash": "640a080a4453b623dfe48fe0d6a6a41792b833cb16015130325f1cf2d7727d1c",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
@@ -414,7 +402,7 @@
       "event_id": "cpm10",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "806d97a4d4fc2bfcac9bb47cc3cbff6635790032aa305e4395b61b6b5f340f67",
+      "content_hash": "413bf6ce68a3d567df4e2d609354a535d58ac66715d4f196d8869711b47d099a",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -429,7 +417,7 @@
       "event_id": "cpm10",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a8169f6e5a83d1d7394de14d58aebc8d778351fc2d40dc5b6475a56c03c624a6",
+      "content_hash": "74507824a8adb5f4db36893e5f3c2207a6239ebc466e02be71aee9d4f91cd9f9",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -474,7 +462,22 @@
       "event_id": "euromof2027",
       "reason": "content_changed",
       "message": "Unresolved after runner-text review: abstract submission platform availability: 'Abstract submission SOON available' heading vs 'SUBMIT HERE' portal link; Submission platform status is no longer recognised; verify it before changing the status.",
-      "content_hash": "6b3dd1f3a1ad0668b8f277265cdd1f59947df87b8e87b4cd3555c8ca9eee4a43",
+      "content_hash": "0404b1d266de5d328ef8ac28c9d7c150fbde3b693a32da32e6eaf5098b699ebf",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://euromof2027.com/registration/",
+      "event_id": "euromof2027",
+      "reason": "content_changed",
+      "message": "Unresolved after runner-text review: registration platform availability: registration page 'Registration SOON available' vs homepage 'Registration is now open'",
+      "content_hash": "7adc09d0dc6c5e032f0ef894178c7bed8f2772707ab39e9b19389df647b711b3",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -608,17 +611,27 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(40414 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(48681 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(24124 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
       "status": "unverifiable",
       "reason": "IncompleteRead(14719 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(7641 bytes read)"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -629,6 +642,21 @@
       "source": "https://ceramics.org/wp-content/uploads/2026/08/SpringMeeting27-CFP-2.pdf",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://cops-xii.org/",
+      "status": "unverifiable",
+      "reason": "The read operation timed out"
+    },
+    {
+      "source": "https://cpm-workshop.org/",
+      "status": "unverifiable",
+      "reason": "The read operation timed out"
+    },
+    {
+      "source": "https://cpm-workshop.org/cfp.html",
+      "status": "unverifiable",
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://dechema.de/en/cpm10.html",
@@ -644,11 +672,6 @@
       "source": "https://estore.kcl.ac.uk/conferences-and-events/academic-faculties/faculty-of-natural-mathematical-sciences/department-of-physics/tyc20-celebration-of-the-thomas-young-centre-at-20?token=e83fd11fa6d4e9ba026f4abc11256bce",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://github.com/UON-comp-chem/mm2027/blob/main/src/App.jsx",
-      "status": "failed",
-      "reason": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "https://materialscienceconferences.com/",
@@ -679,6 +702,51 @@
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://www.cecam.org/workshop-details/automating-atomistic-machine-learning-1494",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://www.cecam.org/workshop-details/self-assembly-of-materials-merging-direct-experiments-with-simulations-at-different-resolutions-and-data-science-techniques-1522",
+      "status": "unverifiable",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-grs-conference/2027/",
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -722,12 +790,6 @@
     }
   ],
   "covered_transport_issues": [
-    {
-      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)",
-      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552"
-    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
@@ -788,6 +850,12 @@
       "source": "https://events.polyu.edu.hk/ecomat2026/organizers",
       "event_ids": [
         "ecomat-conference-2026"
+      ]
+    },
+    {
+      "source": "https://interpore.org/event/7th-interpore-benelux-chapter-meeting",
+      "event_ids": [
+        "17th-international-symposium-on-wettability-and-porous-media-7th-interpore-benelux-meeting-iswpm26"
       ]
     },
     {
@@ -920,6 +988,18 @@
       "source": "https://www.icmm.csic.es/es/node/37130",
       "event_ids": [
         "school-on-advanced-structural-analysis-in-mofs-and-cofs"
+      ]
+    },
+    {
+      "source": "https://www.iswpm26.org/",
+      "event_ids": [
+        "17th-international-symposium-on-wettability-and-porous-media-7th-interpore-benelux-meeting-iswpm26"
+      ]
+    },
+    {
+      "source": "https://www.iswpm26.org/172246/author?version=latest",
+      "event_ids": [
+        "17th-international-symposium-on-wettability-and-porous-media-7th-interpore-benelux-meeting-iswpm26"
       ]
     },
     {
