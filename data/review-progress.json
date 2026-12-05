@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "remaining_count": 41,
   "remaining_source_count": 39,
   "queue": [
@@ -104,6 +104,18 @@
       "next_deadline": null,
       "remaining_fields": [
         "registration/submission platform availability: homepage 'Registration is now open' vs registration page 'Registration SOON available'"
+      ]
+    },
+    {
+      "source": "https://fomms.cache.org/2027/important-dates",
+      "event_id": "fomms2027",
+      "reason": "content_conflict",
+      "message": "Conference end conflicts on the official page: heading says 11–15 July 2027, dates table says 11–16 July 2027; existing value retained.",
+      "content_hash": "c11806f62afd642a4c8d033b89fd83a822a2c0ee173db97d4d5f521a26d96324",
+      "priority": 0,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates"
       ]
     },
     {
@@ -467,18 +479,6 @@
       ]
     },
     {
-      "source": "https://www.mrs.org/meetings-events/annual-meetings",
-      "event_id": "mrs-fall2026",
-      "reason": "content_changed",
-      "message": "Unresolved after runner-text review: early-registration 2026-10-29 23:59 ET no longer stated on this page (past date; kept unchanged, not re-verified)",
-      "content_hash": "a9125f460cc8c5990816f8bcae094c9500b63251b6bcb08adbe0e0353c599514",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "early-registration 2026-10-29 23:59 ET no longer stated on this page (past date; kept unchanged, not re-verified)"
-      ]
-    },
-    {
       "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
       "event_id": "nanoporous-grc2027",
       "reason": "content_changed",
@@ -560,27 +560,27 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(40212 bytes read)"
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(24129 bytes read)"
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)"
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
       "status": "unverifiable",
-      "reason": "IncompleteRead(14719 bytes read)"
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7641 bytes read)"
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -666,6 +666,11 @@
       "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.programmaster.org/TMS2027",
+      "status": "unverifiable",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -790,6 +795,12 @@
       ]
     },
     {
+      "source": "https://mephysociety.wordpress.com/2026/05/06/new-frontiers-in-nonequilibrium-statistical-physics-of-glasses-vienna-nov30-dec4-2026/",
+      "event_ids": [
+        "new-frontiers-in-nonequilibrium-statistical-physics-of-glasses"
+      ]
+    },
+    {
       "source": "https://moansi2026.pages.math.cnrs.fr/",
       "event_ids": [
         "moansi-2026"
@@ -886,6 +897,12 @@
       ]
     },
     {
+      "source": "https://www.cecam.org/workshop-details/new-frontiers-in-nonequilibrium-statistical-physics-of-glasses-1497",
+      "event_ids": [
+        "new-frontiers-in-nonequilibrium-statistical-physics-of-glasses"
+      ]
+    },
+    {
       "source": "https://www.chalmers.se/en/current/calendar/joint-kist-chalmers-symposium-understanding-and-developing-porous-framework-systems-function-synthesis-characterization-and-modeling/",
       "event_ids": [
         "joint-kist-chalmers-symposium-understanding-and-developing-porous-framework-systems"
@@ -895,6 +912,12 @@
       "source": "https://www.chemcomp.com/en/Workshops-Europe.htm",
       "event_ids": [
         "ccg-cambridge-molecular-modelling-2026"
+      ]
+    },
+    {
+      "source": "https://www.esi.ac.at/events/e610/",
+      "event_ids": [
+        "new-frontiers-in-nonequilibrium-statistical-physics-of-glasses"
       ]
     },
     {
@@ -946,6 +969,30 @@
       ]
     },
     {
+      "source": "https://www.mrs.org/meetings-events/annual-meetings",
+      "event_ids": [
+        "mrs-fall2026"
+      ]
+    },
+    {
+      "source": "https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting/call-for-abstracts",
+      "event_ids": [
+        "mrs-fall2026"
+      ]
+    },
+    {
+      "source": "https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting/meeting-chairs",
+      "event_ids": [
+        "mrs-fall2026"
+      ]
+    },
+    {
+      "source": "https://www.mrs.org/publications-digital-content/news/press-room/press-release/2026/08/28/dierk-raabe-named-fred-kavli-distinguished-lecturer-in-materials-science-for-2026-mrs-fall-meeting",
+      "event_ids": [
+        "mrs-fall2026"
+      ]
+    },
+    {
       "source": "https://www.rsc.org/events/find-an-event/automated-intelligent-chemistry",
       "event_ids": [
         "automated-intelligent-chemistry-2026"
@@ -991,6 +1038,12 @@
       "source": "https://www.tu-darmstadt.de/synbio/workshop/sdl_workshop/sdlworkshop.de.jsp",
       "event_ids": [
         "tu-darmstadt-sdl-workshop-2026"
+      ]
+    },
+    {
+      "source": "https://www.uibk.ac.at/en/th-physik/bio-nano/events/",
+      "event_ids": [
+        "new-frontiers-in-nonequilibrium-statistical-physics-of-glasses"
       ]
     },
     {
