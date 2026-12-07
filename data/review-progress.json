@@ -1,21 +1,8 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "remaining_count": 183,
   "remaining_source_count": 175,
   "queue": [
-    {
-      "source": "https://spring2027.camml.ac.uk/about/",
-      "event_id": "camml2027",
-      "reason": "content_conflict",
-      "message": "Official conflicts remain: accommodation 4 vs 5 nights; acceptance notification 17 vs 19 December. Registration status and support-letter year are resolved.",
-      "content_hash": "2b2945781301a2b9d6ae8da2019758b16aa642c69d4fe63e1e25058d3ec378cc",
-      "priority": 0,
-      "next_deadline": "2026-12-06",
-      "remaining_fields": [
-        "accommodation nights: PSDI 4 vs about 5",
-        "acceptance notification: PSDI 2026-12-17 vs about 2026-12-19 (no reminder)"
-      ]
-    },
     {
       "source": "https://docs.google.com/document/d/1fVzXvcdsbOGKJTW2_8a00Rnp5tfaisoAkC86C8XqmyA/edit?usp=sharing",
       "event_id": "ukomain-omaib-round-3-sandpit-2027",
@@ -62,6 +49,19 @@
       "next_deadline": "2026-12-18",
       "remaining_fields": [
         "registration deadline (conflict 2027-01-12 vs 2027-01-15)"
+      ]
+    },
+    {
+      "source": "https://spring2027.camml.ac.uk/about/",
+      "event_id": "camml2027",
+      "reason": "content_conflict",
+      "message": "Official conflicts remain: accommodation 4 vs 5 nights; acceptance notification 17 vs 19 December. Registration status and support-letter year are resolved.",
+      "content_hash": "2b2945781301a2b9d6ae8da2019758b16aa642c69d4fe63e1e25058d3ec378cc",
+      "priority": 0,
+      "next_deadline": null,
+      "remaining_fields": [
+        "accommodation nights: PSDI 4 vs about 5",
+        "acceptance notification: PSDI 2026-12-17 vs about 2026-12-19 (no reminder)"
       ]
     },
     {
@@ -315,21 +315,6 @@
       ]
     },
     {
-      "source": "https://www.psdi.ac.uk/event/camml-2027/",
-      "event_id": "camml2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "58c75f0b4dbb1a05630fcf76c291b119981387949f72291827b576ed78b955ec",
-      "priority": 1,
-      "next_deadline": "2026-12-06",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://register1.icts.res.in/mwas",
       "event_id": "modelling-water-across-scales",
       "reason": "content_changed",
@@ -514,7 +499,7 @@
       "event_id": "defects2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "27500f90c115a85e57428ad58d9e458dea155988bfd76b69c7de51ae5cc7d8be",
+      "content_hash": "553dab531f1fff9af57a9d94095aced4efdb45523910a70328f95601fd4fa593",
       "priority": 1,
       "next_deadline": "2026-12-16",
       "remaining_fields": [
@@ -889,7 +874,7 @@
       "event_id": "7th-fems-industry-symposium-materials-assisted-by-digital-science",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7ae83f0a9ef83f7b2bb77f37ccca0297df672eed817b6919812709a1fc80dd79",
+      "content_hash": "d8efaca15c1022f059e780641be5c330ee9590db64670d62b07e9bbc3b488a81",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1340,7 +1325,7 @@
       "event_id": "biomolecular-dynamics-berlin-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "de06131382481c7bd8f4f5300648fb48b7519f44215570d5743c86a6b6aa2679",
+      "content_hash": "6954c6d2697792c8a454f7675facd645fac6d8751bfc7e6fe028aba63a8aa66b",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1355,7 +1340,22 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "60a67f92624486edf8d53ce75cf6a13e6b928df7e542052444f256da2272576d",
+      "content_hash": "278ecc314757e8860e25fa195026f0ae71880f6b444cfedae77726db4cf5f94b",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.psdi.ac.uk/event/camml-2027/",
+      "event_id": "camml2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "58c75f0b4dbb1a05630fcf76c291b119981387949f72291827b576ed78b955ec",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -1790,7 +1790,7 @@
       "event_id": "fems-euromat-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
+      "content_hash": "ab0c300e416084548eac39d90c1a4352bd36e8d3d209cd2707d3ad36f8972e79",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2030,7 +2030,7 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "6d6d3c33f4f3f03c789cb1cf562681818f68125e523249aa16643753aa2d1104",
+      "content_hash": "e4c0a0c51fa6b5738fbf180bbf7650a49c3c16954a62783ad9e92004bcd1eb51",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2045,7 +2045,7 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "6d6d3c33f4f3f03c789cb1cf562681818f68125e523249aa16643753aa2d1104",
+      "content_hash": "e4c0a0c51fa6b5738fbf180bbf7650a49c3c16954a62783ad9e92004bcd1eb51",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -2718,17 +2718,17 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(17385 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)"
+      "reason": "IncompleteRead(7761 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
@@ -2796,6 +2796,36 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
+      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
@@ -2839,11 +2869,6 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
-      "status": "unverifiable",
-      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
