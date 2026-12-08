@@ -18,19 +18,16 @@ permissions:
   contents: read
 
 jobs:
-  publish:
+  # The website is assembled and uploaded in its own job. The deployment job
+  # starts only after this job has finished, so the uploaded artifact is fully
+  # registered before it is looked up. Uploading and deploying back to back in
+  # one job intermittently failed with 'No artifacts named "github-pages" were
+  # found for this workflow run'.
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    concurrency:
-      group: conference-reminder-pages
-      cancel-in-progress: false
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out latest main
         uses: actions/checkout@v6
@@ -48,12 +45,37 @@ jobs:
           cp index.html config.json _site/
           cp -R assets data _site/
           touch _site/.nojekyll
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v6
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: conference-reminder-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish website
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      # GitHub Pages sometimes answers "Deployment failed, try again later".
+      # Deploy the same artifact once more before reporting a failure. (Do not
+      # use "Re-run failed jobs" on an old run instead: a re-run that uploads
+      # again leaves two artifacts and the deployment refuses to choose.)
+      - name: Wait before retrying a failed deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Publish website (retry)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
