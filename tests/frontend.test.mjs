@@ -102,7 +102,9 @@ test('separate submission routes survive closure of a regular round and funding 
  assert.ok(ai4matStatuses.some(s=>s.filters.includes('application') && s.label.includes('Travel-grant')));
  assert.ok(ai4matStatuses.some(s=>s.label==='Paper submission closed'));
  assert.equal(snapshotPhase(canonical('Winter School')).label,'Applications closed');
- assert.equal(snapshotPhase(canonical('Modelling Water')).key,'application');
+ // Applications for this ICTS programme are now closed in the live data; check the
+ // application route itself with the status it had on the 27 Oct 2026 snapshot date.
+ assert.equal(snapshotPhase({...canonical('Modelling Water'),status:'Applications are open.'}).key,'application');
 });
 test('conflicting and provisional dates stay visibly unverified instead of driving a phase deadline',()=>{
  for(const name of ['Faraday Discussion','InterPore2027']) assert.equal(snapshotPhase(canonical(name)).label,'Deadline needs confirmation');
