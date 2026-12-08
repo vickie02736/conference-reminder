@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "remaining_count": 41,
   "remaining_source_count": 39,
   "queue": [
@@ -438,7 +438,7 @@
       "event_id": "innovatex-ai-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "724121c723b19282466cb5bf96a513b19103e851433746a899180302747d9dcc",
+      "content_hash": "65bf192fa58a611363789184edc72e6eb544aef7639be5e2664316f61c51a914",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -453,7 +453,7 @@
       "event_id": "innovatex-ai-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "668113f23a02b8caa23d0d541575071ae34f90046f33ffd7f383e0669cedd608",
+      "content_hash": "d9637072dd3a479489203c4415da59ba4211e043d8f7bcb6dc291c093b70dfa6",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -560,17 +560,12 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(17385 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-      "status": "unverifiable",
       "reason": "IncompleteRead(7761 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(15940 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
@@ -644,13 +639,13 @@
     },
     {
       "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
     },
     {
       "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
@@ -676,11 +671,6 @@
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/submissions/",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.theochem2.ruhr-uni-bochum.de/tc/workshops.html.en",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "source": "https://www.tms.org/SpecialtyCongress2027/SpecialtyCongress2027/AEMS2027/AEMS2027--Technical-Topics.aspx",
@@ -711,6 +701,11 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
+      "status": "unverifiable",
+      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
