@@ -2,62 +2,16 @@
   "schema_version": 1,
   "metadata": {
     "provider": "you",
-    "last_run_at": "2026-12-10T02:20:29Z",
-    "last_success_at": "2026-12-10T02:20:29Z",
+    "last_run_at": "2026-12-10T14:59:02Z",
+    "last_success_at": "2026-12-10T14:59:02Z",
     "query_count": 30,
     "result_count": 300,
-    "candidate_count": 249,
+    "candidate_count": 250,
     "error_count": 0,
     "errors": [],
     "note": "Search results are leads for manual verification; they are not official catalogue entries."
   },
   "candidates": [
-    {
-      "id": "web-fc4bd523b7c5fd4fde0f",
-      "name": "2027 Conference",
-      "url": "https://icml.cc/",
-      "domain": "icml.cc",
-      "description": "Forty-Fourth International Conference on Machine Learning · Rio de Janeiro, Brazil July 31 – August 6, 2027 Call for Papers Dates ICML 2026",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 7,
-      "reasons": [
-        "event wording: conference",
-        "conference planning wording: call for papers",
-        "future year: 2026, 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
-        "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
-        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
-      "user_decision": "duplicate",
-      "duplicate_of_event_ids": [
-        "icml-2027"
-      ],
-      "duplicate_of_candidate_ids": [],
-      "catalogue_event_id": "icml-2027",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "The candidate title still says 2026 and the official site has moved to 2027; the catalogue already has a pending icml-2027 entry, which should be updated instead.",
-      "review_decision": "duplicate",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-fc4bd523b7c5fd4fde0f",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "linked_duplicate",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "The candidate title still says 2026 and the official site has moved to 2027; the catalogue already has a pending icml-2027 entry, which should be updated instead.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
     {
       "id": "web-50fac426b76b18d66764",
       "name": "Artificial Intelligence & Machine Learning",
@@ -79,9 +33,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 63,
+      "seen_count": 64,
       "user_decision": "add",
       "catalogue_event_id": "aim-2027-usg",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -122,9 +76,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-02T07:42:43Z",
-      "seen_count": 79,
+      "seen_count": 80,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "All Conference Alert's artificial-intelligence category directory; 403, not a single conference.",
@@ -162,9 +116,9 @@
         "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 118,
+      "seen_count": 120,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -190,9 +144,9 @@
         "2027 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 66,
+      "seen_count": 68,
       "reviewed_at": "2026-11-24T03:00:00Z",
       "user_decision": "exclude",
       "review_note": "Past: the BioExcel summer school ran 7–12 June 2026; no 2027 edition is announced.",
@@ -438,9 +392,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 103,
+      "seen_count": 105,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Old Spring 2026 CFP; official search results point to the finished April–May event, and neither the original nor the replacement page could be read in full.",
@@ -477,9 +431,9 @@
         "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Confirmed against the official organiser page and added to the formal catalogue."
     },
@@ -505,9 +459,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 72,
+      "seen_count": 73,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The RSC Publishing collection path is a themed journal collection; being conference-related does not make it a separate conference. The original page returns 403, and the snippet was not used as date evidence.",
@@ -544,9 +498,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-28T06:53:21Z",
-      "seen_count": 58,
+      "seen_count": 59,
       "reviewed_at": "2026-10-28T10:30:17Z",
       "user_decision": "dismiss",
       "review_note": "User retained only candidate 6 from the six new search leads first seen on 2026-10-28; this candidate was excluded."
@@ -568,9 +522,9 @@
         "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 35,
+      "seen_count": 36,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "ijcai-2027"
@@ -614,9 +568,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 58,
+      "seen_count": 60,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -640,9 +594,9 @@
         "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 52,
+      "seen_count": 53,
       "user_decision": "add",
       "reviewed_at": "2026-11-25T02:45:00Z",
       "review_note": "Accepted: official page announces MLPfits 2027, 15–19 February 2027, Ruhr-Universität Bochum; registration deadline 10 December 2026. Added as mlpfits-2027.",
@@ -876,9 +830,9 @@
         "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 53,
+      "seen_count": 54,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "An official NIST page for an earlier edition, not a new 2026/2027 meeting.",
@@ -914,9 +868,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-01T07:35:21Z",
-      "seen_count": 46,
+      "seen_count": 47,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The official edition page confirms the meeting finished in February 2026.",
@@ -952,9 +906,9 @@
         "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The official page confirms this edition has finished; 2027 dates in the related-meetings area are not treated as a postponement of this edition.",
@@ -991,11 +945,56 @@
         "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 50,
+      "seen_count": 51,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
+    },
+    {
+      "id": "web-fc4bd523b7c5fd4fde0f",
+      "name": "2027 Conference",
+      "url": "https://icml.cc/",
+      "domain": "icml.cc",
+      "description": "ICML is globally renowned for presenting and publishing cutting-edge research on all aspects of machine learning used in closely related areas like artificial intelligence, statistics and data science, as well as important application areas such as machine vision, computational biology, speech ...",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
+        "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
+        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 60,
+      "user_decision": "duplicate",
+      "duplicate_of_event_ids": [
+        "icml-2027"
+      ],
+      "duplicate_of_candidate_ids": [],
+      "catalogue_event_id": "icml-2027",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "The candidate title still says 2026 and the official site has moved to 2027; the catalogue already has a pending icml-2027 entry, which should be updated instead.",
+      "review_decision": "duplicate",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-fc4bd523b7c5fd4fde0f",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "linked_duplicate",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "The candidate title still says 2026 and the official site has moved to 2027; the catalogue already has a pending icml-2027 entry, which should be updated instead.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
     },
     {
       "id": "web-48a963a930677b91fb01",
@@ -1016,9 +1015,9 @@
         "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-30T07:09:21Z",
-      "seen_count": 34,
+      "seen_count": 35,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "nanoporous-grc2027"
@@ -1059,9 +1058,9 @@
         "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Confirmed against the official organiser page and added to the formal catalogue."
     },
@@ -1085,9 +1084,9 @@
         "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 77,
+      "seen_count": 79,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -1110,9 +1109,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The WikiCFP version of the same edition was previously excluded at your explicit request; its reappearance via the official site does not automatically reverse that decision.",
@@ -1125,6 +1124,46 @@
           "previous_status": "needs_review",
           "status": "dismissed",
           "reason": "The WikiCFP version of the same edition was previously excluded at your explicit request; its reappearance via the official site does not automatically reverse that decision.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-33509885afd4f7b1c7ba",
+      "name": "AI & Machine Learning Conferences: October 2026",
+      "url": "https://eventify.io/blog/ai-and-machine-learning-conferences",
+      "domain": "eventify.io",
+      "description": "Explore the top AI and machine learning conferences from October 2026 through 2027, including dates, locations, pricing, and who should attend each event.",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2026, 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
+        "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
+        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 17,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "Eventify's multi-conference guide; its scope now runs to the end of 2027.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-33509885afd4f7b1c7ba",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Eventify's multi-conference guide; its scope now runs to the end of 2027.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
@@ -1152,9 +1191,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 209,
+      "seen_count": 214,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "AI Deadlines' multi-conference deadline tool, including cross-year records and unconfirmed dates.",
@@ -1168,6 +1207,43 @@
           "status": "dismissed",
           "reason": "AI Deadlines' multi-conference deadline tool, including cross-year records and unconfirmed dates.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-ca850550936ddc271804",
+      "name": "Alchemistry - Free Energy Workshop 2027 - Charity event at 213 ...",
+      "url": "https://zeffy.com/en-US/ticketing/alchemistry-free-energy-workshop--2027",
+      "domain": "zeffy.com",
+      "description": "Join us for Alchemistry - Free Energy Workshop 2027, a fundraising event hosted by Alchemistry on May 3, 2027 at 213 E Grand Ave., South San Francisco, CA 94080, USA. Buy your ticket with Zeffy — 100% of proceeds go to Alchemistry.",
+      "topics": [
+        "simulation and theory"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: workshop",
+        "future year: 2027",
+        "research topic: simulation and theory"
+      ],
+      "queries": [
+        "2027 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-07T02:10:31Z",
+      "seen_count": 4,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-12-09T03:20:00Z",
+      "review_note": "Duplicate: Zeffy ticketing page for Alchemistry 2027 (3 May 2027, South San Francisco), already catalogued as alchemistry-2027 from the official omsf.io page.",
+      "review_decision": "exclude",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-09T03:20:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Duplicate: Zeffy ticketing page for Alchemistry 2027 (3 May 2027, South San Francisco), already catalogued as alchemistry-2027 from the official omsf.io page."
         }
       ]
     },
@@ -1190,9 +1266,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's AI category directory; the body returns 403, excluded as a directory.",
@@ -1229,9 +1305,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 52,
+      "seen_count": 53,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "aim-2027-usg"
@@ -1274,9 +1350,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 15,
+      "seen_count": 16,
       "user_decision": "add",
       "catalogue_event_id": "artificial-intelligence-2027-noveltics",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -1313,9 +1389,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 48,
+      "seen_count": 49,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The third-party link returns 404; the matching official NIST event is confirmed finished, and the official version was previously excluded.",
@@ -1352,9 +1428,9 @@
         "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 45,
+      "seen_count": 46,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -1380,9 +1456,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 182,
+      "seen_count": 184,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "chemical-science-symposium-2026-digital-chemistry-in-the-age-of-ai-and-machine-learning"
@@ -1426,9 +1502,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 146,
+      "seen_count": 147,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Checking the www version of the FDA page confirms it is the finished 2026 edition, different from the 2027 edition in the catalogue.",
@@ -1466,9 +1542,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 139,
+      "seen_count": 141,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Confirmed against the official organiser page and added to the formal catalogue."
     },
@@ -1493,9 +1569,9 @@
         "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 177,
+      "seen_count": 180,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's computational-chemistry category directory; the body returns 403, excluded as a directory.",
@@ -1532,9 +1608,9 @@
         "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-09T02:10:37Z",
-      "seen_count": 3,
+      "seen_count": 4,
       "user_decision": "exclude",
       "reviewed_at": "2026-12-09T03:20:00Z",
       "review_note": "Aggregator listing of computational chemistry conferences, not an official conference page.",
@@ -1547,6 +1623,84 @@
           "previous_status": "needs_review",
           "status": "dismissed",
           "reason": "Aggregator listing of computational chemistry conferences, not an official conference page."
+        }
+      ]
+    },
+    {
+      "id": "web-d21f88287066b0dac1d4",
+      "name": "Computational Chemistry Conferences in 2026/2027/2028",
+      "url": "https://waset.org/computational-chemistry-conferences",
+      "domain": "waset.org",
+      "description": "computational chemistry Conferences 2026/2027/2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
+      "topics": [
+        "simulation and theory"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference, symposium, workshop",
+        "future year: 2026, 2027, 2028",
+        "research topic: simulation and theory"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
+        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
+        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-10T02:20:29Z",
+      "seen_count": 10,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-12-10T03:30:00Z",
+      "review_note": "WASET computational-chemistry topic index; WASET series are excluded as non-academic commercial events.",
+      "review_decision": "exclude",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-10T03:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "WASET computational-chemistry topic index; WASET series are excluded as non-academic commercial events."
+        }
+      ]
+    },
+    {
+      "id": "web-0eca7970546f17c4a03d",
+      "name": "Computational Chemistry Conferences in USA 2026/2027/2028 - ...",
+      "url": "https://conferenceindex.org/conferences/computational-chemistry/united-states",
+      "domain": "conferenceindex.org",
+      "description": "Computational Chemistry Conferences in USA 2026 2027 2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
+      "topics": [
+        "simulation and theory"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference, symposium, workshop",
+        "future year: 2026, 2027, 2028",
+        "research topic: simulation and theory"
+      ],
+      "queries": [
+        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-10T02:20:29Z",
+      "seen_count": 2,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-12-10T03:30:00Z",
+      "review_note": "Aggregator listing (conferenceindex.org) of US computational chemistry conferences, not an official conference page.",
+      "review_decision": "exclude",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-10T03:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Aggregator listing (conferenceindex.org) of US computational chemistry conferences, not an official conference page."
         }
       ]
     },
@@ -1571,11 +1725,88 @@
         "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 96,
+      "seen_count": 97,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
+    },
+    {
+      "id": "web-016034b6ad8a3eb4c0a3",
+      "name": "International Conference on Artificial Intelligence and Materials ...",
+      "url": "https://researchleagues.com/event/list-session-tracks.php?id=102020664",
+      "domain": "researchleagues.com",
+      "description": "1 7178835943 | [email protected] | Academic Partnership · 22nd - 23rd April, 2027 | Saitama, Japan",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
+        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
+        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-10T02:20:29Z",
+      "seen_count": 8,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-12-10T03:30:00Z",
+      "review_note": "Aggregator listing (researchleagues.com) for an 'AI and Materials' event in Saitama, April 2027; no organiser or official site identified.",
+      "review_decision": "exclude",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-10T03:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Aggregator listing (researchleagues.com) for an 'AI and Materials' event in Saitama, April 2027; no organiser or official site identified."
+        }
+      ]
+    },
+    {
+      "id": "web-9152eeff9618735b8f86",
+      "name": "International Conference on Artificial Intelligence and Materials ...",
+      "url": "https://allconferencealert.net/eventdetails?id=101541212",
+      "domain": "allconferencealert.net",
+      "description": "Discover the International Conference on Artificial Intelligence and Materials Science (ICAIMS) to be held on 5th February 2027 in San Francisco, USA. Plan your participation today!",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-10T02:20:29Z",
+      "seen_count": 2,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-12-10T03:30:00Z",
+      "review_note": "Aggregator listing (allconferencealert.net) for an 'ICAIMS' event in San Francisco, February 2027; no organiser or official site identified.",
+      "review_decision": "exclude",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-10T03:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Aggregator listing (allconferencealert.net) for an 'ICAIMS' event in San Francisco, February 2027; no organiser or official site identified."
+        }
+      ]
     },
     {
       "id": "web-61eec2686833e0066102",
@@ -1598,9 +1829,9 @@
         "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 160,
+      "seen_count": 163,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "mof2028"
@@ -1642,9 +1873,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 112,
+      "seen_count": 114,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's machine-learning category directory; the body returns 403, excluded as a directory.",
@@ -1682,9 +1913,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 60,
+      "seen_count": 61,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "A multi-conference calendar on the Linux Foundation site, not one conference; listed external events are not necessarily Foundation-organised.",
@@ -1720,9 +1951,9 @@
         "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-17T09:15:56Z",
-      "seen_count": 33,
+      "seen_count": 34,
       "user_decision": "add",
       "catalogue_event_id": "medpore2027",
       "reviewed_at": "2026-11-23T22:30:00Z",
@@ -1757,9 +1988,9 @@
         "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 57,
+      "seen_count": 58,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -1787,9 +2018,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 133,
+      "seen_count": 135,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's molecular-dynamics category directory; 403, not a single conference.",
@@ -1828,9 +2059,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 74,
+      "seen_count": 77,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "WASET molecular-dynamics category directory; 403, and this entry names no single edition or city.",
@@ -1870,9 +2101,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 95,
+      "seen_count": 96,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's US molecular-dynamics category directory; 403, not a single conference.",
@@ -1908,9 +2139,9 @@
         "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-13T08:01:29Z",
-      "seen_count": 28,
+      "seen_count": 29,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-25T02:45:00Z",
       "review_note": "Past: NEMD 2026 (Non-Equilibrium Molecular Dynamics) at the University of Edinburgh took place in July 2026 (event dated 6 July 2026); no later edition is announced.",
@@ -1945,9 +2176,9 @@
         "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 70,
+      "seen_count": 71,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-24T00:30:00Z",
       "review_note": "Rejected 2026-11-24: the official site still shows a past edition; no 2027 edition is published. Previously accepted, then removed from the catalogue.",
@@ -1992,9 +2223,9 @@
         "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 39,
+      "seen_count": 40,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's porous-materials category directory; 403, not added as a single conference.",
@@ -2030,9 +2261,9 @@
         "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 54,
+      "seen_count": 55,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
     },
@@ -2055,9 +2286,9 @@
         "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "add",
       "catalogue_event_id": "chemistry-world-conference-2027",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -2096,9 +2327,9 @@
         "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 171,
+      "seen_count": 174,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Conference Index's theoretical-chemistry category directory; the body returns 403, excluded as a directory.",
@@ -2136,9 +2367,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 66,
+      "seen_count": 67,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-24T00:30:00Z",
       "review_note": "Rejected 2026-11-24: the official site still shows a past edition; no 2027 edition is published. Previously accepted, then removed from the catalogue.",
@@ -2181,9 +2412,9 @@
         "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "DSC Next's 2026 multi-conference blog; the header now mentions 2027 events, but the body is still the old yearly recommendation list.",
@@ -2219,9 +2450,9 @@
         "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 31,
+      "seen_count": 32,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The session page belongs to FEZA 2026, which has finished and was previously excluded.",
@@ -2257,9 +2488,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 21,
+      "seen_count": 22,
       "user_decision": "add",
       "catalogue_event_id": "wcamd-2027",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -2312,43 +2543,6 @@
           "status": "dismissed",
           "reason": "A news-list entry from Machine Intelligence Research; the title is a list of 2026 AI conferences and the body only partly loads.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-ca850550936ddc271804",
-      "name": "Alchemistry - Free Energy Workshop 2027 - Charity event at 213 ...",
-      "url": "https://zeffy.com/en-US/ticketing/alchemistry-free-energy-workshop--2027",
-      "domain": "zeffy.com",
-      "description": "Join us for Alchemistry - Free Energy Workshop 2027, a fundraising event hosted by Alchemistry on May 3, 2027 at 213 E Grand Ave., South San Francisco, CA 94080, USA. Buy your ticket with Zeffy — 100% of proceeds go to Alchemistry.",
-      "topics": [
-        "simulation and theory"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: workshop",
-        "future year: 2027",
-        "research topic: simulation and theory"
-      ],
-      "queries": [
-        "2027 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-09T02:10:37Z",
-      "first_seen_at": "2026-12-07T02:10:31Z",
-      "seen_count": 3,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-12-09T03:20:00Z",
-      "review_note": "Duplicate: Zeffy ticketing page for Alchemistry 2027 (3 May 2027, South San Francisco), already catalogued as alchemistry-2027 from the official omsf.io page.",
-      "review_decision": "exclude",
-      "review_record": null,
-      "review_history": [
-        {
-          "at": "2026-12-09T03:20:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Duplicate: Zeffy ticketing page for Alchemistry 2027 (3 May 2027, South San Francisco), already catalogued as alchemistry-2027 from the official omsf.io page."
         }
       ]
     },
@@ -2429,46 +2623,6 @@
           "previous_status": "needs_review",
           "status": "accepted",
           "reason": "Both the edition's official homepage and the correct research CFP were read; the submission deadline has passed, but it can still be included as an attendance lead.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-33509885afd4f7b1c7ba",
-      "name": "AI & Machine Learning Conferences: October 2026",
-      "url": "https://eventify.io/blog/ai-and-machine-learning-conferences",
-      "domain": "eventify.io",
-      "description": "Explore the top AI and machine learning conferences from October 2026 through 2027, including dates, locations, pricing, and who should attend each event.",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2026, 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
-        "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")",
-        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-08T11:30:20Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 16,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "Eventify's multi-conference guide; its scope now runs to the end of 2027.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-33509885afd4f7b1c7ba",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Eventify's multi-conference guide; its scope now runs to the end of 2027.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
@@ -3651,9 +3805,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 64,
+      "seen_count": 65,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The official AAAI page confirms this series of events has finished.",
@@ -3690,9 +3844,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-08T11:30:20Z",
-      "seen_count": 6,
+      "seen_count": 8,
       "user_decision": "exclude",
       "reviewed_at": "2026-12-09T03:20:00Z",
       "review_note": "Past: a symposium at the ACS 79th Northwest Regional Meeting (NORM 2026), held 28 June–1 July 2026 in Boise, Idaho.",
@@ -3728,9 +3882,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 200,
+      "seen_count": 202,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "Bibby's multi-discipline countdown tool contains EST. estimated dates and cannot be used directly as conference evidence.",
@@ -3765,9 +3919,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-02T07:42:43Z",
-      "seen_count": 40,
+      "seen_count": 42,
       "user_decision": "add",
       "catalogue_event_id": "ai-drug-discovery-development-2027",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -3801,9 +3955,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "duplicate",
       "duplicate_of_event_ids": [
         "ai4mat-neurips-2026"
@@ -3842,9 +3996,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 104,
+      "seen_count": 106,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The official TMS site clearly gives the earlier edition's dates and that registration has closed; the event has finished.",
@@ -3880,9 +4034,9 @@
         "2026 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 52,
+      "seen_count": 53,
       "reviewed_at": "2026-11-24T03:00:00Z",
       "user_decision": "exclude",
       "review_note": "Past: AMBER2026 ran 13–17 July 2026 in Donostia/San Sebastián; no later edition is announced.",
@@ -3914,9 +4068,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 114,
+      "seen_count": 116,
       "user_decision": "exclude",
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The matching official site confirms the earlier edition has finished; the generic candidate title should not hide the specific past edition.",
@@ -3929,6 +4083,41 @@
           "previous_status": "needs_review",
           "status": "dismissed",
           "reason": "The matching official site confirms the earlier edition has finished; the generic candidate title should not hide the specific past edition.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-540b082015dbe765d629",
+      "name": "Call for Papers | 2025 MRS Fall Meeting & Exhibit | Boston, ...",
+      "url": "https://mrs.org/meetings-events/annual-meetings/archive/2025-mrs-fall-meeting/call-for-papers",
+      "domain": "mrs.org",
+      "description": "Links to the Call for Abstract Submission, Topical Clusters, and List of Symposia planned",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: meeting",
+        "conference planning wording: call for papers, abstract submission"
+      ],
+      "queries": [
+        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-31T07:01:19Z",
+      "seen_count": 55,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "The original link is under /archive/2025-mrs-fall-meeting/, the 2025 edition, not the catalogued 2026 Fall Meeting.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-540b082015dbe765d629",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "The original link is under /archive/2025-mrs-fall-meeting/, the 2025 edition, not the catalogued 2026 Fall Meeting.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
@@ -3949,9 +4138,9 @@
         "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
+      "seen_count": 60,
       "user_decision": "add",
       "catalogue_event_id": "ieee-icc-2027",
       "reviewed_at": "2026-11-03T00:39:14Z",
@@ -3965,6 +4154,384 @@
           "previous_status": "needs_review",
           "status": "accepted",
           "reason": "The official IEEE CFP states this edition's dates and AI/communications themes; can be added as a cross-disciplinary meeting, less relevant than the materials conferences.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-779b04bb18b2d0ef6065",
+      "name": "Catalysis and Chemical Engineering | Conference Series | ...",
+      "url": "https://catalysis.conferenceseries.com/events-list/zeolites-mofs-and-porous-catalytic-materials",
+      "domain": "catalysis.conferenceseries.com",
+      "description": "Porous materials play a vital role in modern catalysis due to their tunable structures and high surface areas. This session covers the design and application of zeolites, MOFs, COFs, and hybrid frameworks. Topics include pore size control, acid site distribution, and framework stability.",
+      "topics": [
+        "MOFs, COFs and porous materials",
+        "materials and characterisation"
+      ],
+      "score": 4,
+      "reasons": [
+        "event wording: conference",
+        "research topic: MOFs, COFs and porous materials, materials and characterisation"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)",
+        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)",
+        "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 70,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "The session page header clearly belongs to Eurocatalysis-2026; its dates have passed, and other conference dates in the sidebar are not treated as this meeting's.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-779b04bb18b2d0ef6065",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "The session page header clearly belongs to Eurocatalysis-2026; its dates have passed, and other conference dates in the sidebar are not treated as this meeting's.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-019d322696b853305dd5",
+      "name": "Materials Science Conference 2027 | Singapore",
+      "url": "https://magnusconferences.com/materials-science",
+      "domain": "magnusconferences.com",
+      "description": "Join Materials Science Conference 2027 in Singapore to explore innovations in materials science, engineering, nanotechnology and advanced materials research.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 60,
+      "user_decision": "duplicate",
+      "duplicate_of_event_ids": [
+        "materials-2027-magnus"
+      ],
+      "duplicate_of_candidate_ids": [],
+      "catalogue_event_id": "materials-2027-magnus",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "Already in the catalogue as materials-2027-magnus, the main conference you previously asked to add.",
+      "review_decision": "duplicate",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-019d322696b853305dd5",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "linked_duplicate",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "Already in the catalogue as materials-2027-magnus, the main conference you previously asked to add.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-d153486281b0f944417b",
+      "name": "Materials Science Conferences 2027 | Material Science & Engineering ...",
+      "url": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai",
+      "domain": "materialsscience.conferenceseries.com",
+      "description": "Join the 9th Global Summit on Material Science and Engineering, September 13–14, 2027, in Rome, Italy, bringing together researchers, engineers, scientists, academics, and industry professionals to explore innovations and emerging developments in materials science and engineering.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference, summit",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
+        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 120,
+      "user_decision": "add",
+      "catalogue_event_id": "material-science-engineering-2027-conference-series",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "The original link is a computational-materials-and-AI session; recommend merging it into the clearly identified main conference.",
+      "review_decision": "add",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-d153486281b0f944417b",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "added",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "The original link is a computational-materials-and-AI session; recommend merging it into the clearly identified main conference.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-7bb62277d1fd050e6bb5",
+      "name": "Molecular Modeling Conferences 2026/2027/2028 - Conference Index",
+      "url": "https://conferenceindex.org/conferences/molecular-modeling",
+      "domain": "conferenceindex.org",
+      "description": "Molecular Modeling Conferences 2026 2027 2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference, symposium, workshop",
+        "future year: 2026, 2027, 2028"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 175,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "Conference Index's molecular-modeling category directory; 403, not a single conference.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-7bb62277d1fd050e6bb5",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Conference Index's molecular-modeling category directory; 403, not a single conference.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-e7c8336d6e33c27f3418",
+      "name": "Molecular Modeling Conferences in 2026/2027/2028",
+      "url": "https://waset.org/molecular-modeling-conferences",
+      "domain": "waset.org",
+      "description": "molecular modeling Conferences 2026/2027/2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference, symposium, workshop",
+        "future year: 2026, 2027, 2028"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")",
+        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 139,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "WASET molecular-modelling category directory; 403, and this entry names no single edition or city.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-e7c8336d6e33c27f3418",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "WASET molecular-modelling category directory; 403, and this entry names no single edition or city.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-110a137fea42b1098151",
+      "name": "NextMove Software | Events",
+      "url": "https://nextmovesoftware.com/events.html",
+      "domain": "nextmovesoftware.com",
+      "description": "273rd ACS National Meeting & Exposition Spring 2027 New Orleans, Louisiana, USA 21st-25th March 2027 · UK-QSAR Spring 2027 Meeting The Nucleus, Chesterford Research Park, Cambridgeshire, UK Thursday 22nd April 2027",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: meeting",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
+        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
+        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-31T07:01:19Z",
+      "seen_count": 106,
+      "user_decision": "exclude",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "NextMove Software's attendance/events list covers several conferences and cannot be treated as one activity.",
+      "review_decision": "exclude",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-110a137fea42b1098151",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "NextMove Software's attendance/events list covers several conferences and cannot be treated as one activity.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-536086b33526e08e86a4",
+      "name": "NIST Artificial Intelligence for Materials Science (AIMS) 2026",
+      "url": "https://nist.gov/system/files/documents/2026/07/13/NIST%20AIMS%202026.pdf",
+      "domain": "nist.gov",
+      "description": "Materials informatics integrates data science, machine learning, and computational tools to accelerate the discovery, design, and optimization of materials by establishing relationships among processing, structure, and properties.",
+      "topics": [
+        "AI and machine learning",
+        "AI for materials and chemistry"
+      ],
+      "score": 4,
+      "reasons": [
+        "future year: 2026",
+        "research topic: AI and machine learning, AI for materials and chemistry",
+        "PDF result requires an official-page check"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-18T08:35:06Z",
+      "seen_count": 37,
+      "reviewed_at": "2026-11-24T03:00:00Z",
+      "user_decision": "exclude",
+      "review_note": "Past: NIST AIMS 2026 took place in mid-2026.",
+      "review_decision": "exclude",
+      "review_history": [
+        {
+          "at": "2026-11-24T03:00:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Past: NIST AIMS 2026 took place in mid-2026."
+        }
+      ]
+    },
+    {
+      "id": "web-a96d014406fa49a91831",
+      "name": "Pre-Symposium of ZMPC2027 & International Symposium on Porous ...",
+      "url": "https://ncat.iir.isct.ac.jp/2027",
+      "domain": "ncat.iir.isct.ac.jp",
+      "description": "Pre-Symposium of ZMPC2027 & ISPM2027, Tokyo, July 23, 2027",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: symposium",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-08T02:10:36Z",
+      "seen_count": 5,
+      "user_decision": "add",
+      "reviewed_at": "2026-12-09T03:20:00Z",
+      "review_note": "Accepted: official page announces the Pre-Symposium of ZMPC2027 & ISPM2027, Friday 23 July 2027, Sanjo Conference Hall, University of Tokyo; registration deadline 30 June 2027. Added as ispm2027-pre-zmpc2027.",
+      "review_decision": "add",
+      "catalogue_event_id": "ispm2027-pre-zmpc2027",
+      "review_history": [
+        {
+          "at": "2026-12-09T03:20:00Z",
+          "action": "accepted",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "Accepted: official page announces the Pre-Symposium of ZMPC2027 & ISPM2027, Friday 23 July 2027, Sanjo Conference Hall, University of Tokyo; registration deadline 30 June 2027. Added as ispm2027-pre-zmpc2027."
+        }
+      ]
+    },
+    {
+      "id": "web-c848fa0c0973e23a6c89",
+      "name": "Ranked 1 Materials Science Conferences 2027 Europe | Nanotechnology ...",
+      "url": "https://materialsscienceconference.com/",
+      "domain": "materialsscienceconference.com",
+      "description": "Discover and Nurture Powerful Concepts at 2027 Materials Science Conferences and Nanotechnology Conferences with Speakers and Delegates from Europe, USA, Canada, Japan, Asia, and Middle East. Parallel sessions include Nanomaterials, Materials Research and Emerging Materials Conferences.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
+        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-27T21:11:15Z",
+      "seen_count": 102,
+      "user_decision": "add",
+      "catalogue_event_id": "advanced-materials-world-congress-2027",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "Although the original title is a 2026 promotional title, the current body clearly describes the 2027 edition; it is not just an aggregator.",
+      "review_decision": "add",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-c848fa0c0973e23a6c89",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "added",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "Although the original title is a 2026 promotional title, the current body clearly describes the 2027 edition; it is not just an aggregator.",
+          "record": "data/candidate-review-decisions-2026-11-03.json"
+        }
+      ]
+    },
+    {
+      "id": "web-83aed8d8ad084f172578",
+      "name": "Top Chemistry Conferences 2027 | USA Europe | Asia | Australia ...",
+      "url": "https://chemistryconferences.com/",
+      "domain": "chemistryconferences.com",
+      "description": "Network with world-renowned experts and pioneers in chemistry as you discover groundbreaking research at Global Chemistry Conferences in 2027-including Europe, North America, Asia-Pacific, the Middle East and beyond.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
+        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
+        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
+      ],
+      "status": "accepted",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-10-29T07:08:30Z",
+      "seen_count": 97,
+      "user_decision": "add",
+      "catalogue_event_id": "advanced-chemistry-world-congress-2027",
+      "reviewed_at": "2026-11-03T00:39:14Z",
+      "review_note": "The title looks like a generic directory, but the body describes one specific 2027 chemistry conference, so it should not be excluded on the title alone.",
+      "review_decision": "add",
+      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-83aed8d8ad084f172578",
+      "review_history": [
+        {
+          "at": "2026-11-03T00:39:14Z",
+          "action": "added",
+          "previous_status": "needs_review",
+          "status": "accepted",
+          "reason": "The title looks like a generic directory, but the body describes one specific 2027 chemistry conference, so it should not be excluded on the title alone.",
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
@@ -4040,307 +4607,6 @@
       ]
     },
     {
-      "id": "web-019d322696b853305dd5",
-      "name": "Materials Science Conference 2027 | Singapore",
-      "url": "https://magnusconferences.com/materials-science",
-      "domain": "magnusconferences.com",
-      "description": "Join Materials Science Conference 2027 in Singapore to explore innovations in materials science, engineering, nanotechnology and advanced materials research.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 59,
-      "user_decision": "duplicate",
-      "duplicate_of_event_ids": [
-        "materials-2027-magnus"
-      ],
-      "duplicate_of_candidate_ids": [],
-      "catalogue_event_id": "materials-2027-magnus",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "Already in the catalogue as materials-2027-magnus, the main conference you previously asked to add.",
-      "review_decision": "duplicate",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-019d322696b853305dd5",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "linked_duplicate",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "Already in the catalogue as materials-2027-magnus, the main conference you previously asked to add.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-d153486281b0f944417b",
-      "name": "Materials Science Conferences 2027 | Material Science & Engineering ...",
-      "url": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai",
-      "domain": "materialsscience.conferenceseries.com",
-      "description": "Join the 9th Global Summit on Material Science and Engineering, September 13–14, 2027, in Rome, Italy, bringing together researchers, engineers, scientists, academics, and industry professionals to explore innovations and emerging developments in materials science and engineering.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference, summit",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
-        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 118,
-      "user_decision": "add",
-      "catalogue_event_id": "material-science-engineering-2027-conference-series",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "The original link is a computational-materials-and-AI session; recommend merging it into the clearly identified main conference.",
-      "review_decision": "add",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-d153486281b0f944417b",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "added",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "The original link is a computational-materials-and-AI session; recommend merging it into the clearly identified main conference.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-7bb62277d1fd050e6bb5",
-      "name": "Molecular Modeling Conferences 2026/2027/2028 - Conference Index",
-      "url": "https://conferenceindex.org/conferences/molecular-modeling",
-      "domain": "conferenceindex.org",
-      "description": "Molecular Modeling Conferences 2026 2027 2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference, symposium, workshop",
-        "future year: 2026, 2027, 2028"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 173,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "Conference Index's molecular-modeling category directory; 403, not a single conference.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-7bb62277d1fd050e6bb5",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Conference Index's molecular-modeling category directory; 403, not a single conference.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-e7c8336d6e33c27f3418",
-      "name": "Molecular Modeling Conferences in 2026/2027/2028",
-      "url": "https://waset.org/molecular-modeling-conferences",
-      "domain": "waset.org",
-      "description": "molecular modeling Conferences 2026/2027/2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference, symposium, workshop",
-        "future year: 2026, 2027, 2028"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")",
-        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 136,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "WASET molecular-modelling category directory; 403, and this entry names no single edition or city.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-e7c8336d6e33c27f3418",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "WASET molecular-modelling category directory; 403, and this entry names no single edition or city.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-536086b33526e08e86a4",
-      "name": "NIST Artificial Intelligence for Materials Science (AIMS) 2026",
-      "url": "https://nist.gov/system/files/documents/2026/07/13/NIST%20AIMS%202026.pdf",
-      "domain": "nist.gov",
-      "description": "Materials informatics integrates data science, machine learning, and computational tools to accelerate the discovery, design, and optimization of materials by establishing relationships among processing, structure, and properties.",
-      "topics": [
-        "AI and machine learning",
-        "AI for materials and chemistry"
-      ],
-      "score": 4,
-      "reasons": [
-        "future year: 2026",
-        "research topic: AI and machine learning, AI for materials and chemistry",
-        "PDF result requires an official-page check"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-11-18T08:35:06Z",
-      "seen_count": 36,
-      "reviewed_at": "2026-11-24T03:00:00Z",
-      "user_decision": "exclude",
-      "review_note": "Past: NIST AIMS 2026 took place in mid-2026.",
-      "review_decision": "exclude",
-      "review_history": [
-        {
-          "at": "2026-11-24T03:00:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Past: NIST AIMS 2026 took place in mid-2026."
-        }
-      ]
-    },
-    {
-      "id": "web-a96d014406fa49a91831",
-      "name": "Pre-Symposium of ZMPC2027 & International Symposium on Porous ...",
-      "url": "https://ncat.iir.isct.ac.jp/2027",
-      "domain": "ncat.iir.isct.ac.jp",
-      "description": "Pre-Symposium of ZMPC2027 & ISPM2027, Tokyo, July 23, 2027",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: symposium",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-08T02:10:36Z",
-      "seen_count": 4,
-      "user_decision": "add",
-      "reviewed_at": "2026-12-09T03:20:00Z",
-      "review_note": "Accepted: official page announces the Pre-Symposium of ZMPC2027 & ISPM2027, Friday 23 July 2027, Sanjo Conference Hall, University of Tokyo; registration deadline 30 June 2027. Added as ispm2027-pre-zmpc2027.",
-      "review_decision": "add",
-      "catalogue_event_id": "ispm2027-pre-zmpc2027",
-      "review_history": [
-        {
-          "at": "2026-12-09T03:20:00Z",
-          "action": "accepted",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "Accepted: official page announces the Pre-Symposium of ZMPC2027 & ISPM2027, Friday 23 July 2027, Sanjo Conference Hall, University of Tokyo; registration deadline 30 June 2027. Added as ispm2027-pre-zmpc2027."
-        }
-      ]
-    },
-    {
-      "id": "web-c848fa0c0973e23a6c89",
-      "name": "Ranked 1 Materials Science Conferences 2027 Europe | Nanotechnology ...",
-      "url": "https://materialsscienceconference.com/",
-      "domain": "materialsscienceconference.com",
-      "description": "Discover and Nurture Powerful Concepts at 2027 Materials Science Conferences and Nanotechnology Conferences with Speakers and Delegates from Europe, USA, Canada, Japan, Asia, and Middle East. Parallel sessions include Nanomaterials, Materials Research and Emerging Materials Conferences.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
-        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 100,
-      "user_decision": "add",
-      "catalogue_event_id": "advanced-materials-world-congress-2027",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "Although the original title is a 2026 promotional title, the current body clearly describes the 2027 edition; it is not just an aggregator.",
-      "review_decision": "add",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-c848fa0c0973e23a6c89",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "added",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "Although the original title is a 2026 promotional title, the current body clearly describes the 2027 edition; it is not just an aggregator.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-83aed8d8ad084f172578",
-      "name": "Top Chemistry Conferences 2027 | USA Europe | Asia | Australia ...",
-      "url": "https://chemistryconferences.com/",
-      "domain": "chemistryconferences.com",
-      "description": "Network with world-renowned experts and pioneers in chemistry as you discover groundbreaking research at Global Chemistry Conferences in 2027-including Europe, North America, Asia-Pacific, the Middle East and beyond.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
-        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
-      ],
-      "status": "accepted",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-10-29T07:08:30Z",
-      "seen_count": 94,
-      "user_decision": "add",
-      "catalogue_event_id": "advanced-chemistry-world-congress-2027",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "The title looks like a generic directory, but the body describes one specific 2027 chemistry conference, so it should not be excluded on the title alone.",
-      "review_decision": "add",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-83aed8d8ad084f172578",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "added",
-          "previous_status": "needs_review",
-          "status": "accepted",
-          "reason": "The title looks like a generic directory, but the body describes one specific 2027 chemistry conference, so it should not be excluded on the title alone.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
       "id": "web-01de502ac41834737358",
       "name": "AICMSN2027 | Materials Science Conference | Materials Science and ...",
       "url": "https://aicmsn2027.synergiasummits.com/",
@@ -4402,78 +4668,6 @@
       ]
     },
     {
-      "id": "web-540b082015dbe765d629",
-      "name": "Call for Papers | 2025 MRS Fall Meeting & Exhibit | Boston, ...",
-      "url": "https://mrs.org/meetings-events/annual-meetings/archive/2025-mrs-fall-meeting/call-for-papers",
-      "domain": "mrs.org",
-      "description": "Links to the Call for Abstract Submission, Topical Clusters, and List of Symposia planned",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: meeting",
-        "conference planning wording: call for papers, abstract submission"
-      ],
-      "queries": [
-        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-09T02:10:37Z",
-      "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 54,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "The original link is under /archive/2025-mrs-fall-meeting/, the 2025 edition, not the catalogued 2026 Fall Meeting.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-540b082015dbe765d629",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "The original link is under /archive/2025-mrs-fall-meeting/, the 2025 edition, not the catalogued 2026 Fall Meeting.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
-      "id": "web-110a137fea42b1098151",
-      "name": "NextMove Software | Events",
-      "url": "https://nextmovesoftware.com/events.html",
-      "domain": "nextmovesoftware.com",
-      "description": "273rd ACS National Meeting & Exposition Spring 2027 New Orleans, Louisiana, USA 21st-25th March 2027 · UK-QSAR Spring 2027 Meeting The Nucleus, Chesterford Research Park, Cambridgeshire, UK Thursday 22nd April 2027",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: meeting",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
-        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
-        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-08T11:30:20Z",
-      "first_seen_at": "2026-10-31T07:01:19Z",
-      "seen_count": 105,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "NextMove Software's attendance/events list covers several conferences and cannot be treated as one activity.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-110a137fea42b1098151",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "NextMove Software's attendance/events list covers several conferences and cannot be treated as one activity.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
-        }
-      ]
-    },
-    {
       "id": "web-b18398e2fc254e28794b",
       "name": "3rd World Congress on Artificial Intelligence in Materials & ...",
       "url": "https://programmaster.org/PM/PM.nsf/UpcomingSymposia/B491A9028AA1406085258B270063F2D7?OpenDocument=&ParentUNID=C3C10BB4D9F0F19A85258B270062975A",
@@ -4506,46 +4700,6 @@
           "previous_status": "needs_review",
           "status": "dismissed",
           "reason": "Past: TMS AIM 2025 (3rd World Congress on AI in Materials & Manufacturing)."
-        }
-      ]
-    },
-    {
-      "id": "web-779b04bb18b2d0ef6065",
-      "name": "Catalysis and Chemical Engineering | Conference Series | ...",
-      "url": "https://catalysis.conferenceseries.com/events-list/zeolites-mofs-and-porous-catalytic-materials",
-      "domain": "catalysis.conferenceseries.com",
-      "description": "Porous materials play a vital role in modern catalysis due to their tunable structures and high surface areas. This session covers the design and application of zeolites, MOFs, COFs, and hybrid frameworks. Topics include pore size control, acid site distribution, and framework stability.",
-      "topics": [
-        "MOFs, COFs and porous materials",
-        "materials and characterisation"
-      ],
-      "score": 4,
-      "reasons": [
-        "event wording: conference",
-        "research topic: MOFs, COFs and porous materials, materials and characterisation"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)",
-        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)",
-        "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-05T02:11:31Z",
-      "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 69,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-11-03T00:39:14Z",
-      "review_note": "The session page header clearly belongs to Eurocatalysis-2026; its dates have passed, and other conference dates in the sidebar are not treated as this meeting's.",
-      "review_decision": "exclude",
-      "review_record": "data/candidate-review-decisions-2026-11-03.json#web-779b04bb18b2d0ef6065",
-      "review_history": [
-        {
-          "at": "2026-11-03T00:39:14Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "The session page header clearly belongs to Eurocatalysis-2026; its dates have passed, and other conference dates in the sidebar are not treated as this meeting's.",
-          "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
     },
@@ -5116,9 +5270,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 1
+      "seen_count": 2
     },
     {
       "id": "web-9309305fc468c5f690da",
@@ -5170,25 +5324,25 @@
       "seen_count": 12
     },
     {
-      "id": "web-bc336d15d92e617080f2",
-      "name": "2027 New Materials Conference Call for Papers: Quarterly Schedule, ...",
-      "url": "https://iconf.org/news/951",
-      "domain": "iconf.org",
-      "description": "Browse the 2027 new materials conference call for papers calendar cove",
+      "id": "web-4da1649eb90742cd61ec",
+      "name": "2027 Spring Meeting & Exhibit | EMRS",
+      "url": "https://european-mrs.com/meetings/2027-spring-meeting-exhibit",
+      "domain": "european-mrs.com",
+      "description": "Abstract submission is now open!The deadline for abstract submission is Wednesday, 20 January 2027, at 23:59 (Paris time). To ensure fairness to all prospective authors, no late submissions will be accepted.",
       "topics": [],
       "score": 6,
       "reasons": [
-        "event wording: conference",
-        "conference planning wording: call for papers",
+        "event wording: meeting",
+        "conference planning wording: abstract submission",
         "future year: 2027"
       ],
       "queries": [
         "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-02T02:11:22Z",
-      "seen_count": 9
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-30T09:16:35Z",
+      "seen_count": 2
     },
     {
       "id": "web-40db3ee8fc1aefb8369e",
@@ -5210,9 +5364,9 @@
         "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-28T02:10:31Z",
-      "seen_count": 22
+      "seen_count": 23
     },
     {
       "id": "web-6339b468439ebb2f137a",
@@ -5231,9 +5385,9 @@
         "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-10T08:27:32Z",
-      "seen_count": 32
+      "seen_count": 33
     },
     {
       "id": "web-680e419978180fe283a1",
@@ -5254,9 +5408,30 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-02T02:11:22Z",
+      "seen_count": 24
+    },
+    {
+      "id": "web-bc336d15d92e617080f2",
+      "name": "2027 New Materials Conference Call for Papers: Quarterly Schedule, ...",
+      "url": "https://iconf.org/news/951",
+      "domain": "iconf.org",
+      "description": "Browse the 2027 new materials conference call for papers calendar cove",
+      "topics": [],
+      "score": 6,
+      "reasons": [
+        "event wording: conference",
+        "conference planning wording: call for papers",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
+      ],
+      "status": "needs_review",
       "last_seen_at": "2026-12-10T02:20:29Z",
       "first_seen_at": "2026-12-02T02:11:22Z",
-      "seen_count": 21
+      "seen_count": 9
     },
     {
       "id": "web-adf266bc953ad3d8f563",
@@ -5379,27 +5554,6 @@
       "seen_count": 4
     },
     {
-      "id": "web-4da1649eb90742cd61ec",
-      "name": "2027 Spring Meeting & Exhibit | EMRS",
-      "url": "https://european-mrs.com/meetings/2027-spring-meeting-exhibit",
-      "domain": "european-mrs.com",
-      "description": "Abstract submission is now open!The deadline for abstract submission is Wednesday, 20 January 2027, at 23:59 (Paris time). To ensure fairness to all prospective authors, no late submissions will be accepted.",
-      "topics": [],
-      "score": 6,
-      "reasons": [
-        "event wording: meeting",
-        "conference planning wording: abstract submission",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-11-30T09:16:35Z",
-      "first_seen_at": "2026-11-30T09:16:35Z",
-      "seen_count": 1
-    },
-    {
       "id": "web-f594a1b66658065c2990",
       "name": "Call for Papers · CHIL 2027",
       "url": "https://chil.ahli.cc/submit/call-for-papers",
@@ -5487,9 +5641,9 @@
         "2026 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 18
+      "seen_count": 19
     },
     {
       "id": "web-8b22e797953f1a8f15a3",
@@ -5510,9 +5664,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 19
+      "seen_count": 20
     },
     {
       "id": "web-7dbf3b73c25ce29a2ebc",
@@ -5533,9 +5687,9 @@
         "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-05T07:56:45Z",
-      "seen_count": 49
+      "seen_count": 50
     },
     {
       "id": "web-402dbddc7a3faa4b4ccc",
@@ -5557,9 +5711,55 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-05T02:11:31Z",
-      "seen_count": 15
+      "seen_count": 16
+    },
+    {
+      "id": "web-6a8a943dfb0adaa49d80",
+      "name": "2027 Pharma, Biotech & AI Conference Directory | IntuitionLabs",
+      "url": "https://intuitionlabs.ai/conferences",
+      "domain": "intuitionlabs.ai",
+      "description": "Find 2027 global pharma, biotech and AI-for-biotech meetings. Filter by topic, month, location and format; check organizer details and browse past editions.",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference, meeting",
+        "future year: 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-10T14:59:02Z",
+      "seen_count": 1
+    },
+    {
+      "id": "web-774ec58e3192fb434478",
+      "name": "2028 IEEE International Workshop on Machine Learning for Signal ...",
+      "url": "https://signalprocessingsociety.org/events/2028-ieee-international-workshop-machine-learning-signal-processing",
+      "domain": "signalprocessingsociety.org",
+      "description": "Date: 10-13 September 2028Location: Xi'an, China ConferencePaper Submission Deadline: TBDWebsite: TBD",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference, workshop",
+        "future year: 2028",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-06T02:10:44Z",
+      "seen_count": 8
     },
     {
       "id": "web-6bb1a38f6d01ae9a118a",
@@ -5580,9 +5780,9 @@
         "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-04T07:32:09Z",
-      "seen_count": 33
+      "seen_count": 34
     },
     {
       "id": "web-18ebc31314d88c0d6e38",
@@ -5604,9 +5804,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-02T22:15:54Z",
-      "seen_count": 18
+      "seen_count": 19
     },
     {
       "id": "web-fed9223f8d7010a91114",
@@ -5628,9 +5828,9 @@
         "2027 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-04T07:32:09Z",
-      "seen_count": 56
+      "seen_count": 57
     },
     {
       "id": "web-d9def868c2c14a1597a6",
@@ -5651,9 +5851,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-02T02:11:22Z",
-      "seen_count": 8
+      "seen_count": 9
     },
     {
       "id": "web-f4bedcacd0f2bce49d5f",
@@ -5675,9 +5875,9 @@
         "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 2
+      "seen_count": 3
     },
     {
       "id": "web-e706f8a41f1e33677f0f",
@@ -5700,9 +5900,9 @@
         "2028 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 83
+      "seen_count": 84
     },
     {
       "id": "web-8352d0352cce3a521840",
@@ -5723,9 +5923,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 20
+      "seen_count": 21
     },
     {
       "id": "web-2fe86b8b0eddfb4f003a",
@@ -5748,87 +5948,9 @@
         "2026 (conference OR workshop OR school) (CECAM OR CCP5 OR CCPBioSim OR BioExcel) (simulation OR modelling OR dynamics)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 39
-    },
-    {
-      "id": "web-d21f88287066b0dac1d4",
-      "name": "Computational Chemistry Conferences in 2026/2027/2028",
-      "url": "https://waset.org/computational-chemistry-conferences",
-      "domain": "waset.org",
-      "description": "computational chemistry Conferences 2026/2027/2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-      "topics": [
-        "simulation and theory"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference, symposium, workshop",
-        "future year: 2026, 2027, 2028",
-        "research topic: simulation and theory"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
-        "2027 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")",
-        "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)",
-        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 5,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-12-10T03:30:00Z",
-      "review_note": "WASET computational-chemistry topic index; WASET series are excluded as non-academic commercial events.",
-      "review_decision": "exclude",
-      "review_record": null,
-      "review_history": [
-        {
-          "at": "2026-12-10T03:30:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "WASET computational-chemistry topic index; WASET series are excluded as non-academic commercial events."
-        }
-      ]
-    },
-    {
-      "id": "web-0eca7970546f17c4a03d",
-      "name": "Computational Chemistry Conferences in USA 2026/2027/2028 - ...",
-      "url": "https://conferenceindex.org/conferences/computational-chemistry/united-states",
-      "domain": "conferenceindex.org",
-      "description": "Computational Chemistry Conferences in USA 2026 2027 2028 is for the researchers, scientists, scholars, engineers, academic, scientific and university practitioners to present research activities that might want to attend events, meetings, seminars, congresses, workshops, summit, and symposiums.",
-      "topics": [
-        "simulation and theory"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference, symposium, workshop",
-        "future year: 2026, 2027, 2028",
-        "research topic: simulation and theory"
-      ],
-      "queries": [
-        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 1,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-12-10T03:30:00Z",
-      "review_note": "Aggregator listing (conferenceindex.org) of US computational chemistry conferences, not an official conference page.",
-      "review_decision": "exclude",
-      "review_record": null,
-      "review_history": [
-        {
-          "at": "2026-12-10T03:30:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Aggregator listing (conferenceindex.org) of US computational chemistry conferences, not an official conference page."
-        }
-      ]
+      "seen_count": 41
     },
     {
       "id": "web-9801a5323c537feb5c3f",
@@ -5850,9 +5972,9 @@
         "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-27T21:11:15Z",
-      "seen_count": 78,
+      "seen_count": 80,
       "reviewed_at": "2026-11-03T00:39:14Z",
       "review_note": "The official site lists the online main meeting and several symposia in other places in one table, so it cannot yet be treated as a single in-person UK/European conference.",
       "review_decision": "pending",
@@ -5867,6 +5989,30 @@
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
+    },
+    {
+      "id": "web-40ac7861315efd03a4ac",
+      "name": "Conference Talks",
+      "url": "https://cnislab.com/conference-talks",
+      "domain": "cnislab.com",
+      "description": "S Muthu Krishnan and Jayant K Singh, \"Exploring cascaded adsorption cooling cycles with MOF- hydrocarbon integration: An accelerated computational framework using Bayesian Optimisation and Monte Carlo simulations\"RARE2025, Khajuraho, 2025 · Riya Sharma, S Muthu Krishnan and Jayant K Singh, ...",
+      "topics": [
+        "MOFs, COFs and porous materials",
+        "adsorption and separations",
+        "simulation and theory"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "research topic: MOFs, COFs and porous materials, adsorption and separations, simulation and theory"
+      ],
+      "queries": [
+        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-05T07:56:45Z",
+      "seen_count": 49
     },
     {
       "id": "web-dd89ee3f8a31ec319209",
@@ -5887,9 +6033,9 @@
         "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-29T02:10:50Z",
-      "seen_count": 17
+      "seen_count": 18
     },
     {
       "id": "web-e5c464c82b2254f88b96",
@@ -5910,9 +6056,9 @@
         "2026 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 18
+      "seen_count": 19
     },
     {
       "id": "web-ae1e66562c3a4a70fedb",
@@ -5933,9 +6079,9 @@
         "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-05T07:56:45Z",
-      "seen_count": 23
+      "seen_count": 24
     },
     {
       "id": "web-32f1e8d175287e934fbc",
@@ -5957,86 +6103,9 @@
         "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-17T09:15:56Z",
-      "seen_count": 42
-    },
-    {
-      "id": "web-016034b6ad8a3eb4c0a3",
-      "name": "International Conference on Artificial Intelligence and Materials ...",
-      "url": "https://researchleagues.com/event/list-session-tracks.php?id=102020664",
-      "domain": "researchleagues.com",
-      "description": "1 7178835943 | [email protected] | Academic Partnership · 22nd - 23rd April, 2027 | Saitama, Japan",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")",
-        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
-        "2028 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 4,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-12-10T03:30:00Z",
-      "review_note": "Aggregator listing (researchleagues.com) for an 'AI and Materials' event in Saitama, April 2027; no organiser or official site identified.",
-      "review_decision": "exclude",
-      "review_record": null,
-      "review_history": [
-        {
-          "at": "2026-12-10T03:30:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Aggregator listing (researchleagues.com) for an 'AI and Materials' event in Saitama, April 2027; no organiser or official site identified."
-        }
-      ]
-    },
-    {
-      "id": "web-9152eeff9618735b8f86",
-      "name": "International Conference on Artificial Intelligence and Materials ...",
-      "url": "https://allconferencealert.net/eventdetails?id=101541212",
-      "domain": "allconferencealert.net",
-      "description": "Discover the International Conference on Artificial Intelligence and Materials Science (ICAIMS) to be held on 5th February 2027 in San Francisco, USA. Plan your participation today!",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-12-10T02:20:29Z",
-      "seen_count": 1,
-      "user_decision": "exclude",
-      "reviewed_at": "2026-12-10T03:30:00Z",
-      "review_note": "Aggregator listing (allconferencealert.net) for an 'ICAIMS' event in San Francisco, February 2027; no organiser or official site identified.",
-      "review_decision": "exclude",
-      "review_record": null,
-      "review_history": [
-        {
-          "at": "2026-12-10T03:30:00Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Aggregator listing (allconferencealert.net) for an 'ICAIMS' event in San Francisco, February 2027; no organiser or official site identified."
-        }
-      ]
+      "seen_count": 43
     },
     {
       "id": "web-b775e30feb8018231193",
@@ -6060,9 +6129,9 @@
         "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 34
+      "seen_count": 35
     },
     {
       "id": "web-2d068a5831e3e4425f50",
@@ -6083,9 +6152,9 @@
         "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 18
+      "seen_count": 19
     },
     {
       "id": "web-8b3e872797ef02ab8621",
@@ -6107,9 +6176,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 65
+      "seen_count": 66
     },
     {
       "id": "web-faf26453bb9e1ac102c4",
@@ -6131,9 +6200,9 @@
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 59
+      "seen_count": 60
     },
     {
       "id": "web-caab60dad3f09f7cb9d1",
@@ -6155,56 +6224,9 @@
         "2028 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 36
-    },
-    {
-      "id": "web-774ec58e3192fb434478",
-      "name": "2028 IEEE International Workshop on Machine Learning for Signal ...",
-      "url": "https://signalprocessingsociety.org/events/2028-ieee-international-workshop-machine-learning-signal-processing",
-      "domain": "signalprocessingsociety.org",
-      "description": "Date: 10-13 September 2028Location: Xi'an, China ConferencePaper Submission Deadline: TBDWebsite: TBD",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference, workshop",
-        "future year: 2028",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2028 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-09T02:10:37Z",
-      "first_seen_at": "2026-12-06T02:10:44Z",
-      "seen_count": 7
-    },
-    {
-      "id": "web-40ac7861315efd03a4ac",
-      "name": "Conference Talks",
-      "url": "https://cnislab.com/conference-talks",
-      "domain": "cnislab.com",
-      "description": "S Muthu Krishnan and Jayant K Singh, \"Exploring cascaded adsorption cooling cycles with MOF- hydrocarbon integration: An accelerated computational framework using Bayesian Optimisation and Monte Carlo simulations\"RARE2025, Khajuraho, 2025 · Riya Sharma, S Muthu Krishnan and Jayant K Singh, ...",
-      "topics": [
-        "MOFs, COFs and porous materials",
-        "adsorption and separations",
-        "simulation and theory"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "research topic: MOFs, COFs and porous materials, adsorption and separations, simulation and theory"
-      ],
-      "queries": [
-        "2028 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-09T02:10:37Z",
-      "first_seen_at": "2026-11-05T07:56:45Z",
-      "seen_count": 48
+      "seen_count": 38
     },
     {
       "id": "web-67dfb595f5941bb162ef",
@@ -6913,9 +6935,9 @@
         "2026 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-06T07:57:45Z",
-      "seen_count": 48
+      "seen_count": 49
     },
     {
       "id": "web-b07687e5f45fc97d6692",
@@ -6933,9 +6955,9 @@
         "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 52
+      "seen_count": 53
     },
     {
       "id": "web-4d6ce09718afc0670767",
@@ -6953,9 +6975,9 @@
         "2026 (conference OR symposium OR workshop) (\"artificial intelligence\" OR \"machine learning\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-12-02T22:15:54Z",
-      "seen_count": 3
+      "seen_count": 4
     },
     {
       "id": "web-ef0f305305b578149ffa",
@@ -6975,9 +6997,9 @@
         "2028 (conference OR workshop OR school) (CECAM OR CCP5 OR CCPBioSim OR BioExcel) (simulation OR modelling OR dynamics)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-10T08:27:32Z",
-      "seen_count": 93
+      "seen_count": 94
     },
     {
       "id": "web-87a2e589802485bff6ce",
@@ -6995,9 +7017,9 @@
         "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 42
+      "seen_count": 43
     },
     {
       "id": "web-edce28b859c91f20788a",
@@ -7015,9 +7037,9 @@
         "2026 (conference OR symposium OR workshop) (adsorption OR separations OR \"molecular simulation\" OR \"computational chemistry\")"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-11-28T02:10:31Z",
-      "seen_count": 6
+      "seen_count": 7
     },
     {
       "id": "web-ee952f78c6c39a1c9167",
@@ -7039,9 +7061,9 @@
         "2028 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
       ],
       "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
+      "last_seen_at": "2026-12-10T14:59:02Z",
       "first_seen_at": "2026-10-28T06:53:21Z",
-      "seen_count": 18,
+      "seen_count": 19,
       "reviewed_at": "2026-11-03T00:39:14Z",
       "user_decision": "keep",
       "review_note": "You previously asked to keep this; the official series page now shows two editions, but the specific edition still needs choosing and its academic organisers/programme verifying.",
@@ -7057,6 +7079,99 @@
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
+    },
+    {
+      "id": "web-f6ecf8a3100669b0b22e",
+      "name": "ONLINE: Advanced GROMACS workshop – BioExcel – Centre of ...",
+      "url": "https://bioexcel.eu/events/online-advanced-gromacs-workshop",
+      "domain": "bioexcel.eu",
+      "description": "This course gives advanced practical tips on how to run GROMACS MD simulations efficiently on modern hardware including both CPUs and GPUs. In addition to speeding up MD simulations, also workflow automation, advanced sampling techniques and future developments are discussed.",
+      "topics": [
+        "simulation and theory",
+        "automation and digital chemistry"
+      ],
+      "score": 4,
+      "reasons": [
+        "event wording: workshop",
+        "research topic: simulation and theory, automation and digital chemistry"
+      ],
+      "queries": [
+        "2026 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)",
+        "2027 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)",
+        "2028 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-03T01:22:50Z",
+      "seen_count": 112
+    },
+    {
+      "id": "web-7a49ba114a1483c25137",
+      "name": "Symposium Sessions | 2026 MRS Fall Meeting & Exhibit | Boston, ...",
+      "url": "https://mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting-exhibit/symposium-sessions",
+      "domain": "mrs.org",
+      "description": "Links to the Meeting program, tutorial sessions, and symposia information.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: symposium, meeting",
+        "future year: 2026"
+      ],
+      "queries": [
+        "2026 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-12-05T08:39:20Z",
+      "seen_count": 7
+    },
+    {
+      "id": "web-a5fc43080868c2660d4d",
+      "name": "Upcoming Events – aichemy",
+      "url": "https://aichemy.ac.uk/our-events",
+      "domain": "aichemy.ac.uk",
+      "description": "The Robotics and AI for Materials Chemistry Winter School is a five-day intensive training programme focused on digital and automated chemistry, robotic systems, and AI-driven scientific discovery · This three-day workshop will gather established experts and early-career researchers for a ...",
+      "topics": [
+        "AI for materials and chemistry",
+        "materials and characterisation"
+      ],
+      "score": 4,
+      "reasons": [
+        "event wording: workshop, school",
+        "research topic: AI for materials and chemistry, materials and characterisation"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-04T07:32:09Z",
+      "seen_count": 15
+    },
+    {
+      "id": "web-911829bbe0083444c4a1",
+      "name": "Workshops | i-CoMSE",
+      "url": "https://i-comse.org/workshops",
+      "domain": "i-comse.org",
+      "description": "Description: This workshop will provide an overview of machine learning tools applied to study molecular systems with a focus on computational molecular science. It will feature a mix of lectures and hands-on exercises running machine learning algorithms with molecular simulations on national ...",
+      "topics": [
+        "AI and machine learning",
+        "simulation and theory"
+      ],
+      "score": 4,
+      "reasons": [
+        "event wording: workshop",
+        "research topic: AI and machine learning, simulation and theory"
+      ],
+      "queries": [
+        "2027 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")",
+        "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")",
+        "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
+      ],
+      "status": "needs_review",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-03T01:22:50Z",
+      "seen_count": 105
     },
     {
       "id": "web-477faf0c1e43639b313d",
@@ -7080,54 +7195,6 @@
       "seen_count": 15
     },
     {
-      "id": "web-f6ecf8a3100669b0b22e",
-      "name": "ONLINE: Advanced GROMACS workshop – BioExcel – Centre of ...",
-      "url": "https://bioexcel.eu/events/online-advanced-gromacs-workshop",
-      "domain": "bioexcel.eu",
-      "description": "This course gives advanced practical tips on how to run GROMACS MD simulations efficiently on modern hardware including both CPUs and GPUs. In addition to speeding up MD simulations, also workflow automation, advanced sampling techniques and future developments are discussed.",
-      "topics": [
-        "simulation and theory",
-        "automation and digital chemistry"
-      ],
-      "score": 4,
-      "reasons": [
-        "event wording: workshop",
-        "research topic: simulation and theory, automation and digital chemistry"
-      ],
-      "queries": [
-        "2026 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)",
-        "2027 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)",
-        "2028 (conference OR workshop OR course) (\"biomolecular simulation\" OR GROMACS OR LAMMPS OR PLUMED)"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 110
-    },
-    {
-      "id": "web-a5fc43080868c2660d4d",
-      "name": "Upcoming Events – aichemy",
-      "url": "https://aichemy.ac.uk/our-events",
-      "domain": "aichemy.ac.uk",
-      "description": "The Robotics and AI for Materials Chemistry Winter School is a five-day intensive training programme focused on digital and automated chemistry, robotic systems, and AI-driven scientific discovery · This three-day workshop will gather established experts and early-career researchers for a ...",
-      "topics": [
-        "AI for materials and chemistry",
-        "materials and characterisation"
-      ],
-      "score": 4,
-      "reasons": [
-        "event wording: workshop, school",
-        "research topic: AI for materials and chemistry, materials and characterisation"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (\"automated experimentation\" OR \"digital chemistry\" OR cheminformatics)"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-11-04T07:32:09Z",
-      "seen_count": 14
-    },
-    {
       "id": "web-55dfcf011097d969893e",
       "name": "Workshops - EAGE Annual 2027",
       "url": "https://eageannual.org/workshops",
@@ -7146,31 +7213,6 @@
       "last_seen_at": "2026-12-10T02:20:29Z",
       "first_seen_at": "2026-11-06T07:57:45Z",
       "seen_count": 22
-    },
-    {
-      "id": "web-911829bbe0083444c4a1",
-      "name": "Workshops | i-CoMSE",
-      "url": "https://i-comse.org/workshops",
-      "domain": "i-comse.org",
-      "description": "Description: This workshop will provide an overview of machine learning tools applied to study molecular systems with a focus on computational molecular science. It will feature a mix of lectures and hands-on exercises running machine learning algorithms with molecular simulations on national ...",
-      "topics": [
-        "AI and machine learning",
-        "simulation and theory"
-      ],
-      "score": 4,
-      "reasons": [
-        "event wording: workshop",
-        "research topic: AI and machine learning, simulation and theory"
-      ],
-      "queries": [
-        "2027 (conference OR workshop OR school) (\"enhanced sampling\" OR \"free energy\" OR \"coarse-grained\")",
-        "2027 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")",
-        "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-10T02:20:29Z",
-      "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 104
     },
     {
       "id": "web-3e7f09bbd51ccc24e616",
@@ -7231,26 +7273,6 @@
       "last_seen_at": "2026-12-09T02:10:37Z",
       "first_seen_at": "2026-11-03T01:22:50Z",
       "seen_count": 51
-    },
-    {
-      "id": "web-7a49ba114a1483c25137",
-      "name": "Symposium Sessions | 2026 MRS Fall Meeting & Exhibit | Boston, ...",
-      "url": "https://mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting-exhibit/symposium-sessions",
-      "domain": "mrs.org",
-      "description": "Links to the Meeting program, tutorial sessions, and symposia information.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: symposium, meeting",
-        "future year: 2026"
-      ],
-      "queries": [
-        "2026 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
-      ],
-      "status": "needs_review",
-      "last_seen_at": "2026-12-09T02:10:37Z",
-      "first_seen_at": "2026-12-05T08:39:20Z",
-      "seen_count": 6
     },
     {
       "id": "web-cdf49fa2e81ea2910117",
