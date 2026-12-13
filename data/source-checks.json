@@ -1500,28 +1500,22 @@
       "changed_at": "2026-12-13T02:10:46Z",
       "checks": {
         "defects2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-12T02:45:00Z",
-          "reviewed_hash": "d98908d67fe017cdee4774cddd1cb16456398feb5d598e5c24b9774b47f4ad18",
-          "evidence": "Runner text of run 48917358785 vs the previous run: a store navigation entry (\"HERA Conference\") was added. Booking details unchanged.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-13T03:00:00Z",
+          "reviewed_hash": "d3aa6ba04e8aeaca5915311222a396a9cdb65871d3599adb8351fd36c844a8dc",
+          "evidence": "Runner text of run 49054805218 vs run 48917358785: two unrelated University store navigation entries (McDonald Institute for Archaeological Research, African Archaeology Research Day) were removed. Booking details unchanged.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
           "review_invalidated_at": "2026-12-13T02:10:46Z",
-          "review_run": 48917358785,
+          "review_run": 49054805218,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -5103,14 +5097,14 @@
       "changed_at": "2026-12-13T02:10:46Z",
       "checks": {
         "ai4x-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "077bf87f42d35ce6b7a81e307cda75f9a821bf517601b02a88bcb150b3a23951",
-          "reviewed_at": "2026-12-12T02:45:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "5ec72b49dadfc577f5d9e43ec800cdf91c0aeb94cee65fcc6f7a6c76e0a421a0",
+          "reviewed_at": "2026-12-13T03:00:00Z",
           "review_method": "runner_text",
-          "review_run": 48917358785,
-          "evidence": "Runner text of run 48917358785 vs the previous run: a \"Local Co-Chairs & Program Committee\" table was added (Soeren Petrat, Dmitry Vetrov, Andrey Ustyuzhanin, Constructor University). Stored committee is a selection; existing entries unchanged.",
+          "review_run": 49054805218,
+          "evidence": "Runner text of run 49054805218 vs run 48917358785: Dmitry Vetrov's line \"ML Algorithmic Advances Chair; Constructor University, Bremen\" was removed from the Scientific Committee; he remains under Local Co-Chairs & Program Committee. Stored role and affiliation updated. No dates or deadlines on this page.",
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -5119,13 +5113,7 @@
             "stored_people_roles_affiliations"
           ],
           "review_invalidated_at": "2026-12-13T02:10:46Z",
-          "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       }
     },
@@ -7992,12 +7980,12 @@
           "review_required": true,
           "reason": "content_changed",
           "message": "Partial runner-text review: the organisers' message URL now serves the generic BPS Blog index, so the stored dates (1–4 August 2027, Keble College, Oxford) and early-registration date can no longer be confirmed from this source.",
-          "reviewed_at": "2026-12-11T03:00:00Z",
-          "reviewed_hash": "a8d17b05031bbc59471450b000425a716b092420b9feafa8453688f615f80e52",
-          "evidence": "Diff vs run 48455416096 text: view counters, blog archive counts and a new unrelated blog teaser. No stored dates, deadlines or people affected.",
+          "reviewed_at": "2026-12-13T03:00:00Z",
+          "reviewed_hash": "3fde7389ced7fe7558032ddcc47b6ae7375258e46464daef02a6e75831443309",
+          "evidence": "Diff vs run 48695829476 text: a blog view counter changed only. The URL still serves the generic BPS Blog index, so this partial review stays open.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 48695829476,
+          "review_run": 49054805218,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -8220,15 +8208,15 @@
       "message": null,
       "checks": {
         "biomolecular-dynamics-berlin-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-12-12T02:45:00Z",
-          "reviewed_hash": "de2d18e70606739fb04c8c589cf04982f2a9f2a619c17485bdaa10018ccf5906",
-          "evidence": "Runner text of run 48917358785 vs the previous run: listing layout changed; it still reads \"Biomolecular Dynamics: Integrating Experiments and Computation / Monday, Aug 23, 2027 - Friday, Aug 27, 2027 / Berlin, Germany\", matching the stored dates and city.",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-13T03:00:00Z",
+          "reviewed_hash": "a48023631d4e10b981cb96f595a5f70ff41dd65dba7817aacb0c9ac03085ef6c",
+          "evidence": "Runner text of run 49054805218 vs run 48917358785: the page now shows an event-detail layout reading \"Event date: 8/23/2027 - 8/27/2027 / Biomolecular Dynamics: Integrating Experiments and Computation\", matching the stored dates; a view counter changed. The city is no longer in this page's text; stored location (Berlin, from the earlier listing) unchanged.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 48917358785,
+          "review_run": 49054805218,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -8236,13 +8224,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-13T02:10:46Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-13T02:10:46Z"
         }
       },
       "changed_at": "2026-12-13T02:10:46Z"
@@ -9138,14 +9120,14 @@
       "changed_at": "2026-12-13T02:10:46Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "7b16027ac8ab2883bf52cf46cd7aa451a0b9f469bde078015a83efe6c8ed0a33",
-          "reviewed_at": "2026-12-11T03:00:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "a15a82534a1e5ff6c6ca38b85c8e888bace5095f794bb21512a8ee019ae17a45",
+          "reviewed_at": "2026-12-13T03:00:00Z",
           "review_method": "runner_text",
-          "review_run": 48695829476,
-          "evidence": "Diff vs run 48455416096 text: rotating listing of other Conference Series events and the days-to-go counters. Key dates (Sep 13-14, 2027) unchanged.",
+          "review_run": 49054805218,
+          "evidence": "Runner text of run 49054805218 vs run 48695829476: only the days-to-go counters changed. Key dates (Sep 13-14, 2027) unchanged.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9154,13 +9136,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-13T02:10:46Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-13T02:10:46Z"
         }
       }
     },
@@ -9175,14 +9151,14 @@
       "changed_at": "2026-12-13T02:10:46Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "7b16027ac8ab2883bf52cf46cd7aa451a0b9f469bde078015a83efe6c8ed0a33",
-          "reviewed_at": "2026-12-11T03:00:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "a15a82534a1e5ff6c6ca38b85c8e888bace5095f794bb21512a8ee019ae17a45",
+          "reviewed_at": "2026-12-13T03:00:00Z",
           "review_method": "runner_text",
-          "review_run": 48695829476,
-          "evidence": "Diff vs run 48455416096 text: rotating listing of other Conference Series events and the days-to-go counters. Key dates (Sep 13-14, 2027) unchanged.",
+          "review_run": 49054805218,
+          "evidence": "Runner text of run 49054805218 vs run 48695829476: only the days-to-go counters changed. Key dates (Sep 13-14, 2027) unchanged.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9191,13 +9167,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-13T02:10:46Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-13T02:10:46Z"
         }
       }
     },

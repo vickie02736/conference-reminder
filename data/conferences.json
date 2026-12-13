@@ -23,7 +23,7 @@
       "The user-approved 98-candidate review was applied on 3 November 2026: 25 new activities, 10 resolved duplicate leads, 54 excluded leads and 9 retained pending. Existing ICML 2027 was promoted from pending after official dates were confirmed. Decisions and reasons are retained in data/candidate-review-decisions-2026-11-03.json."
     ],
     "last_checked_at": "2026-12-13T02:10:46Z",
-    "last_updated_at": "2026-12-12T02:45:00Z",
+    "last_updated_at": "2026-12-13T03:00:00Z",
     "people_reviewed_on": "2026-10-29"
   },
   "events": [
@@ -1910,7 +1910,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-13T02:10:46Z",
         "last_verified_at": "2026-11-19T08:58:47.417540+00:00",
-        "message": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://psi-k.net/workshops/: Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source | https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf: Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source | https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/: IncompleteRead(24124 bytes read)"
+        "message": "https://psi-k.net/workshops/: Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source; https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf: Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source"
       },
       "milestones": [
         {
@@ -2938,6 +2938,163 @@
           "https://spring2027.camml.ac.uk/registration/",
           "https://spring2027.camml.ac.uk/about/",
           "https://spring2027.camml.ac.uk/speakers/"
+        ]
+      }
+    },
+    {
+      "id": "agentic-ai-gigantic-aims-2027",
+      "name": "Agentic AI, Gigantic Aims — Workshop on Agentic AI for Physics and Science",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "AI for Science"
+      ],
+      "start": "2027-04-05",
+      "end": "2027-04-07",
+      "date": "2027-04-05 — 2027-04-07",
+      "location": "Barcelona, Spain — La Salle, Universitat Ramon Llull",
+      "region": "Europe",
+      "type": "Workshop / Discussion",
+      "deadline": "Abstracts: 2026-12-21; Registration: opens December 2026 (tentatively until 2027-02-28)",
+      "status": "Abstract submission open (12 October – 21 December 2026); registration \"will be open in December 2026\". In person only; fee €150.",
+      "note": "First edition of an in-person workshop on LLMs and agentic AI for physics analysis and scientific research: physics results, challenges, model benchmarking, security, training, sustainability and ethics. Organised by the COMCHA network with EuCAIF (European Coalition for AI in Fundamental Physics) and the HEP Software Foundation; outcomes are to inform the \"Barcelona Recommendations on Agentic AI for Science\". Particle-physics oriented, so relevance to materials work is general AI-for-science rather than domain-specific.",
+      "sources": [
+        "https://indico.cern.ch/event/1735622/",
+        "https://indico.cern.ch/event/1735622/abstracts/"
+      ],
+      "url": "https://indico.cern.ch/event/1735622/",
+      "priority": 3,
+      "verified_on": "2026-12-13",
+      "evidence": "Official Indico event page: \"The workshop will be held in Barcelona, La Salle - Universitat Ramon Llull from 5th to 7th April 2027\"; \"Organized by the COMCHA network in collaboration with EuCAIF and HSF\"; \"Abstract submission from 12th October to 21st December 2026\"; \"Registration will be open in December 2026\"; tentative schedule \"Registration: from December to 28th February\"; fee €150.",
+      "check": {
+        "status": "not_checked",
+        "last_checked_at": null,
+        "last_verified_at": "2026-12-13T03:00:00Z",
+        "message": null
+      },
+      "milestones": [
+        {
+          "id": "agentic-ai-gigantic-aims-2027:conference-start",
+          "kind": "conference_start",
+          "label": "Workshop starts",
+          "date": "2027-04-05",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://indico.cern.ch/event/1735622/",
+          "evidence": "Official Indico page: Barcelona, La Salle - Universitat Ramon Llull, 5th to 7th April 2027."
+        },
+        {
+          "id": "agentic-ai-gigantic-aims-2027:conference-end",
+          "kind": "conference_end",
+          "label": "Workshop ends",
+          "date": "2027-04-07",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://indico.cern.ch/event/1735622/",
+          "evidence": "Official Indico page: Barcelona, La Salle - Universitat Ramon Llull, 5th to 7th April 2027."
+        },
+        {
+          "id": "agentic-ai-gigantic-aims-2027:abstract",
+          "kind": "abstract",
+          "label": "Abstract submission deadline",
+          "date": "2026-12-21",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://indico.cern.ch/event/1735622/abstracts/",
+          "evidence": "Official Indico page: \"Abstract submission from 12th October to 21st December 2026.\" The Indico call-for-abstracts page displays the deadline as 21 Dec 2026 23:59 in the event's display time zone; recorded as date only. Acceptance expected end of January (no reminder)."
+        },
+        {
+          "id": "agentic-ai-gigantic-aims-2027:registration",
+          "kind": "registration",
+          "label": "Registration deadline",
+          "date": null,
+          "time": null,
+          "timezone": null,
+          "precision": "unknown",
+          "status": "unknown",
+          "version": 1,
+          "source": "https://indico.cern.ch/event/1735622/",
+          "evidence": "Official Indico page: registration \"will be open in December 2026\"; the schedule is labelled tentative (\"Registration: from December to 28th February\"), so no firm deadline is recorded yet.",
+          "availability": "not_published",
+          "availability_checked_on": "2026-12-13"
+        }
+      ],
+      "people": {
+        "organizers": [
+          {
+            "name": "COMCHA network, with EuCAIF and HEP Software Foundation (HSF)",
+            "role": "Organizer",
+            "source": "https://indico.cern.ch/event/1735622/"
+          }
+        ],
+        "committee": [
+          {
+            "name": "Arantza De Oyanguren Campos",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Cilicia Uzziel Perez",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Claire Antel",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Gabriel Facini",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Ik Siong Heng",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Judith Katzy",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Luca Fiorini",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Michel Hernandez Villanueva",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Miriam Calvo Gomez",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          },
+          {
+            "name": "Xavier Vilasis Cardona",
+            "role": "Chairperson",
+            "source": "https://indico.cern.ch/event/1735622/"
+          }
+        ],
+        "speakers": [],
+        "participants": [],
+        "checked_on": "2026-12-13",
+        "status": "published",
+        "note": "Chairpersons listed on the official Indico page; no invited speakers announced yet.",
+        "sources": [
+          "https://indico.cern.ch/event/1735622/"
         ]
       }
     },
@@ -8359,10 +8516,10 @@
       "verified_on": "2026-12-12",
       "evidence": "The official Important Dates table lists both submission rounds, 21 April early registration and 9 May standard/presenting-author registration. Submission deadlines explicitly use 23:59 AoE.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-13T02:10:46Z",
-        "last_verified_at": "2026-12-12T02:45:00Z",
-        "message": "https://ai4x.cc/2027/about/committees/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-13T03:00:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -8486,9 +8643,9 @@
           },
           {
             "name": "Dmitry Vetrov",
-            "role": "ML Algorithmic Advances chair",
+            "role": "Local co-chair and programme committee member",
             "source": "https://ai4x.cc/2027/about/committees/",
-            "affiliation": "Constructor University, Bremen"
+            "affiliation": "Constructor University"
           },
           {
             "name": "Elena Novoselova",
@@ -8644,7 +8801,7 @@
           }
         ],
         "participants": [],
-        "checked_on": "2026-12-04",
+        "checked_on": "2026-12-13",
         "status": "published",
         "note": "Selected conference leadership and confirmed 2027 speakers; the full scientific/logistics committees and speaker roster are linked at the sources. Speaker tiers are not inferred from display order.",
         "sources": [
@@ -21776,10 +21933,10 @@
       "verified_on": "2026-12-12",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-13T02:10:46Z",
-        "last_verified_at": "2026-12-12T02:45:00Z",
-        "message": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-13T03:00:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -25293,10 +25450,10 @@
       "verified_on": "2026-11-03",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-13T02:10:46Z",
-        "last_verified_at": "2026-12-11T03:00:00Z",
-        "message": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://materialsscience.conferenceseries.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-13T03:00:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -29153,6 +29310,26 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-13T03:00:00Z",
+      "event_id": "ai4x-2027",
+      "event_name": "AI4X 2027",
+      "field": "people.committee.role",
+      "previous": {
+        "name": "Dmitry Vetrov",
+        "role": "ML Algorithmic Advances chair",
+        "source": "https://ai4x.cc/2027/about/committees/",
+        "affiliation": "Constructor University, Bremen"
+      },
+      "value": {
+        "name": "Dmitry Vetrov",
+        "role": "Local co-chair and programme committee member",
+        "source": "https://ai4x.cc/2027/about/committees/",
+        "affiliation": "Constructor University"
+      },
+      "source": "https://ai4x.cc/2027/about/committees/",
+      "evidence": "AI4X 2027 committees page (runner text, run 49054805218): the Scientific Committee no longer lists \"Dmitry Vetrov / ML Algorithmic Advances Chair\"; he is listed under \"Local Co-Chairs & Program Committee\" as \"Professor of Computer Science, Constructor University\"."
+    },
     {
       "at": "2026-12-12T02:45:00Z",
       "event_id": "bza-2027",
