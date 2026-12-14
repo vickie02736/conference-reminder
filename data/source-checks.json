@@ -1506,28 +1506,21 @@
       "changed_at": "2026-12-14T02:11:37Z",
       "checks": {
         "defects2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-13T03:00:00Z",
-          "reviewed_hash": "d3aa6ba04e8aeaca5915311222a396a9cdb65871d3599adb8351fd36c844a8dc",
-          "evidence": "Runner text of run 49054805218 vs run 48917358785: two unrelated University store navigation entries (McDonald Institute for Archaeological Research, African Archaeology Research Day) were removed. Booking details unchanged.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-14T02:45:00Z",
+          "reviewed_hash": "487414ecdf384182dd7a722160411cf75e2c3bb15b0ee59754a48853611aea37",
+          "evidence": "Diff vs run 49118595256 text: only the removal of an unrelated shop listing line (\"CJBS Christmas Party\"). Workshop dates (6-8 January 2027), venue, booking details and people unaffected.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-14T02:11:37Z",
-          "review_run": 49054805218,
+          "review_run": 49196413866,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -7745,28 +7738,21 @@
       "message": null,
       "checks": {
         "cttc-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-11-25T12:30:00+00:00",
-          "reviewed_hash": "ab85fbfcfb5685a4e0705506967ea694ed9eb83a7367cc6c17141ca6a9815f38",
-          "evidence": "No previous text; read the full page. Dates match: \"Date: March 28 till April 2, 2027\", school \"March 28-29\", workshop \"March 30 till April 2\". The venue has changed: \"Venue: Center for Condensed Matter Sciences in National Taiwan University, Taipei, Taiwan\", while the record has \"National Center for Theoretical Sciences\". All 8 organising committee members match the stored names and affiliations (Contreras-García and Savin – CNRS / Sorbonne University; Matito – Ikerbasque / Donostia International Physics Center (DIPC); Martín Pendás – University of Oviedo; Hayashi and Chai – National Taiwan University; Witek – National Yang Ming Chiao Tung University; Hsu – Academia Sinica). No registration information or deadline, so the registration milestone stays unknown.",
-          "review_invalidated_at": "2026-12-14T02:11:37Z",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-14T02:45:00Z",
+          "reviewed_hash": "644feee565c25e4fc0d71273e3f0ffbfdcbab87c3b496ce3e17e5da18770f0ff",
+          "evidence": "Diff vs run 49118595256 text: added \"We gratefully acknowledge the following poster award sponsors: Theoretical Chemistry Accounts, International Journal of Quantum Chemistry\". Dates (March 28 till April 2, 2027), venue and organising committee unaffected; no registration deadline published.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ],
-          "review_run": 45584848221,
+          "review_run": 49196413866,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
-            "stored_people_roles_affiliations",
-            "location"
+            "location",
+            "stored_people_roles_affiliations"
           ]
         }
       },
@@ -9150,14 +9136,14 @@
       "changed_at": "2026-12-14T02:11:37Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "a15a82534a1e5ff6c6ca38b85c8e888bace5095f794bb21512a8ee019ae17a45",
-          "reviewed_at": "2026-12-13T03:00:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "204a7087c2b83afa67b990c05c8a0e30f2f00cb9afa531dc8dd0c049e29d4a80",
+          "reviewed_at": "2026-12-14T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 49054805218,
-          "evidence": "Runner text of run 49054805218 vs run 48695829476: only the days-to-go counters changed. Key dates (Sep 13-14, 2027) unchanged.",
+          "review_run": 49196413866,
+          "evidence": "Diff vs run 49118595256 text: only the days-to-go countdown counters changed (274 -> 273). Key dates (September 13-14, 2027, Rome) unchanged.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9165,13 +9151,6 @@
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-14T02:11:37Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       }
@@ -9187,14 +9166,14 @@
       "changed_at": "2026-12-14T02:11:37Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "a15a82534a1e5ff6c6ca38b85c8e888bace5095f794bb21512a8ee019ae17a45",
-          "reviewed_at": "2026-12-13T03:00:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "204a7087c2b83afa67b990c05c8a0e30f2f00cb9afa531dc8dd0c049e29d4a80",
+          "reviewed_at": "2026-12-14T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 49054805218,
-          "evidence": "Runner text of run 49054805218 vs run 48695829476: only the days-to-go counters changed. Key dates (Sep 13-14, 2027) unchanged.",
+          "review_run": 49196413866,
+          "evidence": "Diff vs run 49118595256 text: only the days-to-go countdown counters changed (274 -> 273). Key dates (September 13-14, 2027, Rome) unchanged.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9202,13 +9181,6 @@
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-14T02:11:37Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       }
@@ -10557,9 +10529,22 @@
       "changed_at": "2026-12-14T02:11:37Z",
       "checks": {
         "math4aiml-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed"
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "a89fcaa810dde78de3b4adedeb90c2c91003e0905187d655dda754b51e4d82d3",
+          "reviewed_at": "2026-12-14T02:45:00Z",
+          "review_method": "runner_text",
+          "review_run": 49196413866,
+          "evidence": "Diff vs run 49118595256 text: \"The call for abstracts is open\" became \"The submission period has ended.\" / \"The call for abstracts is closed.\" Submission deadline still shown as \"13 Dec 2026, 23:59\", matching the stored abstract date; workshop dates 27-29 Jan 2027 unchanged. Event status updated to show abstracts closed; registration page still says \"Registration is open\", \"Deadline 8 Jan 2027\".",
+          "resolved_reason": "content_changed",
+          "reviewed_fields": [
+            "associated_dates",
+            "cutoff_times_and_timezones",
+            "event_status",
+            "location",
+            "stored_people_roles_affiliations"
+          ]
         }
       }
     },
