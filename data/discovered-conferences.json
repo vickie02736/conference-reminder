@@ -6168,10 +6168,23 @@
       "queries": [
         "2026 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
       ],
-      "status": "needs_review",
+      "status": "dismissed",
       "last_seen_at": "2026-12-15T02:11:36Z",
       "first_seen_at": "2026-12-15T02:11:36Z",
-      "seen_count": 1
+      "seen_count": 1,
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-15T02:30:00Z",
+      "review_note": "Third-party list of 2026 submission deadlines, not a conference.",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-15T02:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Third-party list of 2026 submission deadlines, not a conference."
+        }
+      ]
     },
     {
       "id": "web-dabe00b2b83fb5227771",
@@ -7316,10 +7329,24 @@
       "queries": [
         "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
       ],
-      "status": "needs_review",
+      "status": "dismissed",
       "last_seen_at": "2026-12-15T02:11:36Z",
       "first_seen_at": "2026-12-15T02:11:36Z",
-      "seen_count": 1
+      "seen_count": 1,
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-15T02:30:00Z",
+      "review_note": "Same activity as the existing ISPM2027 / ZMPC2027 pre-symposium entry.",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-15T02:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Same activity as the existing ISPM2027 / ZMPC2027 pre-symposium entry."
+        }
+      ],
+      "catalogue_event_id": "ispm2027-pre-zmpc2027"
     },
     {
       "id": "web-9940bdf8bb9928bed017",
@@ -7427,10 +7454,23 @@
       "queries": [
         "2028 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
       ],
-      "status": "needs_review",
+      "status": "dismissed",
       "last_seen_at": "2026-12-14T15:03:45Z",
       "first_seen_at": "2026-12-14T15:03:45Z",
-      "seen_count": 1
+      "seen_count": 1,
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-15T02:30:00Z",
+      "review_note": "Past: 2025 edition of the MCC classical MD workshop (10 July 2025).",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-15T02:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Past: 2025 edition of the MCC classical MD workshop (10 July 2025)."
+        }
+      ]
     },
     {
       "id": "web-d8d7f84b0835ac839cce",
@@ -7447,10 +7487,24 @@
       "queries": [
         "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
       ],
-      "status": "needs_review",
+      "status": "dismissed",
       "last_seen_at": "2026-12-14T15:03:45Z",
       "first_seen_at": "2026-12-14T15:03:45Z",
-      "seen_count": 1
+      "seen_count": 1,
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-15T02:30:00Z",
+      "review_note": "Third-party listing of Materials Today Conference 2027, already in the catalogue.",
+      "review_record": null,
+      "review_history": [
+        {
+          "at": "2026-12-15T02:30:00Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Third-party listing of Materials Today Conference 2027, already in the catalogue."
+        }
+      ],
+      "catalogue_event_id": "materials-today-conference-2027"
     },
     {
       "id": "web-477faf0c1e43639b313d",
