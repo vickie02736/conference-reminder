@@ -2,7 +2,7 @@
   "schema_version": 1,
   "metadata": {
     "provider": "you",
-    "last_run_at": "2026-12-16T02:18:04Z",
+    "last_run_at": "2026-12-16T12:00:27Z",
     "last_success_at": "2026-12-15T19:56:36Z",
     "query_count": 30,
     "result_count": 0,
@@ -679,6 +679,40 @@
       ]
     },
     {
+      "id": "web-4da1649eb90742cd61ec",
+      "name": "2027 Spring Meeting & Exhibit | EMRS",
+      "url": "https://european-mrs.com/meetings/2027-spring-meeting-exhibit",
+      "domain": "european-mrs.com",
+      "description": "Abstract submission is now open!The deadline for abstract submission is Wednesday, 20 January 2027, at 23:59 (Paris time). To ensure fairness to all prospective authors, no late submissions will be accepted.",
+      "topics": [],
+      "score": 6,
+      "reasons": [
+        "event wording: meeting",
+        "conference planning wording: abstract submission",
+        "future year: 2027"
+      ],
+      "queries": [
+        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-10T14:59:02Z",
+      "first_seen_at": "2026-11-30T09:16:35Z",
+      "seen_count": 2,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Already in the catalogue as E-MRS Spring Meeting 2027."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Already in the catalogue as E-MRS Spring Meeting 2027.",
+      "review_record": null
+    },
+    {
       "id": "web-88b807d9c6d7d09cf0ad",
       "name": "ICFMCE 2027 Call for Papers & Deadline | China (Sep 2027)",
       "url": "https://callforpaper.org/cfp/call-for-papers-icfmce-2027",
@@ -751,6 +785,43 @@
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
+    },
+    {
+      "id": "web-3623a32921bcde481a32",
+      "name": "AI in Materials Research Summit 2026 – AIxMAT | Warsaw",
+      "url": "https://aixmat.candela.org.pl/",
+      "domain": "aixmat.candela.org.pl",
+      "description": "AI in Materials Research Summit (AIxMAT), the ELLIS Unit Warsaw conference in Warsaw, 24–26 November 2026. Machine learning interatomic potentials, materials informatics and generative models.",
+      "topics": [
+        "AI and machine learning",
+        "AI for materials and chemistry"
+      ],
+      "score": 6,
+      "reasons": [
+        "event wording: conference, summit",
+        "future year: 2026",
+        "research topic: AI and machine learning, AI for materials and chemistry"
+      ],
+      "queries": [
+        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-11-13T08:01:29Z",
+      "first_seen_at": "2026-11-12T08:22:38Z",
+      "seen_count": 2,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Already in the catalogue as AIxMAT 2026, which has finished."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Already in the catalogue as AIxMAT 2026, which has finished.",
+      "review_record": null
     },
     {
       "id": "web-1a5ed190ff0c9ed1e3ea",
@@ -1033,6 +1104,42 @@
       ]
     },
     {
+      "id": "web-6bb1a38f6d01ae9a118a",
+      "name": "38th Molecular Modelling Workshop 2026",
+      "url": "https://mmws2026.mgms-ds.de/",
+      "domain": "mmws2026.mgms-ds.de",
+      "description": "MGMS-DS e.V. MMWS 2026 - Molecular Modeling Workshop",
+      "topics": [
+        "simulation and theory"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: workshop",
+        "future year: 2026",
+        "research topic: simulation and theory"
+      ],
+      "queries": [
+        "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-15T19:56:36Z",
+      "first_seen_at": "2026-11-04T07:32:09Z",
+      "seen_count": 44,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "2026 edition, finished; the 2027 edition is already in the catalogue as MMWS 2027."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "2026 edition, finished; the 2027 edition is already in the catalogue as MMWS 2027.",
+      "review_record": null
+    },
+    {
       "id": "web-55dc74ac424301e281d4",
       "name": "3rd Conference on Artificial Intelligence in Materials Science ...",
       "url": "https://dgm.de/aimse/2027",
@@ -1082,6 +1189,43 @@
       "seen_count": 99,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
+    },
+    {
+      "id": "web-18ebc31314d88c0d6e38",
+      "name": "AI & Machine Learning in Chemistry Conference | Chemistry",
+      "url": "https://chemistryworldconference.com/program/scientific-sessions/ai-machine-learning-in-chemistry",
+      "domain": "chemistryworldconference.com",
+      "description": "Explore the AI & Machine Learning in Chemistry track at Chemistry 2027. June 21–23, 2027 · Rome. Connect with researchers, academics…",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
+        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-15T19:56:36Z",
+      "first_seen_at": "2026-12-02T22:15:54Z",
+      "seen_count": 35,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Session page of Chemistry World Conference 2027, which is already in the catalogue."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Session page of Chemistry World Conference 2027, which is already in the catalogue.",
+      "review_record": null
     },
     {
       "id": "web-b3bd86ffad02ac7dbd7a",
@@ -2555,6 +2699,42 @@
       ]
     },
     {
+      "id": "web-2d068a5831e3e4425f50",
+      "name": "MEDPore 2027 3rd International Mediterranean Conference on Porous ...",
+      "url": "https://communities.springernature.com/posts/medpore-2027-3rd-international-mediterranean-conference-on-porous-materials",
+      "domain": "communities.springernature.com",
+      "description": "Welcome to MEDPore 2027, MEDPore 27 unites the minds in porous materials science. May 5–8, 2027 | Hammamet, Tunisia | Le Royal Hammamet. https://medpore27.org",
+      "topics": [
+        "MOFs, COFs and porous materials"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2027",
+        "research topic: MOFs, COFs and porous materials"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-14T15:03:45Z",
+      "first_seen_at": "2026-11-30T02:12:04Z",
+      "seen_count": 24,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Already in the catalogue as MEDPore 2027."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Already in the catalogue as MEDPore 2027.",
+      "review_record": null
+    },
+    {
       "id": "web-e1461f6e5bb4dbe225cb",
       "name": "Physical Chemistry-2027 | Physical Chemistry Conferences |Theoretical ...",
       "url": "https://physical-theoreticalchemistry.annualcongress.com/events-list/artificial-intelligence-and-data-driven-chemistry",
@@ -3142,6 +3322,42 @@
       ]
     },
     {
+      "id": "web-884b0a7942001603e8a7",
+      "name": "Composites AI: Artificial Intelligence for Composite Materials ...",
+      "url": "https://composites-ai.org/",
+      "domain": "composites-ai.org",
+      "description": "August 5-7, 2026 Artificial Intelligence for Composite Materials Conference Vancouver, Canada Artificial Intelligence for Composite Materials Conference SEPTEMBER 8-10, 2027 Madrid, Spain Welcome to AIComp 2027 Welcome to AIComp 2027, the third edition of a conference dedicated to exploring ...",
+      "topics": [
+        "AI and machine learning"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference",
+        "future year: 2026, 2027",
+        "research topic: AI and machine learning"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-06T08:24:39Z",
+      "first_seen_at": "2026-12-04T01:37:31Z",
+      "seen_count": 2,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Already in the catalogue as AICOMP 2027."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Already in the catalogue as AICOMP 2027.",
+      "review_record": null
+    },
+    {
       "id": "web-f2bc4ffc6339faab400c",
       "name": "The Best Artificial Intelligence Conferences & Events of 2027 | Splunk",
       "url": "https://splunk.com/en_us/blog/learn/ai-artificial-intelligence-conferences-events.html",
@@ -3349,6 +3565,42 @@
       "seen_count": 23,
       "reviewed_at": "2026-10-27T21:25:00Z",
       "review_note": "Official page checked; event has already taken place before the current catalogue horizon."
+    },
+    {
+      "id": "web-563d19a1c85a96486f67",
+      "name": "EuroMOF 2027 (Como) - 7th International Conference on Metal Organic ...",
+      "url": "https://showsbee.com/fairs/EuroMOF.html",
+      "domain": "showsbee.com",
+      "description": "The EuroMOF conferences are biannual meetings in Europe bringing together experts from academia and industry in the fields of Metal-Organic Frameworks and . EuroMOF 2027 is held in (Como), Italy, 2027/9 in Lake Como.",
+      "topics": [
+        "MOFs, COFs and porous materials"
+      ],
+      "score": 5,
+      "reasons": [
+        "event wording: conference, meeting",
+        "future year: 2027",
+        "research topic: MOFs, COFs and porous materials"
+      ],
+      "queries": [
+        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-11-19T08:51:00Z",
+      "first_seen_at": "2026-11-10T08:27:32Z",
+      "seen_count": 5,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Third-party listing of EuroMOF 2027, which is already in the catalogue."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Third-party listing of EuroMOF 2027, which is already in the catalogue.",
+      "review_record": null
     },
     {
       "id": "web-3f3c2d2d8677573885da",
@@ -3928,6 +4180,39 @@
           "record": "data/candidate-review-decisions-2026-11-03.json"
         }
       ]
+    },
+    {
+      "id": "web-b07687e5f45fc97d6692",
+      "name": "38th Molecular Modeling Workshop 2026 - Schrödinger",
+      "url": "https://schrodinger.com/life-science/resources/event/38th-molecular-modeling-workshop-2026",
+      "domain": "schrodinger.com",
+      "description": "Schrödinger is excited to be participating in the 38th Molecular Modeling Workshop 2026 conference taking place on March 9th – 10th in Erlangen, Germany.",
+      "topics": [],
+      "score": 4,
+      "reasons": [
+        "event wording: conference, workshop",
+        "future year: 2026"
+      ],
+      "queries": [
+        "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
+      ],
+      "status": "dismissed",
+      "last_seen_at": "2026-12-15T19:56:36Z",
+      "first_seen_at": "2026-11-03T01:22:50Z",
+      "seen_count": 63,
+      "review_history": [
+        {
+          "at": "2026-12-16T02:21:43Z",
+          "action": "dismissed",
+          "previous_status": "needs_review",
+          "status": "dismissed",
+          "reason": "Vendor page for a finished 2026 meeting; MMWS 2027 is already in the catalogue."
+        }
+      ],
+      "review_decision": "exclude",
+      "reviewed_at": "2026-12-16T02:21:43Z",
+      "review_note": "Vendor page for a finished 2026 meeting; MMWS 2027 is already in the catalogue.",
+      "review_record": null
     },
     {
       "id": "web-d5ef5acb59b9eb337935",
@@ -5751,40 +6036,6 @@
       "seen_count": 5
     },
     {
-      "id": "web-4da1649eb90742cd61ec",
-      "name": "2027 Spring Meeting & Exhibit | EMRS",
-      "url": "https://european-mrs.com/meetings/2027-spring-meeting-exhibit",
-      "domain": "european-mrs.com",
-      "description": "Abstract submission is now open!The deadline for abstract submission is Wednesday, 20 January 2027, at 23:59 (Paris time). To ensure fairness to all prospective authors, no late submissions will be accepted.",
-      "topics": [],
-      "score": 6,
-      "reasons": [
-        "event wording: meeting",
-        "conference planning wording: abstract submission",
-        "future year: 2027"
-      ],
-      "queries": [
-        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-10T14:59:02Z",
-      "first_seen_at": "2026-11-30T09:16:35Z",
-      "seen_count": 2,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Already in the catalogue as E-MRS Spring Meeting 2027."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Already in the catalogue as E-MRS Spring Meeting 2027.",
-      "review_record": null
-    },
-    {
       "id": "web-3d64b1d801717d09431d",
       "name": "BCCE Conference Program Schedule 2026 | Biennial Conference on ...",
       "url": "https://bcce.divched.org/2026/program-schedule",
@@ -5868,43 +6119,6 @@
       "last_seen_at": "2026-11-15T07:54:05Z",
       "first_seen_at": "2026-11-15T07:54:05Z",
       "seen_count": 1
-    },
-    {
-      "id": "web-3623a32921bcde481a32",
-      "name": "AI in Materials Research Summit 2026 – AIxMAT | Warsaw",
-      "url": "https://aixmat.candela.org.pl/",
-      "domain": "aixmat.candela.org.pl",
-      "description": "AI in Materials Research Summit (AIxMAT), the ELLIS Unit Warsaw conference in Warsaw, 24–26 November 2026. Machine learning interatomic potentials, materials informatics and generative models.",
-      "topics": [
-        "AI and machine learning",
-        "AI for materials and chemistry"
-      ],
-      "score": 6,
-      "reasons": [
-        "event wording: conference, summit",
-        "future year: 2026",
-        "research topic: AI and machine learning, AI for materials and chemistry"
-      ],
-      "queries": [
-        "2026 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-11-13T08:01:29Z",
-      "first_seen_at": "2026-11-12T08:22:38Z",
-      "seen_count": 2,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Already in the catalogue as AIxMAT 2026, which has finished."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Already in the catalogue as AIxMAT 2026, which has finished.",
-      "review_record": null
     },
     {
       "id": "web-e50dc4d6bd10b9f5324a",
@@ -6023,79 +6237,6 @@
       "last_seen_at": "2026-12-15T19:56:36Z",
       "first_seen_at": "2026-12-05T02:11:31Z",
       "seen_count": 28
-    },
-    {
-      "id": "web-6bb1a38f6d01ae9a118a",
-      "name": "38th Molecular Modelling Workshop 2026",
-      "url": "https://mmws2026.mgms-ds.de/",
-      "domain": "mmws2026.mgms-ds.de",
-      "description": "MGMS-DS e.V. MMWS 2026 - Molecular Modeling Workshop",
-      "topics": [
-        "simulation and theory"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: workshop",
-        "future year: 2026",
-        "research topic: simulation and theory"
-      ],
-      "queries": [
-        "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-15T19:56:36Z",
-      "first_seen_at": "2026-11-04T07:32:09Z",
-      "seen_count": 44,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "2026 edition, finished; the 2027 edition is already in the catalogue as MMWS 2027."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "2026 edition, finished; the 2027 edition is already in the catalogue as MMWS 2027.",
-      "review_record": null
-    },
-    {
-      "id": "web-18ebc31314d88c0d6e38",
-      "name": "AI & Machine Learning in Chemistry Conference | Chemistry",
-      "url": "https://chemistryworldconference.com/program/scientific-sessions/ai-machine-learning-in-chemistry",
-      "domain": "chemistryworldconference.com",
-      "description": "Explore the AI & Machine Learning in Chemistry track at Chemistry 2027. June 21–23, 2027 · Rome. Connect with researchers, academics…",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2027 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)",
-        "2028 (\"call for papers\" OR \"important dates\") (conference OR symposium) (AI OR materials OR chemistry)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-15T19:56:36Z",
-      "first_seen_at": "2026-12-02T22:15:54Z",
-      "seen_count": 35,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Session page of Chemistry World Conference 2027, which is already in the catalogue."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Session page of Chemistry World Conference 2027, which is already in the catalogue.",
-      "review_record": null
     },
     {
       "id": "web-e706f8a41f1e33677f0f",
@@ -6505,42 +6646,6 @@
       "seen_count": 14
     },
     {
-      "id": "web-2d068a5831e3e4425f50",
-      "name": "MEDPore 2027 3rd International Mediterranean Conference on Porous ...",
-      "url": "https://communities.springernature.com/posts/medpore-2027-3rd-international-mediterranean-conference-on-porous-materials",
-      "domain": "communities.springernature.com",
-      "description": "Welcome to MEDPore 2027, MEDPore 27 unites the minds in porous materials science. May 5–8, 2027 | Hammamet, Tunisia | Le Royal Hammamet. https://medpore27.org",
-      "topics": [
-        "MOFs, COFs and porous materials"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2027",
-        "research topic: MOFs, COFs and porous materials"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-14T15:03:45Z",
-      "first_seen_at": "2026-11-30T02:12:04Z",
-      "seen_count": 24,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Already in the catalogue as MEDPore 2027."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Already in the catalogue as MEDPore 2027.",
-      "review_record": null
-    },
-    {
       "id": "web-1641633dcf40da616c20",
       "name": "Program - Computational Chemistry Day",
       "url": "https://compchemday.org/program-2",
@@ -6838,42 +6943,6 @@
       "seen_count": 44
     },
     {
-      "id": "web-884b0a7942001603e8a7",
-      "name": "Composites AI: Artificial Intelligence for Composite Materials ...",
-      "url": "https://composites-ai.org/",
-      "domain": "composites-ai.org",
-      "description": "August 5-7, 2026 Artificial Intelligence for Composite Materials Conference Vancouver, Canada Artificial Intelligence for Composite Materials Conference SEPTEMBER 8-10, 2027 Madrid, Spain Welcome to AIComp 2027 Welcome to AIComp 2027, the third edition of a conference dedicated to exploring ...",
-      "topics": [
-        "AI and machine learning"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference",
-        "future year: 2026, 2027",
-        "research topic: AI and machine learning"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (\"AI for materials\" OR \"materials informatics\" OR \"computational materials\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-06T08:24:39Z",
-      "first_seen_at": "2026-12-04T01:37:31Z",
-      "seen_count": 2,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Already in the catalogue as AICOMP 2027."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Already in the catalogue as AICOMP 2027.",
-      "review_record": null
-    },
-    {
       "id": "web-ec80a741e23dbe48387a",
       "name": "2027 International Conference on Artificial Intelligence and ...",
       "url": "https://ic-aime.com/",
@@ -7104,42 +7173,6 @@
       "seen_count": 1
     },
     {
-      "id": "web-563d19a1c85a96486f67",
-      "name": "EuroMOF 2027 (Como) - 7th International Conference on Metal Organic ...",
-      "url": "https://showsbee.com/fairs/EuroMOF.html",
-      "domain": "showsbee.com",
-      "description": "The EuroMOF conferences are biannual meetings in Europe bringing together experts from academia and industry in the fields of Metal-Organic Frameworks and . EuroMOF 2027 is held in (Como), Italy, 2027/9 in Lake Como.",
-      "topics": [
-        "MOFs, COFs and porous materials"
-      ],
-      "score": 5,
-      "reasons": [
-        "event wording: conference, meeting",
-        "future year: 2027",
-        "research topic: MOFs, COFs and porous materials"
-      ],
-      "queries": [
-        "2027 (conference OR symposium OR workshop) (MOF OR COF OR \"porous materials\" OR zeolite)"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-11-19T08:51:00Z",
-      "first_seen_at": "2026-11-10T08:27:32Z",
-      "seen_count": 5,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Third-party listing of EuroMOF 2027, which is already in the catalogue."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Third-party listing of EuroMOF 2027, which is already in the catalogue.",
-      "review_record": null
-    },
-    {
       "id": "web-e344419f7dedad789b8d",
       "name": "BioExcel / EuroCC workshop on Biomolecular Simulations: Baltic Edition",
       "url": "https://bioexcel.eu/events/bioexcel-eurocc-workshop-on-biomolecular-simulations-baltic-edition",
@@ -7289,39 +7322,6 @@
       "last_seen_at": "2026-12-15T19:56:36Z",
       "first_seen_at": "2026-11-06T07:57:45Z",
       "seen_count": 59
-    },
-    {
-      "id": "web-b07687e5f45fc97d6692",
-      "name": "38th Molecular Modeling Workshop 2026 - Schrödinger",
-      "url": "https://schrodinger.com/life-science/resources/event/38th-molecular-modeling-workshop-2026",
-      "domain": "schrodinger.com",
-      "description": "Schrödinger is excited to be participating in the 38th Molecular Modeling Workshop 2026 conference taking place on March 9th – 10th in Erlangen, Germany.",
-      "topics": [],
-      "score": 4,
-      "reasons": [
-        "event wording: conference, workshop",
-        "future year: 2026"
-      ],
-      "queries": [
-        "2026 (conference OR workshop OR school) (\"molecular dynamics\" OR \"atomistic simulation\" OR \"molecular modelling\")"
-      ],
-      "status": "dismissed",
-      "last_seen_at": "2026-12-15T19:56:36Z",
-      "first_seen_at": "2026-11-03T01:22:50Z",
-      "seen_count": 63,
-      "review_history": [
-        {
-          "at": "2026-12-16T02:21:43Z",
-          "action": "dismissed",
-          "previous_status": "needs_review",
-          "status": "dismissed",
-          "reason": "Vendor page for a finished 2026 meeting; MMWS 2027 is already in the catalogue."
-        }
-      ],
-      "review_decision": "exclude",
-      "reviewed_at": "2026-12-16T02:21:43Z",
-      "review_note": "Vendor page for a finished 2026 meeting; MMWS 2027 is already in the catalogue.",
-      "review_record": null
     },
     {
       "id": "web-4d6ce09718afc0670767",
