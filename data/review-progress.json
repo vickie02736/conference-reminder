@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-18",
-  "remaining_count": 29,
-  "remaining_source_count": 27,
+  "remaining_count": 34,
+  "remaining_source_count": 32,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -160,6 +160,36 @@
       ]
     },
     {
+      "source": "https://www.materialsscienceconference.com/",
+      "event_id": "advanced-materials-world-congress-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "947c87a43126b486b6a81c27ce0cb7e9dfc56ccdcef1e29ce5491cd1e354dcfc",
+      "priority": 1,
+      "next_deadline": "2026-12-18",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://artificialintelligence-forum.com/",
+      "event_id": "aiml-2027-urf",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "fe57f0a670c16a45a41f9deb59a2f9a067e772de41e35a845cbb0aa3531c4b7d",
+      "priority": 1,
+      "next_deadline": "2026-12-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "event_id": "aric-advanced-adsorption-course-kinetic-measurements-using-macroscopic-techniques",
       "reason": "manual_review_partial",
@@ -222,7 +252,7 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Partial runner-text review: the organisers' message URL now serves the generic BPS Blog index, so the stored dates (1–4 August 2027, Keble College, Oxford) and early-registration date can no longer be confirmed from this source.",
-      "content_hash": "6239635faaf624408795ec88f9f6e45d6c4bfd02a6e0ae687f72de5a53cac517",
+      "content_hash": "baa31d0afdb7232fa261da35871a76f9fb979afd11d10af6cb4e8682254441e4",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -314,6 +344,51 @@
       ]
     },
     {
+      "source": "https://euromof2027.com/abstracts/",
+      "event_id": "euromof2027",
+      "reason": "observation",
+      "message": "Submission platform status is no longer recognised; verify it before changing the status.",
+      "content_hash": "0404b1d266de5d328ef8ac28c9d7c150fbde3b693a32da32e6eaf5098b699ebf",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://fems.org/abtract-submission-is-now-open-for-fems-euromat-2027/",
+      "event_id": "fems-euromat-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "83f316b4f66197290f7377a2fc0a78074699860c02eafd104355ba0f46417261",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://fems.org/fems-euromat-2027/",
+      "event_id": "fems-euromat-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "event_id": "introduction-to-machine-learning-for-chemists-workshop",
       "reason": "content_changed",
@@ -393,24 +468,34 @@
   ],
   "active_transport_issues": [
     {
-      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(14687 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
+      "source": "https://aichemy.ac.uk/event/2027-mediterranean-winter-school-robotics-and-ai-for-chemical-discovery-malta/",
       "status": "unverifiable",
       "reason": "IncompleteRead(15945 bytes read)"
     },
     {
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(24129 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(15940 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(24060 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(15940 bytes read)"
+    },
+    {
       "source": "https://aichemy.ac.uk/our-events/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15964 bytes read)"
+      "reason": "IncompleteRead(24148 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
@@ -418,9 +503,9 @@
       "reason": "IncompleteRead(14719 bytes read)"
     },
     {
-      "source": "https://aicmsn2027.synergiasummits.com/",
+      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
+      "reason": "IncompleteRead(7641 bytes read)"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -445,7 +530,7 @@
     {
       "source": "https://materialscienceconferences.com/",
       "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
+      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://mlsys.org/",
@@ -543,16 +628,6 @@
       "reason": "Official source returned no readable page content."
     },
     {
-      "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rscbmcs.org/events/aichem10/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
@@ -591,20 +666,9 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
-      "status": "unverifiable",
-      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
-    {
-      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(14687 bytes read)",
-      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552"
-    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
