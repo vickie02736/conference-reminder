@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-20",
-  "remaining_count": 41,
-  "remaining_source_count": 39,
+  "remaining_count": 30,
+  "remaining_source_count": 28,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -160,36 +160,6 @@
       ]
     },
     {
-      "source": "https://artificialintelligence-forum.com/",
-      "event_id": "aiml-2027-urf",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "96e98bdfe16f9fee96ffefddf1f3c05fb47eaf9fe00b9649bd3929ec3a8849ce",
-      "priority": 1,
-      "next_deadline": "2026-12-30",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://indico.cern.ch/event/1735622/",
-      "event_id": "agentic-ai-gigantic-aims-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "15a7bf9eb0d5dce529999caec6a64bee0baf36c31bcf4ee88cfa9d1034572735",
-      "priority": 1,
-      "next_deadline": "2027-01-08",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "event_id": "aric-advanced-adsorption-course-kinetic-measurements-using-macroscopic-techniques",
       "reason": "manual_review_partial",
@@ -203,66 +173,6 @@
         "people.speakers: Peter Ravikovitch",
         "people.organizers: University of Edinburgh Adsorption Group",
         "daily schedule times"
-      ]
-    },
-    {
-      "source": "https://www.chemistryconferences.com/registration",
-      "event_id": "advanced-chemistry-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "966fb854a214e311de5346c096d1822b47743580b576d16d063d27f48a604242",
-      "priority": 1,
-      "next_deadline": "2027-01-18",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://fems.org/industry-symposium-frankfurt-14-january-2027/",
-      "event_id": "7th-fems-industry-symposium-materials-assisted-by-digital-science",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "969ea032bfab34b95e79010cfe2e468182cec36966cf4a1d3a976793ee711438",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.materialsscienceconference.com/",
-      "event_id": "advanced-materials-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "c66d57be3d20644861227a80d8e8380a2c862f32dc5fe175408ca349d3e777e1",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.materialsscienceconference.com/registration",
-      "event_id": "advanced-materials-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9ca283e1a78bd47db1808dff005882c04cf659da2b36ab436afff226c96c12ce",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
       ]
     },
     {
@@ -305,36 +215,6 @@
       "next_deadline": null,
       "remaining_fields": [
         "dates and location (Psi-k list not present in current capture; re-fetch needed)"
-      ]
-    },
-    {
-      "source": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation",
-      "event_id": "biomolecular-dynamics-berlin-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "54a3d6832a78f7fc0b858eef52b4afc0f21c919c43ca11a8565105cd176c82d3",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.biophysics.org/blog/message-from-the-organizers",
-      "event_id": "bps-protons-in-biology-2027",
-      "reason": "content_changed",
-      "message": "Partial runner-text review: the organisers' message URL now serves the generic BPS Blog index, so the stored dates (1–4 August 2027, Keble College, Oxford) and early-registration date can no longer be confirmed from this source.",
-      "content_hash": "faba206545de21a43dbb8e727d2bbe33ea132450aba041ac9387460b2abe998e",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
       ]
     },
     {
@@ -434,56 +314,11 @@
       ]
     },
     {
-      "source": "https://fems.org/fems-euromat-2027/",
-      "event_id": "fems-euromat-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "ab0c300e416084548eac39d90c1a4352bd36e8d3d209cd2707d3ad36f8972e79",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "event_id": "introduction-to-machine-learning-for-chemists-workshop",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "bd39c149c188c6399333f855100d344e216e517061d9d453ad409b9111f8c7bc",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://materialsscience.conferenceseries.com/",
-      "event_id": "material-science-engineering-2027-conference-series",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "3a5d746ec454ca95586ccfaece162aec5e69ed9ff3a6698734ba6cf7e26210e9",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai",
-      "event_id": "material-science-engineering-2027-conference-series",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "3a5d746ec454ca95586ccfaece162aec5e69ed9ff3a6698734ba6cf7e26210e9",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
