@@ -23,7 +23,7 @@
       "The user-approved 98-candidate review was applied on 3 November 2026: 25 new activities, 10 resolved duplicate leads, 54 excluded leads and 9 retained pending. Existing ICML 2027 was promoted from pending after official dates were confirmed. Decisions and reasons are retained in data/candidate-review-decisions-2026-11-03.json."
     ],
     "last_checked_at": "2026-12-21T02:11:07Z",
-    "last_updated_at": "2026-12-20T02:35:27Z",
+    "last_updated_at": "2026-12-21T02:23:42Z",
     "people_reviewed_on": "2026-10-29"
   },
   "events": [
@@ -2980,13 +2980,13 @@
       ],
       "url": "https://indico.cern.ch/event/1735622/",
       "priority": 3,
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "evidence": "\"The workshop will be held in Barcelona, La Salle - Universitat Ramon Llull from 5th to 7th April 2027.\" Official Indico pages (runner text, run 49444275789): \"Abstract submission open from 12th October to 8th January 2027.\"; the abstracts page shows the deadline as 8 Jan 2027, 23:59 (previously 21 Dec 2026). Recorded as date only because the page gives no explicit cutoff time zone. Official Indico page (runner text, run 49444275789): \"Registration is open from 14th December to 28th February 2027.\"; \"Registration for this event is currently open.\" No clock time or time zone given.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://indico.cern.ch/event/1735622/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -3637,20 +3637,22 @@
       "location": "Manchester, UK — Manchester Metropolitan University",
       "region": "UK",
       "type": "Conference",
-      "deadline": "Abstract submissions are planned to open in November 2026; the deadline is not yet published.",
-      "status": "Dates and venue announced; abstract call forthcoming.",
-      "note": "Formerly the Sheffield Chemoinformatics Meeting, associated with the Molecular Graphics and Modelling Society. Watch for the announced November abstract opening.",
+      "deadline": "Abstracts: submit before 31 December 2026 (the organisers may change this date depending on the number received). Early-bird discount of £100: register before 1 March 2027. No final registration deadline was found.",
+      "status": "The call for abstracts is open until 31 December 2026.",
+      "note": "Formerly the Sheffield Chemoinformatics Meeting, organised by the Molecular Graphics and Modelling Society (MGMS). Abstracts are sent by email using the template on the MGMS submission page.",
       "sources": [
+        "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+        "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/noe-chemoinformatics-2027-submit-an-abstract/",
         "https://www.leachresearchgroup.net/home/chemoinformatics-conference-2027"
       ],
-      "url": "https://www.leachresearchgroup.net/home/chemoinformatics-conference-2027",
+      "url": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
       "priority": 2,
-      "verified_on": "2026-11-03",
-      "evidence": "",
+      "verified_on": "2026-12-21",
+      "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"The call for abstracts is now open. Submit your abstract before December the 31st 2026.\" The submission page adds that this date may change depending on the number of abstracts received. Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"You can benefit from a £100 early bird discount on the attandance costs if you register before March the 1st 2027.\"",
       "check": {
         "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-11-03T01:54:04Z",
+        "last_verified_at": "2026-12-21T02:23:42Z",
         "message": null
       },
       "milestones": [
@@ -3682,33 +3684,44 @@
         },
         {
           "kind": "other",
-          "label": "Abstract opening, announced for November 2026",
+          "label": "Abstract opening",
           "date": null,
           "time": null,
           "timezone": null,
-          "evidence": "Only the month November 2026 is announced; no exact day is inferred.",
+          "evidence": "The call for abstracts is now open; the exact opening day was not published.",
           "id": "tenth-north-of-england-chemoinformatics-meeting:abstract-opening",
-          "version": 1,
-          "source": "https://www.leachresearchgroup.net/home/chemoinformatics-conference-2027",
+          "version": 2,
+          "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
           "precision": "unknown",
           "status": "unknown",
           "availability": "not_published",
-          "availability_checked_on": "2026-11-23"
+          "availability_checked_on": "2026-12-21"
         },
         {
           "kind": "abstract",
-          "label": "Abstract deadline",
-          "date": null,
+          "label": "Abstract deadline (submit before this date)",
+          "date": "2026-12-31",
           "time": null,
           "timezone": null,
           "id": "tenth-north-of-england-chemoinformatics-meeting:abstract",
+          "version": 2,
+          "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+          "precision": "date",
+          "status": "verified",
+          "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"The call for abstracts is now open. Submit your abstract before December the 31st 2026.\" The submission page adds that this date may change depending on the number of abstracts received."
+        },
+        {
+          "id": "tenth-north-of-england-chemoinformatics-meeting:early-registration",
+          "kind": "early_registration",
+          "label": "Early-bird discount (register before this date)",
+          "date": "2027-03-01",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
           "version": 1,
-          "source": "https://www.leachresearchgroup.net/home/chemoinformatics-conference-2027",
-          "precision": "unknown",
-          "status": "unknown",
-          "evidence": "Official site checked 2026-11-23: the organisers have not published this date.",
-          "availability": "not_published",
-          "availability_checked_on": "2026-11-23"
+          "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+          "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"You can benefit from a £100 early bird discount on the attandance costs if you register before March the 1st 2027.\""
         }
       ],
       "people": {
@@ -6303,13 +6316,13 @@
       ],
       "url": "https://indico.ictp.it/event/11409",
       "priority": 2,
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-21",
       "evidence": "ICTP gives 13–15 January 2027, deadline 11/10/2026 and no registration fee. The European date format is interpreted as 11 October.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-11-25T12:30:00Z",
-        "message": "https://indico.ictp.it/event/11409: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -6497,13 +6510,13 @@
       ],
       "url": "https://fems.org/industry-symposium-frankfurt-14-january-2027/",
       "priority": 2,
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "evidence": "Official page (runner text, run 49444275789): \"Registration will close on Friday 18 December.\" No year is printed; the symposium is on 14 January 2027 and 18 December 2026 is a Friday. No clock time or time zone given. Date (14 January 2027), venue, programme and speakers are unchanged since the 12 December 2026 review.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://fems.org/industry-symposium-frankfurt-14-january-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -20140,19 +20153,19 @@
       "region": "Europe",
       "type": "Conference",
       "deadline": "Abstract submission deadline: 2026-12-20; Early registration deadline: 2027-04-02; Registration deadline: 2027-06-20.",
-      "status": "Online registration open (early fee until 2 April 2027); abstract deadline 20 December 2026 announced.",
+      "status": "Online registration open (early fee until 2 April 2027). The abstract deadline of 20 December 2026 has passed; no extension was found.",
       "note": "Liquid-state research including ionic liquids, water, interfaces, confinement, phase separation and glasses. Broad experimental/theoretical meeting. Plenaries will be streamed; all speakers must attend on site.",
       "sources": [
         "https://lmc2027.com/LMC2027"
       ],
       "url": "https://lmc2027.com/LMC2027",
       "priority": 1,
-      "verified_on": "2026-11-25",
+      "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
         "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-11-25T12:30:00Z",
+        "last_verified_at": "2026-12-21T02:23:42Z",
         "message": null
       },
       "milestones": [
@@ -21228,19 +21241,19 @@
       "region": "UK",
       "type": "Conference",
       "deadline": "Oral abstract deadline: 2026-12-20 (extended from 2026-12-13); Poster abstract deadline: 2027-01-22; Early registration deadline: 2027-02-19; Registration deadline: 2027-03-12.",
-      "status": "Abstract submissions open; registration not yet open (register-interest only; Key Dates still list registration for November 2026).",
+      "status": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open until 22 January 2027. Registration is not yet open (register-interest only; Key Dates still list registration for November 2026).",
       "note": "Broad biological-physics meeting spanning quantitative approaches to living systems. Included as an adjacent biophysics opportunity; inspect individual sessions for simulation relevance. Official site offers register-interest and says registration becomes available in November.",
       "sources": [
         "https://iop-physics-of-life-2027.eventsairsite.com"
       ],
       "url": "https://iop-physics-of-life-2027.eventsairsite.com",
       "priority": 2,
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-21",
       "evidence": "Official home page (runner text, run 49444275789): \"Oral abstract submission deadline 20 December 2026 (EXTENDED)\", also in Key Dates (previously 13 December 2026). No clock time or time zone given.",
       "check": {
         "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-15T02:30:00Z",
+        "last_verified_at": "2026-12-21T02:23:42Z",
         "message": null
       },
       "milestones": [
@@ -21789,13 +21802,13 @@
       ],
       "url": "https://www.biophysics.org/blog/message-from-the-organizers",
       "priority": 1,
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://www.biophysics.org/blog/message-from-the-organizers: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -22137,13 +22150,13 @@
       ],
       "url": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation",
       "priority": 1,
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -25654,13 +25667,13 @@
       ],
       "url": "https://materialsscience.conferenceseries.com/",
       "priority": 1,
-      "verified_on": "2026-12-20",
+      "verified_on": "2026-12-21",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://materialsscience.conferenceseries.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -26973,13 +26986,13 @@
       ],
       "url": "https://medpore27.org/",
       "priority": 2,
-      "verified_on": "2026-12-19",
+      "verified_on": "2026-12-21",
       "evidence": "Official text (runner text, run 50429736461): \"Abstract Submission Deadline Extended December 15, 2026 January 31, 2027\"; \"Acceptance Notification 01 February 2027\"; \"Early Bird Registration Opens 05 February 2027\"; \"Early Bird Registration Deadline February 28, 2027\"; \"May 5–8, 2027\", Le Royal Hammamet.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-21T02:11:07Z",
-        "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://medpore27.org/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
       },
       "milestones": [
         {
@@ -32223,6 +32236,443 @@
           "https://www.aiche.org/conferences/aiche-annual-meeting"
         ]
       }
+    },
+    {
+      "id": "the-forge-2027",
+      "name": "The Forge 2027 — Particle Characterisation Conference",
+      "tags": [
+        "Characterisation",
+        "Machine Learning"
+      ],
+      "start": "2027-04-07",
+      "end": "2027-04-08",
+      "date": "2027-04-07 — 2027-04-08",
+      "location": "Glasgow, UK — Technology and Innovation Centre, University of Strathclyde",
+      "region": "UK",
+      "type": "Conference",
+      "deadline": "Oral and poster abstracts: 15 January 2027. No separate registration deadline is confirmed.",
+      "status": "Abstract submissions are invited by email until 15 January 2027. Registration is offered through the RSC event page.",
+      "note": "RSC Particle Characterisation Interest Group meeting on particulate materials. One of its three themes is AI and machine learning for particle design and process control; the advanced materials theme includes porous and energy materials. An optional CMAC tour is on 9 April. The RSC page also lists a \"Standard deadline\" of 15 January 2027 without saying whether it covers registration.",
+      "sources": [
+        "https://www.rsc.org/events/find-an-event/the-forge-2027",
+        "https://pcig.co.uk/the-forge-2027/"
+      ],
+      "url": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+      "priority": 2,
+      "verified_on": "2026-12-21",
+      "evidence": "Official RSC event page and PCIG conference page, read by web fetch: 7–8 April 2027, Technology and Innovation Centre, University of Strathclyde, Glasgow; \"Abstract submission deadline: 15 January 2027.\" The RSC page lists 15 January 2027 for oral and poster abstracts.",
+      "check": {
+        "status": "not_checked",
+        "last_checked_at": null,
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
+      },
+      "milestones": [
+        {
+          "id": "the-forge-2027:conference-start",
+          "kind": "conference_start",
+          "label": "Conference starts",
+          "date": "2027-04-07",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "evidence": "Official RSC event page and PCIG conference page, read by web fetch: 7–8 April 2027, Technology and Innovation Centre, University of Strathclyde, Glasgow; \"Abstract submission deadline: 15 January 2027.\" The RSC page lists 15 January 2027 for oral and poster abstracts."
+        },
+        {
+          "id": "the-forge-2027:conference-end",
+          "kind": "conference_end",
+          "label": "Conference ends",
+          "date": "2027-04-08",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "evidence": "Official RSC event page and PCIG conference page, read by web fetch: 7–8 April 2027, Technology and Innovation Centre, University of Strathclyde, Glasgow; \"Abstract submission deadline: 15 January 2027.\" The RSC page lists 15 January 2027 for oral and poster abstracts."
+        },
+        {
+          "id": "the-forge-2027:abstract",
+          "kind": "abstract",
+          "label": "Oral abstract deadline",
+          "date": "2027-01-15",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "evidence": "Official RSC event page and PCIG conference page, read by web fetch: 7–8 April 2027, Technology and Innovation Centre, University of Strathclyde, Glasgow; \"Abstract submission deadline: 15 January 2027.\" The RSC page lists 15 January 2027 for oral and poster abstracts."
+        },
+        {
+          "id": "the-forge-2027:poster",
+          "kind": "poster",
+          "label": "Poster abstract deadline",
+          "date": "2027-01-15",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "evidence": "Official RSC event page and PCIG conference page, read by web fetch: 7–8 April 2027, Technology and Innovation Centre, University of Strathclyde, Glasgow; \"Abstract submission deadline: 15 January 2027.\" The RSC page lists 15 January 2027 for oral and poster abstracts."
+        },
+        {
+          "id": "the-forge-2027:registration",
+          "kind": "registration",
+          "label": "Final registration deadline",
+          "date": null,
+          "time": null,
+          "timezone": null,
+          "precision": "unknown",
+          "status": "unknown",
+          "version": 1,
+          "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "evidence": "No clearly labelled registration deadline was found; the RSC page lists a \"Standard deadline\" of 15 January 2027 without further explanation.",
+          "availability": "not_published",
+          "availability_checked_on": "2026-12-21"
+        }
+      ],
+      "people": {
+        "organizers": [
+          {
+            "name": "RSC Particle Characterisation Interest Group (PCIG)",
+            "role": "Organiser",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          },
+          {
+            "name": "IChemE Particle Technology Special Interest Group",
+            "role": "Joint organiser",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          },
+          {
+            "name": "DECHEMA/VDI-Fachgruppe Particle characterisation",
+            "role": "Joint organiser",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          }
+        ],
+        "committee": [
+          {
+            "name": "Steve Ward-Smith",
+            "role": "Scientific committee member",
+            "affiliation": "Malvern Panalytical",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          },
+          {
+            "name": "Tien Thuy Quach",
+            "role": "Scientific committee member",
+            "affiliation": "Aston University",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          },
+          {
+            "name": "Han Wu",
+            "role": "Scientific committee member",
+            "affiliation": "University College London",
+            "source": "https://www.rsc.org/events/find-an-event/the-forge-2027"
+          }
+        ],
+        "speakers": [
+          {
+            "name": "Yvonne Perrie",
+            "role": "Plenary speaker",
+            "affiliation": "University of Strathclyde",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Dogan Ozkaya",
+            "role": "Plenary speaker",
+            "affiliation": "Johnson Matthey",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Maria del Puerto-Morales",
+            "role": "Plenary speaker",
+            "affiliation": "ICMM-CSIC",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Karine Philippot",
+            "role": "Plenary speaker",
+            "affiliation": "LCC-CNRS",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Alastair Florence",
+            "role": "Plenary speaker",
+            "affiliation": "University of Strathclyde / CMAC",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Torsten Gutmann",
+            "role": "Keynote speaker",
+            "affiliation": "Paderborn University",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Carsten Schilde",
+            "role": "Keynote speaker",
+            "affiliation": "TU Braunschweig",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Hongyang Cheng",
+            "role": "Keynote speaker",
+            "affiliation": "University of Twente",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Kit Windows-Yule",
+            "role": "Keynote speaker",
+            "affiliation": "University of Birmingham",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Einar Kruis",
+            "role": "Keynote speaker",
+            "affiliation": "University of Duisburg-Essen",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          },
+          {
+            "name": "Linh Nguyen",
+            "role": "Keynote speaker",
+            "affiliation": "University College London",
+            "source": "https://pcig.co.uk/the-forge-2027/"
+          }
+        ],
+        "participants": [],
+        "checked_on": "2026-12-21",
+        "status": "published",
+        "note": "Plenary and keynote speakers listed on the official pages; session speakers are not included.",
+        "sources": [
+          "https://www.rsc.org/events/find-an-event/the-forge-2027",
+          "https://pcig.co.uk/the-forge-2027/"
+        ]
+      }
+    },
+    {
+      "id": "nature-agentic-ai-scientific-discovery-2027",
+      "name": "Agentic AI for Scientific Discovery — Nature Conference 2027",
+      "tags": [
+        "AI for Science",
+        "AI for Materials",
+        "Automated Experimentation"
+      ],
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "date": "2027-01-18 — 2027-01-20",
+      "location": "Hefei, China — venue not verified; hosted by the University of Science and Technology of China (USTC)",
+      "region": "Other",
+      "type": "Conference",
+      "deadline": "Abstracts: 31 December 2026; early-bird registration: 30 November 2026 (passed); regular-fee registration: 17 January 2027.",
+      "status": "Abstract submissions and registration are open; abstracts close on 31 December 2026.",
+      "note": "In-person meeting on AI for scientific discovery, autonomous laboratories, agent design and evaluation, with speakers from AI for materials and chemistry. On-site fees apply on 18–20 January.",
+      "sources": [
+        "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby",
+        "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/registration"
+      ],
+      "url": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby",
+      "priority": 2,
+      "verified_on": "2026-12-21",
+      "evidence": "Official Nature Conferences page, read by web fetch (copy of 20 December 2026): 18–20 January 2027, Hefei, China; abstract submission \"Deadline: Dec.31, 2026\".",
+      "check": {
+        "status": "not_checked",
+        "last_checked_at": null,
+        "last_verified_at": "2026-12-21T02:23:42Z",
+        "message": null
+      },
+      "milestones": [
+        {
+          "id": "nature-agentic-ai-scientific-discovery-2027:conference-start",
+          "kind": "conference_start",
+          "label": "Conference starts",
+          "date": "2027-01-18",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby",
+          "evidence": "Official Nature Conferences page, read by web fetch (copy of 20 December 2026): 18–20 January 2027, Hefei, China; abstract submission \"Deadline: Dec.31, 2026\"."
+        },
+        {
+          "id": "nature-agentic-ai-scientific-discovery-2027:conference-end",
+          "kind": "conference_end",
+          "label": "Conference ends",
+          "date": "2027-01-20",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby",
+          "evidence": "Official Nature Conferences page, read by web fetch (copy of 20 December 2026): 18–20 January 2027, Hefei, China; abstract submission \"Deadline: Dec.31, 2026\"."
+        },
+        {
+          "id": "nature-agentic-ai-scientific-discovery-2027:abstract",
+          "kind": "abstract",
+          "label": "Abstract deadline",
+          "date": "2026-12-31",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby",
+          "evidence": "Official Nature Conferences page, read by web fetch (copy of 20 December 2026): 18–20 January 2027, Hefei, China; abstract submission \"Deadline: Dec.31, 2026\"."
+        },
+        {
+          "id": "nature-agentic-ai-scientific-discovery-2027:early-registration",
+          "kind": "early_registration",
+          "label": "Early-bird registration",
+          "date": "2026-11-30",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/registration",
+          "evidence": "Official registration page, read by web fetch: \"Early Bird fees end on: November 30, 2026\"; \"Regular fees: December 1, 2026 - January 17, 2027\"; \"Onsite fees: January 18 - 20, 2027\"."
+        },
+        {
+          "id": "nature-agentic-ai-scientific-discovery-2027:registration",
+          "kind": "registration",
+          "label": "Regular-fee registration deadline",
+          "date": "2027-01-17",
+          "time": null,
+          "timezone": null,
+          "precision": "date",
+          "status": "verified",
+          "version": 1,
+          "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/registration",
+          "evidence": "Official registration page, read by web fetch: \"Early Bird fees end on: November 30, 2026\"; \"Regular fees: December 1, 2026 - January 17, 2027\"; \"Onsite fees: January 18 - 20, 2027\"."
+        }
+      ],
+      "people": {
+        "organizers": [
+          {
+            "name": "Center for Scientific Intelligence and Innovation, USTC",
+            "role": "Organiser",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Nature Machine Intelligence",
+            "role": "Organiser",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Nature Chemical Engineering",
+            "role": "Organiser",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Nature",
+            "role": "Organiser",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Nature Reviews Computing",
+            "role": "Organiser",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          }
+        ],
+        "committee": [],
+        "speakers": [
+          {
+            "name": "Lei Bai",
+            "role": "Speaker",
+            "affiliation": "Shanghai Artificial Intelligence Laboratory",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Varinia Bernales",
+            "role": "Speaker",
+            "affiliation": "University of Toronto",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Haibo Chen",
+            "role": "Speaker",
+            "affiliation": "Shanghai Jiao Tong University",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Siheng Chen",
+            "role": "Speaker",
+            "affiliation": "Shanghai Jiao Tong University",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Chenru Duan",
+            "role": "Speaker",
+            "affiliation": "Deep Principle",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Noelia Ferruz",
+            "role": "Speaker",
+            "affiliation": "Centre for Genomic Regulation",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Jun Jiang",
+            "role": "Speaker",
+            "affiliation": "University of Science and Technology of China",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Yousung Jung",
+            "role": "Speaker",
+            "affiliation": "Seoul National University",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Jihan Kim",
+            "role": "Speaker",
+            "affiliation": "KAIST",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "N. M. Anoop Krishnan",
+            "role": "Speaker",
+            "affiliation": "Indian Institute of Technology Delhi",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Ming Li",
+            "role": "Speaker",
+            "affiliation": "University of Waterloo",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Bang Liu",
+            "role": "Speaker",
+            "affiliation": "University of Montreal",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Yanyan Lan",
+            "role": "Speaker",
+            "affiliation": "Tsinghua University",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          },
+          {
+            "name": "Shirui Pan",
+            "role": "Speaker",
+            "affiliation": "Griffith University",
+            "source": "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+          }
+        ],
+        "participants": [],
+        "checked_on": "2026-12-21",
+        "status": "published",
+        "note": "Speakers listed on the official event page; the organising committee was not reviewed.",
+        "sources": [
+          "https://natureconferences.streamgo.live/agentic-ai-for-scientific-discovery/lobby"
+        ]
+      }
     }
   ],
   "watchlist": [
@@ -32788,6 +33238,66 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "physics-of-life-2027",
+      "event_name": "Physics of Life 2027",
+      "field": "status",
+      "previous": "Abstract submissions open; registration not yet open (register-interest only; Key Dates still list registration for November 2026).",
+      "value": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open until 22 January 2027. Registration is not yet open (register-interest only; Key Dates still list registration for November 2026).",
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "evidence": "Official page (runner text, run 50712202376): \"20 December 2026 (EXTENDED) Oral Abstract Submissions Close\"; \"22 January 2027 Poster Abstract Submissions Close\"."
+    },
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "lmc-2027",
+      "event_name": "13th Liquid Matter Conference — LMC 2027",
+      "field": "status",
+      "previous": "Online registration open (early fee until 2 April 2027); abstract deadline 20 December 2026 announced.",
+      "value": "Online registration open (early fee until 2 April 2027). The abstract deadline of 20 December 2026 has passed; no extension was found.",
+      "source": "https://lmc2027.com/LMC2027",
+      "evidence": "Official page (runner text, run 50712202376): \"Abstract submission deadline Sun 20 December 2026\"; \"Early bird registration deadline Fri 2 April 2027\"."
+    },
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "tenth-north-of-england-chemoinformatics-meeting",
+      "event_name": "Tenth North of England Chemoinformatics Meeting",
+      "field": "status",
+      "previous": "Dates and venue announced; abstract call forthcoming.",
+      "value": "The call for abstracts is open until 31 December 2026.",
+      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+      "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"The call for abstracts is now open. Submit your abstract before December the 31st 2026.\" The submission page adds that this date may change depending on the number of abstracts received."
+    },
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "tenth-north-of-england-chemoinformatics-meeting",
+      "event_name": "Tenth North of England Chemoinformatics Meeting",
+      "field": "deadline",
+      "previous": "Abstract submissions are planned to open in November 2026; the deadline is not yet published.",
+      "value": "Abstracts: submit before 31 December 2026 (the organisers may change this date depending on the number received). Early-bird discount of £100: register before 1 March 2027. No final registration deadline was found.",
+      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+      "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"The call for abstracts is now open. Submit your abstract before December the 31st 2026.\" The submission page adds that this date may change depending on the number of abstracts received."
+    },
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "tenth-north-of-england-chemoinformatics-meeting",
+      "event_name": "Tenth North of England Chemoinformatics Meeting",
+      "field": "milestones.tenth-north-of-england-chemoinformatics-meeting:early-registration",
+      "previous": null,
+      "value": "2027-03-01",
+      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+      "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"You can benefit from a £100 early bird discount on the attandance costs if you register before March the 1st 2027.\""
+    },
+    {
+      "at": "2026-12-21T02:23:42Z",
+      "event_id": "tenth-north-of-england-chemoinformatics-meeting",
+      "event_name": "Tenth North of England Chemoinformatics Meeting",
+      "field": "milestones.tenth-north-of-england-chemoinformatics-meeting:abstract",
+      "previous": null,
+      "value": "2026-12-31",
+      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
+      "evidence": "Official MGMS conference page, read by web fetch (copy of 20 December 2026): \"The call for abstracts is now open. Submit your abstract before December the 31st 2026.\" The submission page adds that this date may change depending on the number of abstracts received."
+    },
     {
       "at": "2026-12-20T02:35:27Z",
       "event_id": "advanced-chemistry-world-congress-2027",
@@ -35625,60 +36135,6 @@
       "source": "https://metfoam2027.com/",
       "message": "Abstract deadline extended to 31 January 2027 (was 2026-11-30).",
       "evidence": "Official text: \"Abstract deadline: 31 January 2027\" and \"Final abstract submission deadline 31 January 2027\". Runner 46558842478; no time or time zone given."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "metfoam2027",
-      "event_name": "MetFoam2027",
-      "field": "people.speakers",
-      "source": "https://metfoam2027.com/",
-      "message": "Featured speakers now list 7 names: Lisa Biasetto, Andrew Kennedy, Afsaneh Rabiei and Vladimir I. Shapovalov added; Olaf Andersen's affiliation is now Fraunhofer IFAM Dresden.",
-      "evidence": "Official Speakers section: \"Olaf Andersen Fraunhofer IFAM Dresden Germany ... Lisa Biasetto University of Padua Italy ... Andrew Kennedy Lancaster University United Kingdom ... Afsaneh Rabiei North Carolina State University United States ... Vladimir I. Shapovalov MER Corporation United States\"."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "esat-2027-35th-european-symposium-on-applied-thermodynamics",
-      "event_name": "ESAT 2027 — 35th European Symposium on Applied Thermodynamics",
-      "field": "milestones.esat-2027-35th-european-symposium-on-applied-thermodynamics:oral-abstract",
-      "source": "https://www.esat2027.com/",
-      "message": "Oral abstract deadline extended again to 12 December 2026 (was 2026-12-01).",
-      "evidence": "Official text: \"[Extended] Deadline for submission of oral presentation abstracts: December 12, 2026\". Runner 46558842478; explicit official extension; no time or time zone given."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "materials-2027-magnus",
-      "event_name": "Materials 2027 — 10th International Conference on Materials Science and Engineering",
-      "field": "milestones.materials-2027-magnus:abstract-round-1",
-      "source": "https://magnusconferences.com/materials-science/information/important-dates",
-      "message": "First-round abstract deadline moved to 15 December 2026 and shown as open again (was 2026-11-27).",
-      "evidence": "Official text: \"First Round Submission Deadline December 15, 2026 Open now ... Deadlines fall at 23:59 Singapore time (UTC+8) where applicable\". Home page: \"Abstract submissions (1st round) close Dec 15, 2026\". Runner 46558842478; 23:59 Singapore time (UTC+8) as published."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "chemistry-world-conference-2027",
-      "event_name": "Chemistry World Conference 2027 — 7th Edition",
-      "field": "milestones.chemistry-world-conference-2027:abstract-2",
-      "source": "https://chemistryworldconference.com/information/important-dates",
-      "message": "First-round abstract deadline moved to 15 December 2026 and shown as open again (was 2026-11-27).",
-      "evidence": "Official text: \"First Round Submission Deadline December 15, 2026 Open now\". Runner 46558842478; no time or time zone given."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "modelling-water-across-scales",
-      "event_name": "Modelling Water Across Scales (school and workshop)",
-      "field": "milestones.modelling-water-across-scales:application",
-      "source": "https://www.icts.res.in/program/mwas",
-      "message": "Application deadline extended to 30 November 2026 (now passed; form closed) (was 2026-11-27).",
-      "evidence": "Official ICTS programme page (runner text, run 46558842478): \"APPLICATION DEADLINE 30 November 2026\". Registration portal: \"Registration Deadline: 30 Nov 2026\" and \"Sorry… This form is closed to new submissions.\" No time or time zone given."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "ai-ml-2027-cognition",
-      "event_name": "Cognition Conferences — 2nd International Conference on Artificial Intelligence & Machine Learning 2027",
-      "field": "status",
-      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
-      "message": "Early-bird round (30 November 2026) now shown as expired; next round 1 January 2027 not yet active.",
-      "evidence": "\"Early Bird Registration Round (Expired/Not Active) November 30th, 2026 This registration round is currently closed or not yet active.\""
     }
   ]
 }
