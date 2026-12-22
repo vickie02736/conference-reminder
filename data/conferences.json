@@ -23,7 +23,7 @@
       "The user-approved 98-candidate review was applied on 3 November 2026: 25 new activities, 10 resolved duplicate leads, 54 excluded leads and 9 retained pending. Existing ICML 2027 was promoted from pending after official dates were confirmed. Decisions and reasons are retained in data/candidate-review-decisions-2026-11-03.json."
     ],
     "last_checked_at": "2026-12-22T02:11:01Z",
-    "last_updated_at": "2026-12-21T02:23:42Z",
+    "last_updated_at": "2026-12-22T02:45:00Z",
     "people_reviewed_on": "2026-10-29"
   },
   "events": [
@@ -1893,8 +1893,8 @@
       "location": "Cambridge, UK — BMS Lecture Theatre, Yusuf Hamied Department of Chemistry, University of Cambridge",
       "region": "UK",
       "type": "Workshop / Discussion",
-      "deadline": "Oral abstracts: 23 November 2026; poster abstracts and registration: 16 December 2026. All of these deadlines have passed, and no extension was found.",
-      "status": "Submissions and registration were open until their published deadlines, the last of which was 16 December 2026.",
+      "deadline": "Oral abstracts: 23 November 2026 (passed); poster abstracts: 16 December 2026 (passed); registration: last booking date extended to 31 December 2026.",
+      "status": "Submissions and registration were open until their published deadlines. The University of Cambridge booking page now gives a later last booking date for registration: 31 December 2026 (standard registration £195).",
       "note": "Supported by Psi-k, AIchemy and MCC. Defect modelling, machine-learning potentials, informatics, agentic AI, databases and high-throughput methods. Standard registration £195.",
       "sources": [
         "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
@@ -1904,13 +1904,13 @@
       ],
       "url": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "priority": 2,
-      "verified_on": "2026-11-19",
+      "verified_on": "2026-12-22",
       "evidence": "Runner text compared between 10 and 12 November 2026: only unrelated website navigation items changed. The workshop dates (6–8 January 2027), oral abstract deadline (23 November 2026), poster and registration deadline (16 December 2026), and people are unchanged. No cutoff time or time zone is published.",
       "check": {
         "status": "review_required",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-16T02:21:43Z",
-        "message": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://psi-k.net/workshops/: Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source | https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf: Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source | https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/: IncompleteRead(15940 bytes read)"
+        "message": "https://psi-k.net/workshops/: Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source | https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf: Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source | https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/: IncompleteRead(15940 bytes read)"
       },
       "milestones": [
         {
@@ -1967,16 +1967,16 @@
         },
         {
           "kind": "registration",
-          "label": "Registration",
-          "date": "2026-12-16",
+          "label": "Registration (last booking date)",
+          "date": "2026-12-31",
           "time": null,
           "timezone": null,
           "id": "defects2027:registration",
-          "version": 1,
-          "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
+          "version": 2,
+          "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
           "precision": "date",
           "status": "verified",
-          "evidence": "The linked official source lists this date."
+          "evidence": "University of Cambridge booking page (runner text, run 50951177374): \"Dates of Event 6th January 2027 – 8th January 2027\"; \"Last Booking Date for this Event 31st December 2026\" (run 49698909990 on 16 December showed \"16th December 2026\"). No cutoff time or time zone."
         }
       ],
       "people": {
@@ -2983,10 +2983,10 @@
       "verified_on": "2026-12-21",
       "evidence": "\"The workshop will be held in Barcelona, La Salle - Universitat Ramon Llull from 5th to 7th April 2027.\" Official Indico pages (runner text, run 49444275789): \"Abstract submission open from 12th October to 8th January 2027.\"; the abstracts page shows the deadline as 8 Jan 2027, 23:59 (previously 21 Dec 2026). Recorded as date only because the page gives no explicit cutoff time zone. Official Indico page (runner text, run 49444275789): \"Registration is open from 14th December to 28th February 2027.\"; \"Registration for this event is currently open.\" No clock time or time zone given.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-21T02:23:42Z",
-        "message": "https://indico.cern.ch/event/1735622/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -8559,10 +8559,10 @@
       "verified_on": "2026-12-12",
       "evidence": "The official Important Dates table lists both submission rounds, 21 April early registration and 9 May standard/presenting-author registration. Submission deadlines explicitly use 23:59 AoE.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-13T03:00:00Z",
-        "message": "https://ai4x.cc/2027/speakers/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -8841,10 +8841,22 @@
             "role": "Invited speaker",
             "source": "https://ai4x.cc/2027/speakers/",
             "affiliation": "Constructor University"
+          },
+          {
+            "name": "Tomáš Bučko",
+            "role": "Invited speaker",
+            "source": "https://ai4x.cc/2027/speakers/",
+            "affiliation": "Comenius University in Bratislava"
+          },
+          {
+            "name": "Rafael Gómez-Bombarelli",
+            "role": "Invited speaker",
+            "source": "https://ai4x.cc/2027/speakers/",
+            "affiliation": "Massachusetts Institute of Technology, Department of Materials Science and Engineering"
           }
         ],
         "participants": [],
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-22",
         "status": "published",
         "note": "Selected conference leadership and confirmed 2027 speakers; the full scientific/logistics committees and speaker roster are linked at the sources. Speaker tiers are not inferred from display order.",
         "sources": [
@@ -10139,7 +10151,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://fems.org/fems-euromat-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://fems.org/abtract-submission-is-now-open-for-fems-euromat-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": "https://fems.org/abtract-submission-is-now-open-for-fems-euromat-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
       },
       "milestones": [
         {
@@ -13166,10 +13178,10 @@
       "verified_on": "2026-11-25",
       "evidence": "",
       "check": {
-        "status": "review_required",
+        "status": "unverifiable",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-15T02:30:00Z",
-        "message": "https://www.linkedin.com/posts/the-minerals-metals-materials-society_tms2027-tmsannualmeeting-activity-7479881986120208384-xxzm: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://www.tms.org/TMS2027/TMS2027/Attendee-Toolbox/Frequently_Asked_Questions.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/Programming/TMS2027_Technical_Program.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/Attendee-Toolbox/Organizer-Tools.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx: HTTP Error 403: Forbidden"
+        "message": "https://www.tms.org/TMS2027/TMS2027/Attendee-Toolbox/Frequently_Asked_Questions.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/Programming/TMS2027_Technical_Program.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/Attendee-Toolbox/Organizer-Tools.aspx: HTTP Error 403: Forbidden | https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx: HTTP Error 403: Forbidden"
       },
       "milestones": [
         {
@@ -18424,7 +18436,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://magnusconferences.com/materials-science/: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/information/important-dates: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/register: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/scientific-committee/2027: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/speaker/manjunatha-channegowda: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": "https://magnusconferences.com/materials-science/: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/information/important-dates: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://magnusconferences.com/materials-science/register: Official content changed; recognised fields may be updated, but the remaining content requires review."
       },
       "milestones": [
         {
@@ -19354,8 +19366,8 @@
       "location": "Manchester, UK — University of Manchester; training at Manchester Institute of Biotechnology",
       "region": "UK",
       "type": "Conference",
-      "deadline": "Oral and poster abstract deadline: 2026-12-18 (passed); Registration deadline: 2027-01-12",
-      "status": "The abstract deadline of 18 December 2026 has passed. Registration is open until 12 January 2027.",
+      "deadline": "Oral and poster abstract deadline: 2026-12-21 (extended from 2026-12-18; passed); Registration deadline: 2027-01-12",
+      "status": "The extended abstract deadline of 21 December 2026 has passed. Registration is open until 12 January 2027.",
       "note": "Day 1 teaches basic MD and collision cross-section calculations; day 2 is a structural-MS symposium. Separate day registrations; training places limited. The earlier registration-cutoff conflict (12 vs 15 January) was resolved on 12 December 2026, when the training booking page was corrected to Tuesday 12 January 2027.",
       "sources": [
         "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
@@ -19363,13 +19375,13 @@
       ],
       "url": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
       "priority": 1,
-      "verified_on": "2026-12-19",
+      "verified_on": "2026-12-22",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-12T02:45:00Z",
-        "message": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -19402,14 +19414,14 @@
           "id": "bmss-bioms-sig-2027:abstract",
           "kind": "abstract",
           "label": "Oral and poster abstract deadline",
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "time": null,
           "timezone": null,
           "precision": "date",
           "status": "verified",
-          "version": 1,
+          "version": 2,
           "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
-          "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+          "evidence": "Official BMSS page (runner text, run 50951177374): \"please submit your abstract ... by the EXTENDED deadline of the 21st December 2026.\" No cutoff time or time zone."
         },
         {
           "id": "bmss-bioms-sig-2027:registration",
@@ -20152,21 +20164,21 @@
       "location": "Barcelona, Spain",
       "region": "Europe",
       "type": "Conference",
-      "deadline": "Abstract submission deadline: 2026-12-20; Early registration deadline: 2027-04-02; Registration deadline: 2027-06-20.",
-      "status": "Online registration open (early fee until 2 April 2027). The abstract deadline of 20 December 2026 has passed; no extension was found.",
+      "deadline": "Abstract submission deadline: extended from 20 December 2026; the official page now shows \"Tue 12 January 2026\" (most likely 12 January 2027; conflicting official dates). Early registration deadline: 2027-04-02; Registration deadline: 2027-06-20.",
+      "status": "Online registration open (early fee until 2 April 2027). The abstract deadline has been extended beyond 20 December 2026; the official page shows \"Tue 12 January 2026\", most likely 12 January 2027, so no abstract reminder is offered until the year is confirmed.",
       "note": "Liquid-state research including ionic liquids, water, interfaces, confinement, phase separation and glasses. Broad experimental/theoretical meeting. Plenaries will be streamed; all speakers must attend on site.",
       "sources": [
         "https://lmc2027.com/LMC2027"
       ],
       "url": "https://lmc2027.com/LMC2027",
       "priority": 1,
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
         "status": "review_required",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-21T02:23:42Z",
-        "message": "https://lmc2027.com/LMC2027: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": "https://lmc2027.com/LMC2027: Unresolved after runner-text review: abstract deadline year: printed \"Tue 12 January 2026\" vs weekday matching 2027-01-12"
       },
       "milestones": [
         {
@@ -20198,15 +20210,31 @@
         {
           "id": "lmc-2027:abstract",
           "kind": "abstract",
-          "label": "Abstract submission deadline",
-          "date": "2026-12-20",
+          "label": "Abstract submission deadline — conflicting official dates",
+          "date": null,
           "time": null,
           "timezone": null,
-          "precision": "date",
-          "status": "verified",
-          "version": 1,
+          "precision": "unknown",
+          "status": "conflict",
+          "version": 2,
           "source": "https://lmc2027.com/LMC2027",
-          "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+          "evidence": "Extended deadline printed as \"Tue 12 January 2026\"; weekday matches 12 January 2027. No reminder until the year is confirmed.",
+          "candidates": [
+            {
+              "date": "2027-01-12",
+              "time": null,
+              "timezone": null,
+              "evidence": "Weekday \"Tue\" on the Important Dates list matches 12 January 2027.",
+              "source": "https://lmc2027.com/LMC2027"
+            },
+            {
+              "date": "2026-01-12",
+              "time": null,
+              "timezone": null,
+              "evidence": "Year printed on the Important Dates list (\"Tue 12 January 2026\"), which is before the original 20 December 2026 deadline.",
+              "source": "https://lmc2027.com/LMC2027"
+            }
+          ]
         },
         {
           "id": "lmc-2027:early-registration",
@@ -21240,21 +21268,21 @@
       "location": "Edinburgh, UK — Edinburgh International Conference Centre",
       "region": "UK",
       "type": "Conference",
-      "deadline": "Oral abstract deadline: 2026-12-20 (extended from 2026-12-13); Poster abstract deadline: 2027-01-22; Early registration deadline: 2027-02-19; Registration deadline: 2027-03-12.",
-      "status": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open until 22 January 2027. Registration is not yet open (register-interest only; Key Dates still list registration for November 2026).",
+      "deadline": "Oral abstract deadline: 2026-12-20 (extended from 2026-12-13; passed); Poster abstract deadline: 22 or 24 January 2027 (conflicting official dates); Early registration deadline: 2027-02-19; Registration deadline: 2027-03-12.",
+      "status": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open; the official page gives both 22 and 24 January 2027 as the poster deadline, so submit by 22 January to be safe. Registration is not yet open (register-interest only).",
       "note": "Broad biological-physics meeting spanning quantitative approaches to living systems. Included as an adjacent biophysics opportunity; inspect individual sessions for simulation relevance. Official site offers register-interest and says registration becomes available in November.",
       "sources": [
         "https://iop-physics-of-life-2027.eventsairsite.com"
       ],
       "url": "https://iop-physics-of-life-2027.eventsairsite.com",
       "priority": 2,
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "evidence": "Official home page (runner text, run 49444275789): \"Oral abstract submission deadline 20 December 2026 (EXTENDED)\", also in Key Dates (previously 13 December 2026). No clock time or time zone given.",
       "check": {
         "status": "review_required",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-21T02:23:42Z",
-        "message": "https://iop-physics-of-life-2027.eventsairsite.com: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": "https://iop-physics-of-life-2027.eventsairsite.com: Unresolved after runner-text review: poster abstract deadline: Key Dates 2027-01-24 vs submission panel 2027-01-22"
       },
       "milestones": [
         {
@@ -21299,15 +21327,31 @@
         {
           "id": "physics-of-life-2027:poster",
           "kind": "poster",
-          "label": "Poster abstract deadline",
-          "date": "2027-01-22",
+          "label": "Poster abstract deadline — conflicting official dates",
+          "date": null,
           "time": null,
           "timezone": null,
-          "precision": "date",
-          "status": "verified",
-          "version": 1,
+          "precision": "unknown",
+          "status": "conflict",
+          "version": 2,
           "source": "https://iop-physics-of-life-2027.eventsairsite.com",
-          "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+          "evidence": "The same official page gives 24 January 2027 (Key Dates) and 22 January 2027 (submission panel).",
+          "candidates": [
+            {
+              "date": "2027-01-22",
+              "time": null,
+              "timezone": null,
+              "evidence": "\"Poster abstract submission deadline 22 January 2027\" (submission panel).",
+              "source": "https://iop-physics-of-life-2027.eventsairsite.com"
+            },
+            {
+              "date": "2027-01-24",
+              "time": null,
+              "timezone": null,
+              "evidence": "Key Dates: \"24 January 2027 Poster Abstract Submissions Close\".",
+              "source": "https://iop-physics-of-life-2027.eventsairsite.com"
+            }
+          ]
         },
         {
           "id": "physics-of-life-2027:early-registration",
@@ -22153,10 +22197,10 @@
       "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-21T02:23:42Z",
-        "message": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -24469,10 +24513,10 @@
       "verified_on": "2026-11-03",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-18T02:40:54Z",
-        "message": "https://cognitionconferences.com/artificialintelligence/registration/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -25670,10 +25714,10 @@
       "verified_on": "2026-12-21",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-21T02:23:42Z",
-        "message": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://materialsscience.conferenceseries.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -25780,10 +25824,10 @@
       "verified_on": "2026-12-20",
       "evidence": "2026-11-05 runner snapshots compared line by line; only random marketing widgets changed. Precise noise rules and tests added; hashes migrated exclusively from runner text (see fingerprint-migration-2026-11-05.json).",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://www.materialsscienceconference.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -28365,7 +28409,7 @@
       "location": "Lecce, Italy — Università del Salento, Corpo S, Campus Ecotekne",
       "region": "Europe",
       "type": "Workshop / Discussion",
-      "deadline": "Abstracts (contributed talks): 13 December 2026; author notification 20 December 2026; registration deadline 8 January 2027.",
+      "deadline": "Abstracts (contributed talks): 13 December 2026; author notification 31 December 2026 (moved from 20 December); registration deadline 8 January 2027.",
       "status": "Abstract submission closed (13 December 2026). Registration open until 8 January 2027.",
       "note": "Fifth workshop of the Unione Matematica Italiana (UMI) group on mathematics for AI and ML, hosted by the University of Salento. Contributed talks are welcome, with preference for early-career researchers; open to non-UMI members. Mathematical foundations of ML rather than a materials or chemistry meeting. Fees are not published on the reviewed pages.",
       "sources": [
@@ -28378,13 +28422,13 @@
       ],
       "url": "https://conference.unisalento.it/event/26/",
       "priority": 3,
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-22",
       "evidence": "Official Indico site: \"Math4AIML 2027\", \"5th Workshop of UMI Group\", \"Mathematics for Artificial Intelligence and Machine Learning\", \"27–29 Jan 2027\", \"Università del Salento, Lecce, Department of Mathematics and Physics\" (Europe/Rome timezone). Important dates page: \"Submission deadline: 13rd Dicember 2026\", \"Author notification: 20th December 2026\", \"Registration deadline: 8th January 2027\". Call for abstracts closes 13 Dec 2026 23:59 in the Indico call; registration page: \"Registration is open\", \"Deadline 8 Jan 2027\". Runner text of 14 Dec 2026: call for abstracts page \"The submission period has ended.\"; registration page \"Registration is open\", \"Deadline 8 Jan 2027\".",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-18T02:40:54Z",
-        "message": "https://conference.unisalento.it/event/26/page/208-important-dates: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -29458,10 +29502,10 @@
       "verified_on": "2026-12-15",
       "evidence": "Official Apotekarsocieteten event page: \"The 3rd Nordic Conference on Computational Chemistry\", 17–18 March 2027; \"The conference will take place at AstraZeneca Mölndal\"; \"Email your oral abstract in Word-format no later than November 1\"; \"For poster abstract the deadline is January 20, 2027.\"; \"From January 20 an additional SEK 1000 will be added to the fee.\"",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-18T02:40:54Z",
-        "message": "https://www.apotekarsocieteten.se/kalendarium/the-3rd-nordic-conference-on-computational-chemistry/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -29986,10 +30030,10 @@
       "verified_on": "2026-12-16",
       "evidence": "Official conference site: \"MLCM-27 — Machine Learning in Chemistry and Materials\", June 21–24, 2027, Santa Fe, NM; hosted by CNLS and LANL.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-16T02:21:43Z",
-        "message": "https://mlcm-27.github.io/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -30191,10 +30235,10 @@
       "verified_on": "2026-12-17",
       "evidence": "Official news page, read by web fetch: \"taking place at the EICC in Edinburgh from 13 to 16 September 2027\"; \"Submissions close on 25 January 2027\". The brochure's key-dates list says \"Event 13‒16 September 2027\".",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-17T02:33:45Z",
-        "message": "https://www.ecce-ecab2027.org/news: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://www.ecce-ecab2027.org/call-for-abstracts: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://www.ecce-ecab2027.org/committees: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "milestones": [
         {
@@ -31553,13 +31597,13 @@
     },
     {
       "priority": 2,
-      "verified_on": "2026-12-19",
+      "verified_on": "2026-12-22",
       "evidence": "Official ICMAT 2027 pages, read by web fetch (copies of 18 December 2026): \"5 – 9 July 2027\", Suntec Singapore Convention and Exhibition Centre; abstract submission closes \"15 January 2027\"; early-bird registration by 15 March 2027; standard registration 16 March – 30 June 2027.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-22T02:11:01Z",
         "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://icmat2027.mrs.org.sg/registration/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": null
       },
       "id": "icmat2027-sdl",
       "name": "ICMAT 2027 — Symposium I3: Self-Driving Labs for Materials and Chemical Sciences",
@@ -31574,7 +31618,7 @@
       "region": "Other",
       "type": "Conference symposium",
       "deadline": "Abstracts: 15 January 2027; early-bird registration: 15 March 2027; standard registration: 30 June 2027 (an on-site rate is also listed).",
-      "status": "Abstract deadline 15 January 2027; early-bird registration runs until 15 March 2027.",
+      "status": "Abstract deadline 15 January 2027. Online registration is now open; early-bird registration runs until 15 March 2027.",
       "note": "Materials Research Society of Singapore conference. Symposium I3 covers autonomous platforms for catalysts, inorganics and polymers; Symposium I5, AI-Accelerated Materials Discovery, covers generative and agentic AI, machine-learning interatomic potentials and self-driving labs.",
       "sources": [
         "https://icmat2027.mrs.org.sg/",
@@ -33238,6 +33282,284 @@
     }
   ],
   "updates": [
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "defects2027",
+      "event_name": "Computational Methods for Defects in Solids Workshop",
+      "field": "milestones.defects2027:registration",
+      "previous": {
+        "kind": "registration",
+        "label": "Registration",
+        "date": "2026-12-16",
+        "time": null,
+        "timezone": null,
+        "id": "defects2027:registration",
+        "version": 1,
+        "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "The linked official source lists this date."
+      },
+      "value": {
+        "kind": "registration",
+        "label": "Registration (last booking date)",
+        "date": "2026-12-31",
+        "time": null,
+        "timezone": null,
+        "id": "defects2027:registration",
+        "version": 2,
+        "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "University of Cambridge booking page (runner text, run 50951177374): \"Dates of Event 6th January 2027 – 8th January 2027\"; \"Last Booking Date for this Event 31st December 2026\" (run 49698909990 on 16 December showed \"16th December 2026\"). No cutoff time or time zone."
+      },
+      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
+      "evidence": "University of Cambridge booking page (runner text, run 50951177374): \"Dates of Event 6th January 2027 – 8th January 2027\"; \"Last Booking Date for this Event 31st December 2026\" (run 49698909990 on 16 December showed \"16th December 2026\"). No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "defects2027",
+      "event_name": "Computational Methods for Defects in Solids Workshop",
+      "field": "deadline",
+      "previous": "Oral abstracts: 23 November 2026; poster abstracts and registration: 16 December 2026. All of these deadlines have passed, and no extension was found.",
+      "value": "Oral abstracts: 23 November 2026 (passed); poster abstracts: 16 December 2026 (passed); registration: last booking date extended to 31 December 2026.",
+      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
+      "evidence": "University of Cambridge booking page (runner text, run 50951177374): \"Dates of Event 6th January 2027 – 8th January 2027\"; \"Last Booking Date for this Event 31st December 2026\" (run 49698909990 on 16 December showed \"16th December 2026\"). No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "defects2027",
+      "event_name": "Computational Methods for Defects in Solids Workshop",
+      "field": "status",
+      "previous": "Submissions and registration were open until their published deadlines, the last of which was 16 December 2026.",
+      "value": "Submissions and registration were open until their published deadlines. The University of Cambridge booking page now gives a later last booking date for registration: 31 December 2026 (standard registration £195).",
+      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
+      "evidence": "University of Cambridge booking page (runner text, run 50951177374): \"Dates of Event 6th January 2027 – 8th January 2027\"; \"Last Booking Date for this Event 31st December 2026\" (run 49698909990 on 16 December showed \"16th December 2026\"). No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "bmss-bioms-sig-2027",
+      "event_name": "BMSS Biomacromolecular Structure SIG Meeting 2027 — Molecular Simulation Training and Symposium",
+      "field": "milestones.bmss-bioms-sig-2027:abstract",
+      "previous": {
+        "id": "bmss-bioms-sig-2027:abstract",
+        "kind": "abstract",
+        "label": "Oral and poster abstract deadline",
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "status": "verified",
+        "version": 1,
+        "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+        "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+      },
+      "value": {
+        "id": "bmss-bioms-sig-2027:abstract",
+        "kind": "abstract",
+        "label": "Oral and poster abstract deadline",
+        "date": "2026-12-21",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "status": "verified",
+        "version": 2,
+        "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+        "evidence": "Official BMSS page (runner text, run 50951177374): \"please submit your abstract ... by the EXTENDED deadline of the 21st December 2026.\" No cutoff time or time zone."
+      },
+      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+      "evidence": "Official BMSS page (runner text, run 50951177374): \"please submit your abstract ... by the EXTENDED deadline of the 21st December 2026.\" No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "bmss-bioms-sig-2027",
+      "event_name": "BMSS Biomacromolecular Structure SIG Meeting 2027 — Molecular Simulation Training and Symposium",
+      "field": "deadline",
+      "previous": "Oral and poster abstract deadline: 2026-12-18 (passed); Registration deadline: 2027-01-12",
+      "value": "Oral and poster abstract deadline: 2026-12-21 (extended from 2026-12-18; passed); Registration deadline: 2027-01-12",
+      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+      "evidence": "Official BMSS page (runner text, run 50951177374): \"please submit your abstract ... by the EXTENDED deadline of the 21st December 2026.\" No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "bmss-bioms-sig-2027",
+      "event_name": "BMSS Biomacromolecular Structure SIG Meeting 2027 — Molecular Simulation Training and Symposium",
+      "field": "status",
+      "previous": "The abstract deadline of 18 December 2026 has passed. Registration is open until 12 January 2027.",
+      "value": "The extended abstract deadline of 21 December 2026 has passed. Registration is open until 12 January 2027.",
+      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+      "evidence": "Official BMSS page (runner text, run 50951177374): \"please submit your abstract ... by the EXTENDED deadline of the 21st December 2026.\" No cutoff time or time zone."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "lmc-2027",
+      "event_name": "13th Liquid Matter Conference — LMC 2027",
+      "field": "milestones.lmc-2027:abstract",
+      "previous": {
+        "id": "lmc-2027:abstract",
+        "kind": "abstract",
+        "label": "Abstract submission deadline",
+        "date": "2026-12-20",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "status": "verified",
+        "version": 1,
+        "source": "https://lmc2027.com/LMC2027",
+        "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+      },
+      "value": {
+        "id": "lmc-2027:abstract",
+        "kind": "abstract",
+        "label": "Abstract submission deadline — conflicting official dates",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "status": "conflict",
+        "version": 2,
+        "source": "https://lmc2027.com/LMC2027",
+        "evidence": "Extended deadline printed as \"Tue 12 January 2026\"; weekday matches 12 January 2027. No reminder until the year is confirmed.",
+        "candidates": [
+          {
+            "date": "2027-01-12",
+            "time": null,
+            "timezone": null,
+            "evidence": "Weekday \"Tue\" on the Important Dates list matches 12 January 2027.",
+            "source": "https://lmc2027.com/LMC2027"
+          },
+          {
+            "date": "2026-01-12",
+            "time": null,
+            "timezone": null,
+            "evidence": "Year printed on the Important Dates list (\"Tue 12 January 2026\"), which is before the original 20 December 2026 deadline.",
+            "source": "https://lmc2027.com/LMC2027"
+          }
+        ]
+      },
+      "source": "https://lmc2027.com/LMC2027",
+      "evidence": "Official page (runner text, run 50951177374): \"Abstract submission deadline Tue 12 January 2026\" (run 50744555122 showed \"Sun 20 December 2026\"). 12 January is a Tuesday in 2027, not 2026, and the other dates on the page are in 2027, so the printed year is inconsistent."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "lmc-2027",
+      "event_name": "13th Liquid Matter Conference — LMC 2027",
+      "field": "deadline",
+      "previous": "Abstract submission deadline: 2026-12-20; Early registration deadline: 2027-04-02; Registration deadline: 2027-06-20.",
+      "value": "Abstract submission deadline: extended from 20 December 2026; the official page now shows \"Tue 12 January 2026\" (most likely 12 January 2027; conflicting official dates). Early registration deadline: 2027-04-02; Registration deadline: 2027-06-20.",
+      "source": "https://lmc2027.com/LMC2027",
+      "evidence": "Official page (runner text, run 50951177374): \"Abstract submission deadline Tue 12 January 2026\" (run 50744555122 showed \"Sun 20 December 2026\"). 12 January is a Tuesday in 2027, not 2026, and the other dates on the page are in 2027, so the printed year is inconsistent."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "lmc-2027",
+      "event_name": "13th Liquid Matter Conference — LMC 2027",
+      "field": "status",
+      "previous": "Online registration open (early fee until 2 April 2027). The abstract deadline of 20 December 2026 has passed; no extension was found.",
+      "value": "Online registration open (early fee until 2 April 2027). The abstract deadline has been extended beyond 20 December 2026; the official page shows \"Tue 12 January 2026\", most likely 12 January 2027, so no abstract reminder is offered until the year is confirmed.",
+      "source": "https://lmc2027.com/LMC2027",
+      "evidence": "Official page (runner text, run 50951177374): \"Abstract submission deadline Tue 12 January 2026\" (run 50744555122 showed \"Sun 20 December 2026\"). 12 January is a Tuesday in 2027, not 2026, and the other dates on the page are in 2027, so the printed year is inconsistent."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "physics-of-life-2027",
+      "event_name": "Physics of Life 2027",
+      "field": "milestones.physics-of-life-2027:poster",
+      "previous": {
+        "id": "physics-of-life-2027:poster",
+        "kind": "poster",
+        "label": "Poster abstract deadline",
+        "date": "2027-01-22",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "status": "verified",
+        "version": 1,
+        "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+        "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
+      },
+      "value": {
+        "id": "physics-of-life-2027:poster",
+        "kind": "poster",
+        "label": "Poster abstract deadline — conflicting official dates",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "status": "conflict",
+        "version": 2,
+        "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+        "evidence": "The same official page gives 24 January 2027 (Key Dates) and 22 January 2027 (submission panel).",
+        "candidates": [
+          {
+            "date": "2027-01-22",
+            "time": null,
+            "timezone": null,
+            "evidence": "\"Poster abstract submission deadline 22 January 2027\" (submission panel).",
+            "source": "https://iop-physics-of-life-2027.eventsairsite.com"
+          },
+          {
+            "date": "2027-01-24",
+            "time": null,
+            "timezone": null,
+            "evidence": "Key Dates: \"24 January 2027 Poster Abstract Submissions Close\".",
+            "source": "https://iop-physics-of-life-2027.eventsairsite.com"
+          }
+        ]
+      },
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "evidence": "Official page (runner text, run 50951177374): Key Dates \"24 January 2027 Poster Abstract Submissions Close\" (was 22 January 2027 in run 50744555122); the \"Your next step\" panel on the same page still says \"Poster abstract submission deadline 22 January 2027\"."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "physics-of-life-2027",
+      "event_name": "Physics of Life 2027",
+      "field": "deadline",
+      "previous": "Oral abstract deadline: 2026-12-20 (extended from 2026-12-13); Poster abstract deadline: 2027-01-22; Early registration deadline: 2027-02-19; Registration deadline: 2027-03-12.",
+      "value": "Oral abstract deadline: 2026-12-20 (extended from 2026-12-13; passed); Poster abstract deadline: 22 or 24 January 2027 (conflicting official dates); Early registration deadline: 2027-02-19; Registration deadline: 2027-03-12.",
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "evidence": "Official page (runner text, run 50951177374): Key Dates \"24 January 2027 Poster Abstract Submissions Close\" (was 22 January 2027 in run 50744555122); the \"Your next step\" panel on the same page still says \"Poster abstract submission deadline 22 January 2027\"."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "physics-of-life-2027",
+      "event_name": "Physics of Life 2027",
+      "field": "status",
+      "previous": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open until 22 January 2027. Registration is not yet open (register-interest only; Key Dates still list registration for November 2026).",
+      "value": "The extended oral abstract deadline of 20 December 2026 has passed. Poster abstract submissions are open; the official page gives both 22 and 24 January 2027 as the poster deadline, so submit by 22 January to be safe. Registration is not yet open (register-interest only).",
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "evidence": "Official page (runner text, run 50951177374): Key Dates \"24 January 2027 Poster Abstract Submissions Close\" (was 22 January 2027 in run 50744555122); the \"Your next step\" panel on the same page still says \"Poster abstract submission deadline 22 January 2027\"."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "math4aiml-2027",
+      "event_name": "Math4AIML 2027 — Mathematics for Artificial Intelligence and Machine Learning (5th UMI Group Workshop)",
+      "field": "deadline",
+      "previous": "Abstracts (contributed talks): 13 December 2026; author notification 20 December 2026; registration deadline 8 January 2027.",
+      "value": "Abstracts (contributed talks): 13 December 2026; author notification 31 December 2026 (moved from 20 December); registration deadline 8 January 2027.",
+      "source": "https://conference.unisalento.it/event/26/page/208-important-dates",
+      "evidence": "Official Important Dates page (runner text, run 50951177374): \"Submission deadline 13rd Dicember 2026\"; \"Author notification 31st December 2026\" (was 20th); \"Registration deadline 8th January 2027\"."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "icmat2027-sdl",
+      "event_name": "ICMAT 2027 — Symposium I3: Self-Driving Labs for Materials and Chemical Sciences",
+      "field": "status",
+      "previous": "Abstract deadline 15 January 2027; early-bird registration runs until 15 March 2027.",
+      "value": "Abstract deadline 15 January 2027. Online registration is now open; early-bird registration runs until 15 March 2027.",
+      "source": "https://icmat2027.mrs.org.sg/registration/",
+      "evidence": "Official registration page (runner text, run 50951177374): \"Register Now\" buttons replaced \"Coming Soon\"; \"Early-Bird Fee by 15 March 2027\"; \"Standard Fee from 16 March – 30 June 2027\"."
+    },
+    {
+      "at": "2026-12-22T02:45:00Z",
+      "event_id": "ai4x-2027",
+      "event_name": "AI4X 2027",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Added invited speakers Tomáš Bučko (Comenius University in Bratislava) and Rafael Gómez-Bombarelli (MIT).",
+      "source": "https://ai4x.cc/2027/speakers/",
+      "evidence": "Official speakers page (runner text, run 50951177374): \"Tomáš Bučko Univerzita Komenského v Bratislave ... Invited speaker\"; \"Rafael Gómez-Bombarelli Massachusetts Institute of Technology, Department of Materials Science and Engineering ... Invited speaker\"."
+    },
     {
       "at": "2026-12-21T02:23:42Z",
       "event_id": "physics-of-life-2027",
@@ -36000,141 +36322,6 @@
       "source": "https://www.rsc.org/events/find-an-event/digital-chemistry-discovery-faraday-discussion",
       "message": "Rianne van den Berg: affiliation now \"Microsoft Amsterdam, Netherlands\" (was \"Microsoft Research, UK\").",
       "evidence": "Invited-speaker list, runner 47244823937. The page also now repeats the Bourne, Thurow and Krishnapriyan entries; no change to them."
-    },
-    {
-      "at": "2026-12-04T02:40:00+00:00",
-      "event_id": "tyc-frontiers-molecular-sampling-2026",
-      "event_name": "TYC Soft & Bio — Frontiers in Molecular Sampling: Rare Events, Free Energies and Kinetics",
-      "field": "people.speakers",
-      "source": "https://www.thomasyoungcentre.org/event/tyc-soft-bio-interest-group-frontiers-in-molecular-sampling-rare-events-free-energies-and-kinetics/",
-      "message": "Detailed schedule published (talks by Chipot, Bolhuis, Juárez-Jiménez and Wales, 13:00–15:00; roundtable 15:15–16:00); Shozeb Haider added as a roundtable lead.",
-      "evidence": "Official text: \"Roundtable on current and future challenges in molecular sampling Led by Iñaki Tuñón, Kirill Zinovjev, Carla Molteni, Sarah Harris, Matteo Degiacomi, Shozeb Haider and Chenyu Tang\". No affiliation is given for Haider, so none is stored."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "materials-2027-magnus",
-      "event_name": "Materials 2027 — 10th International Conference on Materials Science and Engineering",
-      "field": "milestones.materials-2027-magnus:early-registration",
-      "source": "https://magnusconferences.com/materials-science/information/important-dates",
-      "message": "Early-bird registration deadline moved to 17 December 2026 (was 2026-12-01).",
-      "evidence": "Official text: \"Early Bird Registration Deadline December 17, 2026 Open now ... Deadlines fall at 23:59 Singapore time (UTC+8) where applicable\". Home page: \"Early Bird registration closes Dec 17, 2026\"; register page: \"Before December 17, 2026\". Runner 47017403843; 23:59 Singapore time (UTC+8) as published."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "chemistry-world-conference-2027",
-      "event_name": "Chemistry World Conference 2027 — 7th Edition",
-      "field": "milestones.chemistry-world-conference-2027:abstract-3",
-      "source": "https://chemistryworldconference.com/information/important-dates",
-      "message": "Second-round abstract deadline moved to 15 March 2027 (was 2026-12-23).",
-      "evidence": "Official text: \"Second Round Submission Deadline March 15, 2027 Upcoming\". Runner 47017403843; no time or time zone given."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "chemistry-world-conference-2027",
-      "event_name": "Chemistry World Conference 2027 — 7th Edition",
-      "field": "milestones.chemistry-world-conference-2027:other-6",
-      "source": "https://chemistryworldconference.com/information/important-dates",
-      "message": "Mid-term registration fee cutoff moved to 19 March 2027 (was 2026-12-25).",
-      "evidence": "Official text: \"Mid Term Registration Deadline March 19, 2027 Open now\". Runner 47017403843; no time or time zone given."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "chemistry-world-conference-2027",
-      "event_name": "Chemistry World Conference 2027 — 7th Edition",
-      "field": "status",
-      "source": "https://chemistryworldconference.com/information/important-dates",
-      "message": "Early-bird registration now marked closed; mid-term registration open.",
-      "evidence": "Official text: \"Early Bird Registration Deadline December 1, 2026 Closed ... Mid Term Registration Deadline March 19, 2027 Open now\"."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "6th-emmc-international-workshop-2027",
-      "event_name": "6th EMMC International Workshop 2027",
-      "field": "people.speakers",
-      "source": "https://emmc.eu/events/emmc2027/",
-      "message": "Masahiko Demura (NIMS, Japan) added to the confirmed speakers.",
-      "evidence": "\"Confirmed speakers ... Masahiko Demura, NIMS (JP)\"; bio: \"Director of the Research Network and Facility Service Division at National Institute for Materials Science (NIMS), Japan\"."
-    },
-    {
-      "at": "2026-12-03T02:45:00+00:00",
-      "event_id": "ccg-ugm-europe-2027",
-      "event_name": "CCG UGM & Conference 2027 — Europe",
-      "field": "people.speakers",
-      "source": "https://www.chemcomp.com/en/UGM-2027-Europe.htm",
-      "message": "Birger Dittrich's talk title updated as published; an abstract was added.",
-      "evidence": "\"Protein Prepping Revisited: MLIPs and SQM Workflows for Nailing Protonation States and Resolving the Ensemble in XRD, cryoEM and “Elevating” Generated Structural Models ... Birger Dittrich, Associate Director, Data Science, Novartis\"."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "materials-2027-magnus",
-      "event_name": "Materials 2027 — 10th International Conference on Materials Science and Engineering",
-      "field": "milestones.materials-2027-magnus:abstract-round-2",
-      "source": "https://magnusconferences.com/materials-science/information/important-dates",
-      "message": "Second-round abstract deadline moved to 21 January 2027 (was 2026-12-29).",
-      "evidence": "Official text: \"Second Round Submission Deadline January 21, 2027 Upcoming ... Deadlines fall at 23:59 Singapore time (UTC+8) where applicable\". Runner 46696146221; 23:59 Singapore time (UTC+8) as published."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "ai-ml-2027-cognition",
-      "event_name": "Cognition Conferences — 2nd International Conference on Artificial Intelligence & Machine Learning 2027",
-      "field": "milestones.ai-ml-2027-cognition:early-registration-2",
-      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
-      "message": "Early-bird round reopened with a 24 December 2026 deadline (was 2026-11-30).",
-      "evidence": "Official registration page (runner text, run 46696146221): \"Early Bird Registration Round December 24th, 2026\", shown without the \"Expired/Not Active\" label. No time or time zone given."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "advanced-chemistry-world-congress-2027",
-      "event_name": "8th Advanced Chemistry World Congress 2027",
-      "field": "milestones.advanced-chemistry-world-congress-2027:early-registration-2",
-      "source": "https://www.chemistryconferences.com/registration",
-      "message": "Early-bird deadline moved to 18 December 2026 (was 2026-11-30).",
-      "evidence": "Official registration page: \"ACADEMIA SPEAKER 18 Dec, 2026 EarlyBird $745 ... 18 Jan, 2027 Regular $795\". Runner 46696146221; no time or time zone given."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "wcamd-2027",
-      "event_name": "WCAMD 2027 — World Conference on Artificial Intelligence, Machine Learning and Data Science",
-      "field": "milestones.wcamd-2027:abstract-2",
-      "source": "https://www.machinelearning.theiconicmeetings.com/",
-      "message": "First-round abstract deadline moved to 9 December 2026 (was 2026-11-29).",
-      "evidence": "Official Important News (runner text, run 46696146221): \"The first round of abstract submission is closing on December 09, 2026 | Pre-Early bird registration expires on December 10, 2026\". No time or time zone given."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "wcamd-2027",
-      "event_name": "WCAMD 2027 — World Conference on Artificial Intelligence, Machine Learning and Data Science",
-      "field": "milestones.wcamd-2027:early-registration-3",
-      "source": "https://www.machinelearning.theiconicmeetings.com/",
-      "message": "Pre-early-bird registration moved to 10 December 2026 (was 2026-11-30).",
-      "evidence": "Official Important News (runner text, run 46696146221): \"The first round of abstract submission is closing on December 09, 2026 | Pre-Early bird registration expires on December 10, 2026\". No time or time zone given."
-    },
-    {
-      "at": "2026-12-01T22:30:00+00:00",
-      "event_id": "ai4am-2027-ai-for-advanced-materials",
-      "event_name": "AI4AM 2027 — AI for Advanced Materials",
-      "field": "people.speakers",
-      "source": "https://www.ai4am.net/2027/speakers.php",
-      "message": "Pablo Ordejon (ICN2, Spain) added to the invited speakers; the homepage now says 30 plenary, keynote and invited speakers are confirmed.",
-      "evidence": "\"INVITED ... Pablo Ordejon ICN2 Spain\"; homepage: \"30 Plenary, Keynote & Invited speakers confirmed\"."
-    },
-    {
-      "at": "2026-12-01T09:00:00+00:00",
-      "event_id": "aimse2027",
-      "event_name": "AIMSE 2027 — 3rd Conference on Artificial Intelligence in Materials Science",
-      "field": "id",
-      "source": "https://dgm.de/aimse/2027/",
-      "message": "Duplicate entry dgm-aimse-2027 merged into aimse2027 at the owner's request; priority 1 and the extra tags kept.",
-      "evidence": "Both entries described the same DGM conference: Aalen, 17–18 November 2027, https://dgm.de/aimse/2027/."
-    },
-    {
-      "at": "2026-12-01T02:45:00+00:00",
-      "event_id": "metfoam2027",
-      "event_name": "MetFoam2027",
-      "field": "milestones.metfoam2027:abstract",
-      "source": "https://metfoam2027.com/",
-      "message": "Abstract deadline extended to 31 January 2027 (was 2026-11-30).",
-      "evidence": "Official text: \"Abstract deadline: 31 January 2027\" and \"Final abstract submission deadline 31 January 2027\". Runner 46558842478; no time or time zone given."
     }
   ]
 }
