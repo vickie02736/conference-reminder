@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-21",
-  "remaining_count": 38,
-  "remaining_source_count": 36,
+  "as_of": "2026-12-22",
+  "remaining_count": 60,
+  "remaining_source_count": 58,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -89,7 +89,7 @@
       "event_id": "interpore2027",
       "reason": "content_changed",
       "message": "Runner index contains the JSON fingerprint but no body file; raw runner JSON unavailable for semantic review.",
-      "content_hash": "651ddb1a2654b2412c845209e47d1d9544ebd4b122d4a72b57a9d9011fe3032c",
+      "content_hash": "74552bd534e5b490173c86befbb3aba8f10485090b9b5f7c8e4472695c7be46a",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
@@ -175,11 +175,41 @@
       ]
     },
     {
+      "source": "https://www.materialsscienceconference.com/",
+      "event_id": "advanced-materials-world-congress-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "9e0b723379e3b8a4f266ed15053f3b21a3f9bf668bd077b1831f2a84a263459f",
+      "priority": 1,
+      "next_deadline": "2026-12-24",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
+      "event_id": "ai-ml-2027-cognition",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "dd66187c4c579773f449a08d6660ae96340944b6719b7f3a05ad1f79a1f3d74f",
+      "priority": 1,
+      "next_deadline": "2026-12-24",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
       "event_id": "agsaiml-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "fa7069e4c5afcb3b0d494bed90c004f39a7414879de73acd8fbc79fc7536d95c",
+      "content_hash": "cdca8ba9eedae3fd96186aa262571989ae1d0d8d46c2fae8e6dcf1250277873e",
       "priority": 1,
       "next_deadline": "2026-12-25",
       "remaining_fields": [
@@ -194,7 +224,7 @@
       "event_id": "materials-2027-magnus",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "15d6447816f87323c02c6fe49acab4f3a543d03bfa64660766fb62bdd83c0586",
+      "content_hash": "aef8d926f199f16469cd4ccc6571e3a02983e00d106b23b313359ebf0e3179c8",
       "priority": 1,
       "next_deadline": "2026-12-29",
       "remaining_fields": [
@@ -235,13 +265,73 @@
       ]
     },
     {
+      "source": "https://magnusconferences.com/materials-science/scientific-committee/2027",
+      "event_id": "materials-2027-magnus",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "5ebde9703616db74cb4b02cdaa05289cb5607851cd8a08cae5975d56c63f7923",
+      "priority": 1,
+      "next_deadline": "2026-12-29",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://magnusconferences.com/materials-science/speaker/manjunatha-channegowda",
+      "event_id": "materials-2027-magnus",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "a81b438214a645cab00a3eb6a1c808249e0c33e7579801ec3e94680a1119f4fb",
+      "priority": 1,
+      "next_deadline": "2026-12-29",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://ai4x.cc/2027/speakers/",
+      "event_id": "ai4x-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "831aabef7e4156c869c48bfb08cb485a2efd3f0859f3efad769d440575d34555",
+      "priority": 1,
+      "next_deadline": "2026-12-31",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://www.eazc2027.com/index/page.html?id=1843",
       "event_id": "eazc2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a12b0240ae2d048f24b39091d4659b415b9857121909cfecdfe8729b18e72df1",
+      "content_hash": "0cbc49c5ffdb349a38b7e8dbfd1bdd56cdb682fbc9d3a641baf7178b3807eae7",
       "priority": 1,
       "next_deadline": "2026-12-31",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://indico.cern.ch/event/1735622/",
+      "event_id": "agentic-ai-gigantic-aims-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "2443aa9359f290dad7d3af02b2af1397a72a5b853609b361b9ed625e2f76dc54",
+      "priority": 1,
+      "next_deadline": "2027-01-08",
       "remaining_fields": [
         "dates",
         "times",
@@ -266,11 +356,71 @@
       ]
     },
     {
+      "source": "https://conference.unisalento.it/event/26/page/208-important-dates",
+      "event_id": "math4aiml-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "8cd161d67e1ff0a54369b0f55a0e9b7834db6f914c8b8b0548f9eea3bbf6caf0",
+      "priority": 1,
+      "next_deadline": "2027-01-08",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
+      "event_id": "bmss-bioms-sig-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "7c3c87d107d6bde0ba7407aaa26648302f93bd57d713166b07b9a0dcead3a6b9",
+      "priority": 1,
+      "next_deadline": "2027-01-12",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://icmat2027.mrs.org.sg/registration/",
+      "event_id": "icmat2027-sdl",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "a2a921870258022900978c149dfb7fc41a27643f0c61207b419a2f523ab7a4a2",
+      "priority": 1,
+      "next_deadline": "2027-01-15",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.apotekarsocieteten.se/kalendarium/the-3rd-nordic-conference-on-computational-chemistry/",
+      "event_id": "nordic-computational-chemistry-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "671b503ab89547683fb9a431f0f36f85d1a9fe7b18f051401b77ca33f42851c5",
+      "priority": 1,
+      "next_deadline": "2027-01-20",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://fems.org/industry-symposium-frankfurt-14-january-2027/",
       "event_id": "7th-fems-industry-symposium-materials-assisted-by-digital-science",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "969ea032bfab34b95e79010cfe2e468182cec36966cf4a1d3a976793ee711438",
+      "content_hash": "be9af14c4321e31496915dee22ea0d7b88d51437c587011e47f62b7a6dbe8871",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -323,11 +473,26 @@
       ]
     },
     {
+      "source": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation",
+      "event_id": "biomolecular-dynamics-berlin-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "27035fa9a08ea5900fab108e331ea5dcd7612e40e4f027ec29d83756a5926c87",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://www.biophysics.org/blog/message-from-the-organizers",
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "29397a0e8f69b1eafd3ba66e41ea19ba53307173cad01ea7932cd3765ebcfd85",
+      "content_hash": "3ba6a2c431914eef0a9dff06338dbde1757565d7cfaf7af836f74a548c3e8134",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -358,6 +523,21 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "bd25d4cf285dbecff9be492624941c07931f5ee88d73c853fe4053d38c28cd89",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
+      "event_id": "defects2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "baff493c9bb43fd16449b6fe37f7ddbea72084a1dd4cf950f1307b17613b3633",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -407,6 +587,51 @@
       ]
     },
     {
+      "source": "https://www.ecce-ecab2027.org/call-for-abstracts",
+      "event_id": "ecce-ecab-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "d569bdefa3a7c4180a468533608799641756b46b9cfed4d24e61d46b674fda8f",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.ecce-ecab2027.org/committees",
+      "event_id": "ecce-ecab-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "bab497aee3dfda27a3ae2db7b888b9f1a4a94769354987f63f05333366078c45",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.ecce-ecab2027.org/news",
+      "event_id": "ecce-ecab-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "9bee0d2a11fe0a55d7f51d9fc7eebabad334e363d8d445c53d4c06644bb07960",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://euromof2027.com/",
       "event_id": "euromof2027",
       "reason": "content_changed",
@@ -438,7 +663,22 @@
       "event_id": "fems-euromat-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9a6dfdcf561ea850826aaf0726b27d7d0f526597332481e073465810d279ec24",
+      "content_hash": "83f316b4f66197290f7377a2fc0a78074699860c02eafd104355ba0f46417261",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://fems.org/fems-euromat-2027/",
+      "event_id": "fems-euromat-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -454,6 +694,66 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "bd39c149c188c6399333f855100d344e216e517061d9d453ad409b9111f8c7bc",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://lmc2027.com/LMC2027",
+      "event_id": "lmc-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "7f1b3e3b49dc2c5c6ec26b087b2d0e9a69d0d8b8eb95dc3df28966f851c82ad4",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://materialsscience.conferenceseries.com/",
+      "event_id": "material-science-engineering-2027-conference-series",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "1b708fad196f7995329990c5af771d1020f355e9009a65709c6fe46c1d30c7bd",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai",
+      "event_id": "material-science-engineering-2027-conference-series",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "1b708fad196f7995329990c5af771d1020f355e9009a65709c6fe46c1d30c7bd",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://mlcm-27.github.io/",
+      "event_id": "mlcm-27",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "111c4b36bf1953d1089b3a5ec3e8d15738b3cce6328b295b4e4fbcb2d91b4170",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -485,6 +785,21 @@
       "next_deadline": null,
       "remaining_fields": [
         "seminar co-chair names (Hafsa Abdul Ghuffar, Haley Wellman) not present in text; image-only on the page"
+      ]
+    },
+    {
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "event_id": "physics-of-life-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "330c4fa7f62525b6124efe3772040bef17b826b7493cab681b75ccd8324ba30a",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
@@ -524,18 +839,33 @@
       "remaining_fields": [
         "psi-k listing content unavailable (runner text only 'Psi-k Network'); dates 8-12 March 2027 and Lausanne not re-confirmed from this source"
       ]
+    },
+    {
+      "source": "https://www.linkedin.com/posts/the-minerals-metals-materials-society_tms2027-tmsannualmeeting-activity-7479881986120208384-xxzm",
+      "event_id": "tms2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "7a1fa65db25e1366b4512024c978faaf36dab224bef80b528f7728fd030ceb67",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
     }
   ],
   "active_transport_issues": [
     {
       "source": "https://aichemy.ac.uk/event/2027-mediterranean-winter-school-robotics-and-ai-for-chemical-discovery-malta/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
@@ -543,29 +873,19 @@
       "reason": "IncompleteRead(15940 bytes read)"
     },
     {
-      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
       "status": "unverifiable",
       "reason": "IncompleteRead(7625 bytes read)"
     },
     {
-      "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
-    },
-    {
       "source": "https://aichemy.ac.uk/our-events/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7780 bytes read)"
+      "reason": "IncompleteRead(15964 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
       "status": "unverifiable",
-      "reason": "IncompleteRead(14719 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(7641 bytes read)"
+      "reason": "IncompleteRead(8192 bytes read)"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -603,14 +923,19 @@
       "reason": "Official source returned no readable page content."
     },
     {
-      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "https://watoc2028.org/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://winterschool.cc/",
+      "status": "unverifiable",
+      "reason": "The read operation timed out"
+    },
+    {
+      "source": "https://winterschool.cc/program",
+      "status": "unverifiable",
+      "reason": "The read operation timed out"
     },
     {
       "source": "https://www.aiche.org/community/sites/divisions-forums/nanoscale-science-engineering-forum/announcements/help-shape-2027-annual-meeting-program",
@@ -643,14 +968,54 @@
       "reason": "HTTP Error 404: Not Found"
     },
     {
+      "source": "https://www.grc.org/carbon-capture-utilization-and-storage-conference/2027/",
+      "status": "failed",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
       "source": "https://www.grc.org/chemistry-and-physics-of-liquids-conference/2027/",
       "status": "unverifiable",
       "reason": "Official source returned no readable page content."
     },
     {
+      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/self-driving-labs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
       "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
+    },
+    {
+      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
+      "status": "unverifiable",
+      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -691,14 +1056,15 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
-      "status": "unverifiable",
-      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
+    {
+      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(7625 bytes read)",
+      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552"
+    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
