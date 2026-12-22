@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-22",
-  "remaining_count": 60,
-  "remaining_source_count": 58,
+  "remaining_count": 40,
+  "remaining_source_count": 38,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -109,6 +109,18 @@
       ]
     },
     {
+      "source": "https://lmc2027.com/LMC2027",
+      "event_id": "lmc-2027",
+      "reason": "content_conflict",
+      "message": "Unresolved after runner-text review: abstract deadline year: printed \"Tue 12 January 2026\" vs weekday matching 2027-01-12",
+      "content_hash": "7f1b3e3b49dc2c5c6ec26b087b2d0e9a69d0d8b8eb95dc3df28966f851c82ad4",
+      "priority": 0,
+      "next_deadline": null,
+      "remaining_fields": [
+        "abstract deadline year: printed 2026 vs weekday 2027"
+      ]
+    },
+    {
       "source": "https://materialscienceconferences.com/",
       "event_id": "materials-science-engineering-2027-coalesce",
       "reason": "content_conflict",
@@ -118,6 +130,18 @@
       "next_deadline": null,
       "remaining_fields": [
         "conference year: current header/welcome 2027 vs past-edition next-event announcement 2026"
+      ]
+    },
+    {
+      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
+      "event_id": "physics-of-life-2027",
+      "reason": "content_conflict",
+      "message": "Unresolved after runner-text review: poster abstract deadline: Key Dates 2027-01-24 vs submission panel 2027-01-22",
+      "content_hash": "330c4fa7f62525b6124efe3772040bef17b826b7493cab681b75ccd8324ba30a",
+      "priority": 0,
+      "next_deadline": null,
+      "remaining_fields": [
+        "poster abstract deadline: 2027-01-24 vs 2027-01-22"
       ]
     },
     {
@@ -167,36 +191,6 @@
       "content_hash": "caa405167f68d2b032e5355685a19275ac9d5283597cb9b6bad892fb7ab45db2",
       "priority": 1,
       "next_deadline": "2026-12-22",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.materialsscienceconference.com/",
-      "event_id": "advanced-materials-world-congress-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9e0b723379e3b8a4f266ed15053f3b21a3f9bf668bd077b1831f2a84a263459f",
-      "priority": 1,
-      "next_deadline": "2026-12-24",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
-      "event_id": "ai-ml-2027-cognition",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "dd66187c4c579773f449a08d6660ae96340944b6719b7f3a05ad1f79a1f3d74f",
-      "priority": 1,
-      "next_deadline": "2026-12-24",
       "remaining_fields": [
         "dates",
         "times",
@@ -265,48 +259,27 @@
       ]
     },
     {
-      "source": "https://magnusconferences.com/materials-science/scientific-committee/2027",
-      "event_id": "materials-2027-magnus",
+      "source": "https://psi-k.net/workshops/",
+      "event_id": "defects2027",
       "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "5ebde9703616db74cb4b02cdaa05289cb5607851cd8a08cae5975d56c63f7923",
-      "priority": 1,
-      "next_deadline": "2026-12-29",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://magnusconferences.com/materials-science/speaker/manjunatha-channegowda",
-      "event_id": "materials-2027-magnus",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a81b438214a645cab00a3eb6a1c808249e0c33e7579801ec3e94680a1119f4fb",
-      "priority": 1,
-      "next_deadline": "2026-12-29",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://ai4x.cc/2027/speakers/",
-      "event_id": "ai4x-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "831aabef7e4156c869c48bfb08cb485a2efd3f0859f3efad769d440575d34555",
+      "message": "Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source",
+      "content_hash": "c919c195e9820ff553f748ee4bf711548c55991c85e5f99bd8854f039f1cae04",
       "priority": 1,
       "next_deadline": "2026-12-31",
       "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
+        "Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source"
+      ]
+    },
+    {
+      "source": "https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf",
+      "event_id": "defects2027",
+      "reason": "content_changed",
+      "message": "Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source",
+      "content_hash": "c919c195e9820ff553f748ee4bf711548c55991c85e5f99bd8854f039f1cae04",
+      "priority": 1,
+      "next_deadline": "2026-12-31",
+      "remaining_fields": [
+        "Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source"
       ]
     },
     {
@@ -317,21 +290,6 @@
       "content_hash": "0cbc49c5ffdb349a38b7e8dbfd1bdd56cdb682fbc9d3a641baf7178b3807eae7",
       "priority": 1,
       "next_deadline": "2026-12-31",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://indico.cern.ch/event/1735622/",
-      "event_id": "agentic-ai-gigantic-aims-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "2443aa9359f290dad7d3af02b2af1397a72a5b853609b361b9ed625e2f76dc54",
-      "priority": 1,
-      "next_deadline": "2027-01-08",
       "remaining_fields": [
         "dates",
         "times",
@@ -353,66 +311,6 @@
         "people.speakers: Peter Ravikovitch",
         "people.organizers: University of Edinburgh Adsorption Group",
         "daily schedule times"
-      ]
-    },
-    {
-      "source": "https://conference.unisalento.it/event/26/page/208-important-dates",
-      "event_id": "math4aiml-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "8cd161d67e1ff0a54369b0f55a0e9b7834db6f914c8b8b0548f9eea3bbf6caf0",
-      "priority": 1,
-      "next_deadline": "2027-01-08",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
-      "event_id": "bmss-bioms-sig-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7c3c87d107d6bde0ba7407aaa26648302f93bd57d713166b07b9a0dcead3a6b9",
-      "priority": 1,
-      "next_deadline": "2027-01-12",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/registration/",
-      "event_id": "icmat2027-sdl",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a2a921870258022900978c149dfb7fc41a27643f0c61207b419a2f523ab7a4a2",
-      "priority": 1,
-      "next_deadline": "2027-01-15",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.apotekarsocieteten.se/kalendarium/the-3rd-nordic-conference-on-computational-chemistry/",
-      "event_id": "nordic-computational-chemistry-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "671b503ab89547683fb9a431f0f36f85d1a9fe7b18f051401b77ca33f42851c5",
-      "priority": 1,
-      "next_deadline": "2027-01-20",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
       ]
     },
     {
@@ -473,21 +371,6 @@
       ]
     },
     {
-      "source": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation",
-      "event_id": "biomolecular-dynamics-berlin-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "27035fa9a08ea5900fab108e331ea5dcd7612e40e4f027ec29d83756a5926c87",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://www.biophysics.org/blog/message-from-the-organizers",
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
@@ -533,95 +416,11 @@
       ]
     },
     {
-      "source": "https://onlinesales.admin.cam.ac.uk/conferences-and-events/yusuf-hamied-department-of-chemistry/computational-defect-modelling/computational-defect-modelling-workshop-6-8-january-2027?token=7d13b0a7f6493524e58a324d4b49c16a",
-      "event_id": "defects2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "baff493c9bb43fd16449b6fe37f7ddbea72084a1dd4cf950f1307b17613b3633",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://psi-k.net/workshops/",
-      "event_id": "defects2027",
-      "reason": "content_changed",
-      "message": "Unresolved after runner-text review: Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source",
-      "content_hash": "c919c195e9820ff553f748ee4bf711548c55991c85e5f99bd8854f039f1cae04",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "Psi-k workshops listing not readable in current text (title only); 6-8 January 2027 / Cambridge listing not re-confirmed from this source"
-      ]
-    },
-    {
-      "source": "https://psi-k.net/wp-content/uploads/2026/03/2026_Psik_Poster_v1.pdf",
-      "event_id": "defects2027",
-      "reason": "content_changed",
-      "message": "Unresolved after runner-text review: Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source",
-      "content_hash": "c919c195e9820ff553f748ee4bf711548c55991c85e5f99bd8854f039f1cae04",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "Psi-k 2026 poster PDF content not extracted (title only); nothing confirmed from this source"
-      ]
-    },
-    {
       "source": "https://dechema.de/en/dzt38.html",
       "event_id": "dzt38",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "3e42bed9acc3aa2edc28b229ff4edb699c1014be5a26039b8e345409a71c7759",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.ecce-ecab2027.org/call-for-abstracts",
-      "event_id": "ecce-ecab-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "d569bdefa3a7c4180a468533608799641756b46b9cfed4d24e61d46b674fda8f",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.ecce-ecab2027.org/committees",
-      "event_id": "ecce-ecab-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "bab497aee3dfda27a3ae2db7b888b9f1a4a94769354987f63f05333366078c45",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://www.ecce-ecab2027.org/news",
-      "event_id": "ecce-ecab-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9bee0d2a11fe0a55d7f51d9fc7eebabad334e363d8d445c53d4c06644bb07960",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -674,86 +473,11 @@
       ]
     },
     {
-      "source": "https://fems.org/fems-euromat-2027/",
-      "event_id": "fems-euromat-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "event_id": "introduction-to-machine-learning-for-chemists-workshop",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "bd39c149c188c6399333f855100d344e216e517061d9d453ad409b9111f8c7bc",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://lmc2027.com/LMC2027",
-      "event_id": "lmc-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7f1b3e3b49dc2c5c6ec26b087b2d0e9a69d0d8b8eb95dc3df28966f851c82ad4",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://materialsscience.conferenceseries.com/",
-      "event_id": "material-science-engineering-2027-conference-series",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "1b708fad196f7995329990c5af771d1020f355e9009a65709c6fe46c1d30c7bd",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://materialsscience.conferenceseries.com/events-list/computational-materials-science-and-ai",
-      "event_id": "material-science-engineering-2027-conference-series",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "1b708fad196f7995329990c5af771d1020f355e9009a65709c6fe46c1d30c7bd",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://mlcm-27.github.io/",
-      "event_id": "mlcm-27",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "111c4b36bf1953d1089b3a5ec3e8d15738b3cce6328b295b4e4fbcb2d91b4170",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -785,21 +509,6 @@
       "next_deadline": null,
       "remaining_fields": [
         "seminar co-chair names (Hafsa Abdul Ghuffar, Haley Wellman) not present in text; image-only on the page"
-      ]
-    },
-    {
-      "source": "https://iop-physics-of-life-2027.eventsairsite.com",
-      "event_id": "physics-of-life-2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "330c4fa7f62525b6124efe3772040bef17b826b7493cab681b75ccd8324ba30a",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
       ]
     },
     {
@@ -838,21 +547,6 @@
       "next_deadline": null,
       "remaining_fields": [
         "psi-k listing content unavailable (runner text only 'Psi-k Network'); dates 8-12 March 2027 and Lausanne not re-confirmed from this source"
-      ]
-    },
-    {
-      "source": "https://www.linkedin.com/posts/the-minerals-metals-materials-society_tms2027-tmsannualmeeting-activity-7479881986120208384-xxzm",
-      "event_id": "tms2027",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7a1fa65db25e1366b4512024c978faaf36dab224bef80b528f7728fd030ceb67",
-      "priority": 2,
-      "next_deadline": null,
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
       ]
     }
   ],
