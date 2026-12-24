@@ -23,7 +23,7 @@
       "The user-approved 98-candidate review was applied on 3 November 2026: 25 new activities, 10 resolved duplicate leads, 54 excluded leads and 9 retained pending. Existing ICML 2027 was promoted from pending after official dates were confirmed. Decisions and reasons are retained in data/candidate-review-decisions-2026-11-03.json."
     ],
     "last_checked_at": "2026-12-24T02:10:57Z",
-    "last_updated_at": "2026-12-23T02:40:00Z",
+    "last_updated_at": "2026-12-24T02:40:00Z",
     "people_reviewed_on": "2026-10-29"
   },
   "events": [
@@ -2407,7 +2407,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-24T02:10:57Z",
         "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://www.epay.ed.ac.uk/conferences-and-events/college-of-science-and-engineering/school-of-engineering/aric-advanced-adsorption-course-2027: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://www.carboncapture.eng.ed.ac.uk/ARIC_Course: HTTP Error 404: Not Found"
+        "message": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course: The course website timed out for the daily fetcher, WebFetch (504) and curl, so the early-registration date, the limited-places status and the guest lecturer cannot be re-verified; existing facts are kept unchanged."
       },
       "milestones": [
         {
@@ -2549,10 +2549,10 @@
       "verified_on": "2026-11-03",
       "evidence": "",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-17T02:33:45Z",
-        "message": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -2683,8 +2683,9 @@
           },
           {
             "name": "Max Welling",
-            "role": "Listed in an earlier version of the programme; not named on the page checked on 16 December 2026",
-            "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/"
+            "role": "Programme speaker: \"Has the age of “Materials on Demand” finally arrived? A report from the trenches\"",
+            "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/",
+            "affiliation": "CuspAI and University of Amsterdam, The Netherlands"
           },
           {
             "name": "Kim Jelfs",
@@ -2700,7 +2701,7 @@
           }
         ],
         "participants": [],
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-24",
         "status": "published",
         "note": "The programme was published on 15 December 2026 and may change. Some slots have no named speaker yet, so names from earlier versions are kept and labelled as such. Tess Smidt is labelled National University of Singapore on the page while her biography cites MIT, so no affiliation is stored.",
         "sources": [
@@ -3265,8 +3266,8 @@
       "location": "London, UK — Imperial College London, City & Guilds Building",
       "region": "UK",
       "type": "Conference",
-      "deadline": "Registration and poster submissions are due to open; deadlines are not yet published.",
-      "status": "Dates announced; submissions not yet open.",
+      "deadline": "Oral abstracts: 2027-01-15; Early-bird registration (£75): until 2027-01-31, then £125; Poster abstracts: 2027-02-26. Oral acceptance notifications by 29 January 2027 and poster notifications by 12 March 2027. No final registration deadline published.",
+      "status": "Registration open (early-bird £75 until 31 January 2027, then £125; bookings non-refundable). Oral and poster abstract submissions open.",
       "note": "Annual conference of the UK AI for Chemistry Hub, bringing together AI, chemistry, materials and robotics. Includes short research presentations, posters, invited talks and discussions.",
       "sources": [
         "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
@@ -3274,13 +3275,13 @@
       ],
       "url": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "priority": 1,
-      "verified_on": "2026-11-12",
-      "evidence": "Official page reviewed in a browser: a Speakers section names Heather J. Kulik, Nong Artrith, Rocio Mercado, Nick Warren, Maarten Romain Dobbelaere and Linden Schrecker, without affiliations or keynote roles, so they are recorded only as announced speakers. The dates (14–15 April 2027) and venue (City & Guilds Building, Imperial College London) are unchanged. Registration and the poster call were listed as opening soon, with no deadlines, times or time zones published.",
+      "verified_on": "2026-12-24",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given. Dates \"14 – 15 APRIL 2027\" and venue \"City & Guilds Building, Imperial College London\" unchanged.",
       "check": {
         "status": "review_required",
         "last_checked_at": "2026-12-24T02:10:57Z",
         "last_verified_at": "2026-11-12T20:16:34.377415+00:00",
-        "message": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522: IncompleteRead(14719 bytes read)"
+        "message": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522: Official content changed; recognised fields may be updated, but the remaining content requires review."
       },
       "milestones": [
         {
@@ -3310,34 +3311,58 @@
           "evidence": "Official JSON-LD Event with matching name and identity: 2027-04-14 to 2027-04-15."
         },
         {
+          "kind": "early_registration",
+          "label": "Early-bird registration (£75)",
+          "date": "2027-01-31",
+          "time": null,
+          "timezone": null,
+          "id": "aichemy-annual-conference-2027:early-registration",
+          "version": 1,
+          "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+          "precision": "date",
+          "status": "verified",
+          "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+        },
+        {
+          "kind": "abstract",
+          "label": "Oral abstracts",
+          "date": "2027-01-15",
+          "time": null,
+          "timezone": null,
+          "id": "aichemy-annual-conference-2027:abstract",
+          "version": 1,
+          "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+          "precision": "date",
+          "status": "verified",
+          "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+        },
+        {
           "kind": "poster",
           "label": "Poster abstracts",
-          "date": null,
+          "date": "2027-02-26",
           "time": null,
           "timezone": null,
           "id": "aichemy-annual-conference-2027:poster",
-          "version": 1,
-          "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
-          "precision": "unknown",
-          "status": "unknown",
-          "evidence": "Official site checked 2026-11-23 in a browser: the organisers have not published this date.",
-          "availability": "not_published",
-          "availability_checked_on": "2026-11-23"
+          "version": 2,
+          "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+          "precision": "date",
+          "status": "verified",
+          "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
         },
         {
           "kind": "registration",
-          "label": "Registration",
+          "label": "Final registration deadline",
           "date": null,
           "time": null,
           "timezone": null,
           "id": "aichemy-annual-conference-2027:registration",
           "version": 1,
-          "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
+          "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
           "precision": "unknown",
           "status": "unknown",
-          "evidence": "Official site checked 2026-11-23 in a browser: the organisers have not published this date.",
+          "evidence": "Official event page (runner text, run 51488786214): registration is open; no final registration deadline is published.",
           "availability": "not_published",
-          "availability_checked_on": "2026-11-23"
+          "availability_checked_on": "2026-12-24"
         }
       ],
       "people": {
@@ -3353,38 +3378,62 @@
           {
             "name": "Heather J. Kulik",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "Massachusetts Institute of Technology"
           },
           {
             "name": "Nong Artrith",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "Utrecht University (Debye Institute for Nanomaterials Science)"
           },
           {
             "name": "Rocio Mercado",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "Chalmers University of Technology"
           },
           {
             "name": "Nick Warren",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "University of Sheffield"
           },
           {
             "name": "Maarten Romain Dobbelaere",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "EPFL"
           },
           {
             "name": "Linden Schrecker",
             "role": "Announced speaker",
-            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/"
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "Solve Chemistry (CEO)"
+          },
+          {
+            "name": "Esther Heid",
+            "role": "Announced speaker",
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "EPFL"
+          },
+          {
+            "name": "Jason Hein",
+            "role": "Announced speaker",
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "University of British Columbia"
+          },
+          {
+            "name": "Ed Pyzer-Knapp",
+            "role": "Announced speaker",
+            "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+            "affiliation": "Xyme (Chief Scientific Officer & Co-founder)"
           }
         ],
         "participants": [],
-        "checked_on": "2026-11-12",
+        "checked_on": "2026-12-24",
         "status": "published",
-        "note": "The official 2027 announcement now names six speakers. Affiliations and individual keynote/invited roles are not supplied on this page and remain unspecified; agenda and deadlines remain TBA.",
+        "note": "The official event page names nine speakers with affiliations. Individual keynote/invited roles are not given; the agenda is TBA.",
         "sources": [
           "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
           "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522"
@@ -4461,10 +4510,10 @@
       "verified_on": "2026-11-03",
       "evidence": "",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-11-03T01:54:04Z",
-        "message": "https://www.icmm.csic.es/es/node/37130: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://www.icmm.csic.es/en/noticias/celia-castillo-logra-una-erc-starting-grant-para-crear-una-nueva-generacion-de-vidrios-con: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -6319,10 +6368,10 @@
       "verified_on": "2026-12-21",
       "evidence": "ICTP gives 13–15 January 2027, deadline 11/10/2026 and no registration fee. The European date format is interpreted as 11 October.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://indico.ictp.it/event/11409: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -10160,10 +10209,10 @@
       "verified_on": "2026-12-20",
       "evidence": "",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://fems.org/fems-euromat-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://fems.org/abtract-submission-is-now-open-for-fems-euromat-2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -13708,7 +13757,7 @@
       "region": "Other",
       "type": "Conference",
       "deadline": "Main abstracts closed on 18 September 2026; papers closed on 25 September 2026. Both use AoE.",
-      "status": "Main submissions closed. Registration opens 23 December 2026 at 10:00 PST.",
+      "status": "Main submissions closed. Registration opened on 23 December 2026; official hotel reservations are open.",
       "note": "Method innovation, representation learning and generative models. Await the official 2027 materials-workshop list; do not reuse 2026 workshop dates.",
       "sources": [
         "https://www.iclr.cc/",
@@ -13716,13 +13765,13 @@
       ],
       "url": "https://www.iclr.cc/",
       "priority": 2,
-      "verified_on": "2026-12-23",
-      "evidence": "Official ICLR homepage (runner text, run 51225169080): \"Moscone Center, San Francisco CA USA\"; \"April 26-30, 2027\"; \"Registration Open Dec 23 '26 10:00 AM PST\".",
+      "verified_on": "2026-12-24",
+      "evidence": "Official ICLR homepage (runner text, run 51488786214): \"Registration 2027\"; \"Hotel reservations for ICLR 2027 are now open.\"; \"Registration Open Dec 23 '26 10:00 AM PST\". \"Moscone Center, San Francisco CA USA\"; \"April 26-30, 2027\".",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.iclr.cc/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -14230,7 +14279,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-24T02:10:57Z",
         "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://www.linkedin.com/posts/interpore_interpore2027-activity-7474766886942142464-6qdj: Official content changed; recognised fields may be updated, but the remaining content requires review. | https://api.fourwaves.com/api/events/interpore2027: Runner index contains the JSON fingerprint but no body file; raw runner JSON unavailable for semantic review. | https://event.fourwaves.com/interpore2027/submission: Official source returned no readable page content."
+        "message": "https://event.fourwaves.com/interpore2027/submission: The submission page says January 12, 2027 while Important Dates says 11 January 2027; unresolved. The page is a JS app the daily fetcher cannot read, but it is live in a browser. | https://api.fourwaves.com/api/events/interpore2027: Runner index contains the JSON fingerprint but no body file; raw runner JSON unavailable for semantic review."
       },
       "milestones": [
         {
@@ -19712,10 +19761,10 @@
       "verified_on": "2026-11-02",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.chemcomp.com/en/Tides-2027-Europe.htm: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -20345,10 +20394,10 @@
       "verified_on": "2026-12-12",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-18T02:40:54Z",
-        "message": "https://www.chemcomp.com/en/UGM-2027-Europe.htm: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -20486,10 +20535,16 @@
             "role": "Speaker (presentation title to be announced)",
             "affiliation": "Senior Computational Life Scientist, Sanofi",
             "source": "https://www.chemcomp.com/en/UGM-2027-Europe.htm"
+          },
+          {
+            "name": "Rafal Bachorz",
+            "role": "Speaker: Property-Driven Design in Synthon Space: Coupling HTPK Prediction with Multicriteria Decision Analysis for RORγ Modulators",
+            "source": "https://www.chemcomp.com/en/UGM-2027-Europe.htm",
+            "affiliation": "Senior Principal Applied Scientist, Simulations Plus"
           }
         ],
         "participants": [],
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-24",
         "status": "published",
         "note": "Selected officially announced organisers and speakers; see the source for the complete current programme.",
         "sources": [
@@ -20523,10 +20578,10 @@
       "verified_on": "2026-11-25",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-19T02:26:01Z",
-        "message": "https://www.chemcomp.com/en/UGM-2027-North_America.htm: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -20676,10 +20731,16 @@
             "role": "Announced presenter (presentation title to be announced)",
             "affiliation": "Vir Biotechnology",
             "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm"
+          },
+          {
+            "name": "Robert Fraczkiewicz",
+            "role": "Announced presenter: Common Misunderstanding of Aqueous Ionization that May be Detrimental to Drug Discovery and Development",
+            "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm",
+            "affiliation": "Simulations Plus"
           }
         ],
         "participants": [],
-        "checked_on": "2026-12-19",
+        "checked_on": "2026-12-24",
         "status": "published",
         "note": "Selected officially announced organisers and speakers; see the source for the complete current programme.",
         "sources": [
@@ -21529,7 +21590,7 @@
         "status": "review_required",
         "last_checked_at": "2026-12-24T02:10:57Z",
         "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "message": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion: Partially reviewed against run 51488786214 text: the official page now shows registration as open (\"Book now\"; early-bird deadline 10 May 2027, standard deadline 1 June 2027). The stored status still says registration is not yet open and will be updated after owner review. Missing invited speakers and scientific-committee members were recorded."
       },
       "milestones": [
         {
@@ -21633,7 +21694,38 @@
             "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion"
           }
         ],
-        "committee": [],
+        "committee": [
+          {
+            "name": "Odile Eisenstein",
+            "role": "Scientific committee member",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "Université de Montpellier, France"
+          },
+          {
+            "name": "Andrew Weller",
+            "role": "Scientific committee member",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "University of York, UK"
+          },
+          {
+            "name": "Ruth Webster",
+            "role": "Scientific committee member",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "University of Cambridge, UK"
+          },
+          {
+            "name": "Natalie Fey",
+            "role": "Scientific committee member",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "University of Bristol, UK"
+          },
+          {
+            "name": "Jason Hein",
+            "role": "Scientific committee member",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "UBC, Canada"
+          }
+        ],
         "speakers": [
           {
             "name": "Jeremy Harvey",
@@ -21646,10 +21738,58 @@
             "role": "Invited speaker",
             "affiliation": "University of Oslo",
             "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion"
+          },
+          {
+            "name": "Christophe Copéret",
+            "role": "Introductory lecturer",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "ETH Zurich, Switzerland"
+          },
+          {
+            "name": "Max Garcia Melchor",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "CIC EnergiGUNE, Spain"
+          },
+          {
+            "name": "Eva Hevia",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "University of Bern, Switzerland"
+          },
+          {
+            "name": "Seonah Kim",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "Colorado State University, United States"
+          },
+          {
+            "name": "Constanze Neumann",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "Max-Planck-Institut für Kohlenforschung, Germany"
+          },
+          {
+            "name": "Evgeny Pidko",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "Delft University, Netherlands"
+          },
+          {
+            "name": "Maren Podewitz",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "TU Wien, Austria"
+          },
+          {
+            "name": "Jolene Reid",
+            "role": "Invited speaker",
+            "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+            "affiliation": "University of British Columbia, Canada"
           }
         ],
         "participants": [],
-        "checked_on": "2026-11-02",
+        "checked_on": "2026-12-24",
         "status": "published",
         "note": "Selected officially announced organisers and speakers; see the source for the complete current programme.",
         "sources": [
@@ -21684,10 +21824,10 @@
       "verified_on": "2026-12-22",
       "evidence": "Official home page: 20–22 January 2027, Victor Menezes Convention Centre, IIT Bombay, Mumbai. The early-bird deadline was 15 December 2026 and late registration closes on 30 December 2026; no cutoff time or time zone is published. The Indian Biophysical Society is the organiser and IIT Bombay is the host.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.chem.iitb.ac.in/ibs2027/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -21898,10 +22038,10 @@
       "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.biophysics.org/blog/message-from-the-organizers: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -22246,10 +22386,10 @@
       "verified_on": "2026-12-21",
       "evidence": "Official announcement confirms the dates, venue and stated research scope. Deadlines are transcribed only where published.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -23351,10 +23491,10 @@
       "verified_on": "2026-11-03",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-17T02:33:45Z",
-        "message": "https://artificialintelligence.unitedscientificgroup.org/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -24012,10 +24152,10 @@
       "verified_on": "2026-12-20",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-20T02:35:27Z",
-        "message": "https://artificialintelligence-forum.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -24994,7 +25134,7 @@
       "location": "Berlin, Germany",
       "region": "Europe",
       "type": "Conference",
-      "deadline": "First-round abstracts: 2026-12-22 (moved from 9 November, 29 November, 9 December and 15 December); Pre-early-bird registration: 2026-12-23 (moved from 10 November, 30 November, 10 December and 16 December)",
+      "deadline": "First-round abstracts: 2026-12-29 (moved from 9 November, 29 November, 9 December, 15 December and 22 December); Pre-early-bird registration: 2026-12-23 (moved from 10 November, 30 November, 10 December and 16 December)",
       "status": "Upcoming; conference dates announced. Submission and registration availability are not confirmed.",
       "note": "Commercial AI, machine learning and data science conference. The specific venue, full programme and institutional partnerships listed by the organizer remain unconfirmed.",
       "sources": [
@@ -25002,13 +25142,13 @@
       ],
       "url": "https://www.machinelearning.theiconicmeetings.com/",
       "priority": 2,
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-24",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-18T02:40:54Z",
-        "message": "https://www.machinelearning.theiconicmeetings.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -25039,16 +25179,16 @@
         },
         {
           "id": "wcamd-2027:abstract-2",
-          "version": 6,
+          "version": 7,
           "kind": "abstract",
           "label": "First-round abstracts",
-          "date": "2026-12-22",
+          "date": "2026-12-29",
           "time": null,
           "timezone": null,
           "source": "https://www.machinelearning.theiconicmeetings.com/",
           "precision": "date",
           "status": "verified",
-          "evidence": "Official Important News (runner text, run 49956766594): \"The first round of abstract submission is closing on December 22, 2026 | Pre-Early bird registration expires on December 16, 2026\". No time or time zone given."
+          "evidence": "Official Important News (runner text, run 51488786214): \"The first round of abstract submission is closing on December 29, 2026 | Pre-Early bird registration expires on December 23, 2026\". No time or time zone given."
         },
         {
           "id": "wcamd-2027:early-registration-3",
@@ -25763,10 +25903,10 @@
       "verified_on": "2026-12-21",
       "evidence": "Current-edition official evidence reviewed on 3 November 2026. Applied following the user-approved candidate review; retained uncertainties are described above.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://materialsscience.conferenceseries.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -25873,10 +26013,10 @@
       "verified_on": "2026-12-20",
       "evidence": "2026-11-05 runner snapshots compared line by line; only random marketing widgets changed. Precise noise rules and tests added; hashes migrated exclusively from runner text (see fingerprint-migration-2026-11-05.json).",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://www.materialsscienceconference.com/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -26160,7 +26300,7 @@
       "region": "Other",
       "type": "Conference",
       "deadline": "Abstracts: 14 January 2027 at 23:59 AoE; full papers: 22 January 2027 at 23:59 AoE. Submissions open on 8 January 2027; OpenReview accounts must be created by 31 December 2026. No registration cutoff verified.",
-      "status": "Dates and venue announced. Main-conference submissions will open on 8 January 2027. ICML 2027 introduces a fee of US$20 per paper (announced 15 December 2026).",
+      "status": "Dates and venue announced. Main-conference submissions will open on 8 January 2027. ICML 2027 introduces a fee of US$20 per paper (announced 15 December 2026). The Call for Workshops was posted on 23 December 2026 (workshop applications open 4 January 2027; deadline 29 January 2027 AoE; notification 26 February 2027).",
       "note": "Watch for general ML methods and AI-for-Science workshops. Use icml.cc to avoid unrelated conferences with the same acronym.",
       "sources": [
         "https://icml.cc/",
@@ -26172,10 +26312,10 @@
       "verified_on": "2026-11-23",
       "evidence": "Official homepage reviewed on 3 November 2026: Expo 31 July; tutorials 1 August; main conference 2–4 August; workshops 5–6 August.",
       "check": {
-        "status": "review_required",
+        "status": "checked",
         "last_checked_at": "2026-12-24T02:10:57Z",
-        "last_verified_at": "2026-12-23T02:40:00Z",
-        "message": "https://icml.cc/: Official content changed; recognised fields may be updated, but the remaining content requires review."
+        "last_verified_at": "2026-12-24T02:40:00Z",
+        "message": null
       },
       "milestones": [
         {
@@ -33411,6 +33551,369 @@
   ],
   "updates": [
     {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "iclr-2027",
+      "event_name": "ICLR 2027",
+      "field": "status",
+      "previous": "Main submissions closed. Registration opens 23 December 2026 at 10:00 PST.",
+      "value": "Main submissions closed. Registration opened on 23 December 2026; official hotel reservations are open.",
+      "source": "https://www.iclr.cc/",
+      "evidence": "Official ICLR homepage (runner text, run 51488786214): \"Registration 2027\"; \"Hotel reservations for ICLR 2027 are now open.\"; \"Registration Open Dec 23 '26 10:00 AM PST\"."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "icml-2027",
+      "event_name": "ICML 2027",
+      "field": "status",
+      "previous": "Dates and venue announced. Main-conference submissions will open on 8 January 2027. ICML 2027 introduces a fee of US$20 per paper (announced 15 December 2026).",
+      "value": "Dates and venue announced. Main-conference submissions will open on 8 January 2027. ICML 2027 introduces a fee of US$20 per paper (announced 15 December 2026). The Call for Workshops was posted on 23 December 2026 (workshop applications open 4 January 2027; deadline 29 January 2027 AoE; notification 26 February 2027).",
+      "source": "https://icml.cc/",
+      "evidence": "Official ICML homepage (runner text, run 51488786214): \"December 23, 2026: The ICML 2027 Call for Workshops has been posted.\"; \"Workshop Application Open Jan 04 '27\"; \"Workshop Application Deadline Jan 29 '27 (Anywhere on Earth)\"; \"Workshop Application Notification Feb 26 '27\"."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "wcamd-2027",
+      "event_name": "WCAMD 2027 — World Conference on Artificial Intelligence, Machine Learning and Data Science",
+      "field": "milestones.wcamd-2027:abstract-2",
+      "previous": {
+        "id": "wcamd-2027:abstract-2",
+        "version": 6,
+        "kind": "abstract",
+        "label": "First-round abstracts",
+        "date": "2026-12-22",
+        "time": null,
+        "timezone": null,
+        "source": "https://www.machinelearning.theiconicmeetings.com/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "Official Important News (runner text, run 49956766594): \"The first round of abstract submission is closing on December 22, 2026 | Pre-Early bird registration expires on December 16, 2026\". No time or time zone given."
+      },
+      "value": {
+        "id": "wcamd-2027:abstract-2",
+        "version": 7,
+        "kind": "abstract",
+        "label": "First-round abstracts",
+        "date": "2026-12-29",
+        "time": null,
+        "timezone": null,
+        "source": "https://www.machinelearning.theiconicmeetings.com/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "Official Important News (runner text, run 51488786214): \"The first round of abstract submission is closing on December 29, 2026 | Pre-Early bird registration expires on December 23, 2026\". No time or time zone given."
+      },
+      "source": "https://www.machinelearning.theiconicmeetings.com/",
+      "evidence": "Official Important News (runner text, run 51488786214): \"The first round of abstract submission is closing on December 29, 2026 | Pre-Early bird registration expires on December 23, 2026\". No time or time zone given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "wcamd-2027",
+      "event_name": "WCAMD 2027 — World Conference on Artificial Intelligence, Machine Learning and Data Science",
+      "field": "deadline",
+      "previous": "First-round abstracts: 2026-12-22 (moved from 9 November, 29 November, 9 December and 15 December); Pre-early-bird registration: 2026-12-23 (moved from 10 November, 30 November, 10 December and 16 December)",
+      "value": "First-round abstracts: 2026-12-29 (moved from 9 November, 29 November, 9 December, 15 December and 22 December); Pre-early-bird registration: 2026-12-23 (moved from 10 November, 30 November, 10 December and 16 December)",
+      "source": "https://www.machinelearning.theiconicmeetings.com/",
+      "evidence": "Official Important News (runner text, run 51488786214): \"The first round of abstract submission is closing on December 29, 2026 | Pre-Early bird registration expires on December 23, 2026\". No time or time zone given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "the-future-of-materials-discovery",
+      "event_name": "The future of materials discovery",
+      "field": "people.speakers",
+      "previous": {
+        "name": "Max Welling",
+        "role": "Listed in an earlier version of the programme; not named on the page checked on 16 December 2026",
+        "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/"
+      },
+      "value": {
+        "name": "Max Welling",
+        "role": "Programme speaker: \"Has the age of “Materials on Demand” finally arrived? A report from the trenches\"",
+        "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/",
+        "affiliation": "CuspAI and University of Amsterdam, The Netherlands"
+      },
+      "source": "https://www.royalsociety.org/science-events-and-lectures/2027/03/future-of-materials-discovery/",
+      "evidence": "Official programme (runner text, run 51488786214): talk \"Has the age of “Materials on Demand” finally arrived? A report from the trenches\" by \"Professor Max Welling, CuspAI and University of Amsterdam, The Netherlands\" (replacing a \"Talk title TBC\" slot)."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "ccg-ugm-europe-2027",
+      "event_name": "CCG UGM & Conference 2027 — Europe",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Rafal Bachorz (Senior Principal Applied Scientist, Simulations Plus) — Speaker: Property-Driven Design in Synthon Space: Coupling HTPK Prediction with Multicriteria Decision Analysis for RORγ Modulators",
+      "source": "https://www.chemcomp.com/en/UGM-2027-Europe.htm",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "ccg-ugm-north-america-2027",
+      "event_name": "CCG UGM & Conference 2027 — North America",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Robert Fraczkiewicz (Simulations Plus) — Announced presenter: Common Misunderstanding of Aqueous Ionization that May be Detrimental to Drug Discovery and Development",
+      "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Christophe Copéret (ETH Zurich, Switzerland) — Introductory lecturer",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Max Garcia Melchor (CIC EnergiGUNE, Spain) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Eva Hevia (University of Bern, Switzerland) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Seonah Kim (Colorado State University, United States) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Constanze Neumann (Max-Planck-Institut für Kohlenforschung, Germany) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Evgeny Pidko (Delft University, Netherlands) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Maren Podewitz (TU Wien, Austria) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Jolene Reid (University of British Columbia, Canada) — Invited speaker",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.committee",
+      "previous": null,
+      "value": "Odile Eisenstein (Université de Montpellier, France) — Scientific committee member",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.committee",
+      "previous": null,
+      "value": "Andrew Weller (University of York, UK) — Scientific committee member",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.committee",
+      "previous": null,
+      "value": "Ruth Webster (University of Cambridge, UK) — Scientific committee member",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.committee",
+      "previous": null,
+      "value": "Natalie Fey (University of Bristol, UK) — Scientific committee member",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "rsc-molecular-catalysis-faraday-2027",
+      "event_name": "Understanding Molecular Catalysis through Computation and Experiment — Faraday Discussion",
+      "field": "people.committee",
+      "previous": null,
+      "value": "Jason Hein (UBC, Canada) — Scientific committee member",
+      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "deadline",
+      "previous": "Registration and poster submissions are due to open; deadlines are not yet published.",
+      "value": "Oral abstracts: 2027-01-15; Early-bird registration (£75): until 2027-01-31, then £125; Poster abstracts: 2027-02-26. Oral acceptance notifications by 29 January 2027 and poster notifications by 12 March 2027. No final registration deadline published.",
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "status",
+      "previous": "Dates announced; submissions not yet open.",
+      "value": "Registration open (early-bird £75 until 31 January 2027, then £125; bookings non-refundable). Oral and poster abstract submissions open.",
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "milestones.aichemy-annual-conference-2027:poster",
+      "previous": {
+        "kind": "poster",
+        "label": "Poster abstracts",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "id": "aichemy-annual-conference-2027:poster",
+        "version": 1,
+        "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
+        "precision": "unknown",
+        "status": "unknown",
+        "evidence": "Official site checked 2026-11-23 in a browser: the organisers have not published this date.",
+        "availability": "not_published",
+        "availability_checked_on": "2026-11-23"
+      },
+      "value": {
+        "kind": "poster",
+        "label": "Poster abstracts",
+        "date": "2027-02-26",
+        "time": null,
+        "timezone": null,
+        "id": "aichemy-annual-conference-2027:poster",
+        "version": 2,
+        "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+      },
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "milestones.aichemy-annual-conference-2027:abstract",
+      "previous": null,
+      "value": {
+        "kind": "abstract",
+        "label": "Oral abstracts",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "id": "aichemy-annual-conference-2027:abstract",
+        "version": 1,
+        "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+      },
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "milestones.aichemy-annual-conference-2027:early-registration",
+      "previous": null,
+      "value": {
+        "kind": "early_registration",
+        "label": "Early-bird registration (£75)",
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "id": "aichemy-annual-conference-2027:early-registration",
+        "version": 1,
+        "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+        "precision": "date",
+        "status": "verified",
+        "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+      },
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Official event page (runner text, run 51488786214): \"Early Bird Discount (£75) will be automatically applied until 31st January 2027, after which the Standard Registration rate (£125) will be charged.\"; \"Oral abstract deadline: 15 January 2027\"; \"Oral acceptance notifications: by 29 January 2027\"; \"Poster abstract deadline: 26 February 2027\"; \"Poster acceptance notifications: by 12 March 2027\"; \"REGISTER & BOOK HERE\". No cutoff times or time zones given."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Esther Heid (EPFL) — Announced speaker",
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Jason Hein (University of British Columbia) — Announced speaker",
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
+      "at": "2026-12-24T02:40:00Z",
+      "event_id": "aichemy-annual-conference-2027",
+      "event_name": "AIchemy Annual Conference 2027",
+      "field": "people.speakers",
+      "previous": null,
+      "value": "Ed Pyzer-Knapp (Xyme (Chief Scientific Officer & Co-founder)) — Announced speaker",
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "evidence": "Added from official runner text, run 51488786214."
+    },
+    {
       "at": "2026-12-23T02:40:00Z",
       "event_id": "tenth-north-of-england-chemoinformatics-meeting",
       "event_name": "Tenth North of England Chemoinformatics Meeting",
@@ -35934,552 +36437,6 @@
       "value": "Kobe, Japan — hybrid: Day 1 (23 Sep) in person, Day 2 (24 Sep) online",
       "source": "https://www.srcmeetings.com/upcoming-conferences/materials-science-2027-advanced-materials-nanotechnology-structural-composites",
       "evidence": "Official page (runner text, run 48917358785) now gives \"Kobe, Japan\" in the header, Venue and Location sections, replacing \"Tokyo, Japan\"."
-    },
-    {
-      "at": "2026-12-12T02:45:00Z",
-      "event_id": "bmss-bioms-sig-2027",
-      "event_name": "BMSS Biomacromolecular Structure SIG Meeting 2027 — Molecular Simulation Training and Symposium",
-      "field": "milestones.bmss-bioms-sig-2027:registration",
-      "previous": {
-        "id": "bmss-bioms-sig-2027:registration",
-        "kind": "registration",
-        "label": "Registration deadline — official pages disagree",
-        "date": null,
-        "time": null,
-        "timezone": null,
-        "precision": "unknown",
-        "status": "conflict",
-        "version": 1,
-        "source": "https://www.bmss.org.uk/meeting-booking/biomacromolecular-structure-training-event-2027-day-1/",
-        "evidence": "The meeting overview states 12 January 2027. The training booking page states midnight Tuesday 15 January 2027; 15 January is a Friday. No single trusted registration cutoff is selected.",
-        "candidates": [
-          {
-            "date": "2027-01-12",
-            "time": null,
-            "timezone": null,
-            "precision": "date",
-            "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
-            "quote": "Registration is open until the 12th January 2027."
-          },
-          {
-            "date": "2027-01-15",
-            "time": null,
-            "timezone": null,
-            "precision": "date",
-            "source": "https://www.bmss.org.uk/meeting-booking/biomacromolecular-structure-training-event-2027-day-1/",
-            "quote": "Registration will close at midnight on Tuesday 15th of January 2027."
-          }
-        ]
-      },
-      "value": {
-        "id": "bmss-bioms-sig-2027:registration",
-        "kind": "registration",
-        "label": "Registration deadline",
-        "date": "2027-01-12",
-        "time": null,
-        "timezone": null,
-        "precision": "date",
-        "status": "verified",
-        "version": 2,
-        "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
-        "evidence": "Overview (runner text, run 48917358785): \"Registration is open until the 12th January 2027.\" The training booking page now also says \"Registration will close at midnight on Tuesday 12th of January 2027\" (previously 15th), and 12 January 2027 is a Tuesday. \"Midnight\" is given without a time zone, so only the date is recorded."
-      },
-      "source": "https://www.bmss.org.uk/biomacromolecular-structure-sig-meeting-2027/",
-      "evidence": "Overview (runner text, run 48917358785): \"Registration is open until the 12th January 2027.\" The training booking page now also says \"Registration will close at midnight on Tuesday 12th of January 2027\" (previously 15th), and 12 January 2027 is a Tuesday. \"Midnight\" is given without a time zone, so only the date is recorded."
-    },
-    {
-      "at": "2026-12-11T03:00:00Z",
-      "event_id": "fomms2027",
-      "event_name": "FOMMS 2027 — Foundations of Molecular Modeling and Simulation",
-      "field": "milestones.fomms2027:conference-end",
-      "previous": {
-        "kind": "conference_end",
-        "label": "Conference ends",
-        "date": "2027-07-16",
-        "time": null,
-        "timezone": null,
-        "id": "fomms2027:conference-end",
-        "version": 1,
-        "source": "https://fomms.cache.org/2027/important-dates",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "End date from the source-verified official event date range; exact end time is not published."
-      },
-      "value": {
-        "kind": "conference_end",
-        "label": "Conference ends",
-        "date": "2027-07-15",
-        "time": null,
-        "timezone": null,
-        "id": "fomms2027:conference-end",
-        "version": 2,
-        "source": "https://fomms.cache.org/2027/important-dates",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official Important Dates page (runner text, run 48695829476): heading \"11 - 15 July\" and dates table \"FOMMS Conference 11 - 15 July 2027\"; the CACHE announcement now also says \"July 11-15, 2027\". No end time published."
-      },
-      "source": "https://fomms.cache.org/2027/important-dates",
-      "evidence": "Official Important Dates table changed \"11 - 16 July 2027\" to \"11 - 15 July 2027\", matching the banner; the CACHE announcement changed \"July 11-16\" to \"July 11-15, 2027\"."
-    },
-    {
-      "at": "2026-12-10T03:30:00Z",
-      "event_id": "ccg-ugm-north-america-2027",
-      "event_name": "CCG UGM & Conference 2027 — North America",
-      "field": "milestones.ccg-ugm-north-america-2027:poster",
-      "previous": {
-        "id": "ccg-ugm-north-america-2027:poster",
-        "kind": "poster",
-        "label": "Poster abstract deadline",
-        "date": "2027-05-29",
-        "time": null,
-        "timezone": null,
-        "precision": "date",
-        "status": "verified",
-        "version": 1,
-        "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm",
-        "evidence": "The official page publishes this calendar date; no exact cutoff time or time zone is specified."
-      },
-      "value": {
-        "id": "ccg-ugm-north-america-2027:poster",
-        "kind": "poster",
-        "label": "Poster abstract deadline",
-        "date": "2027-05-28",
-        "time": null,
-        "timezone": null,
-        "precision": "date",
-        "status": "verified",
-        "version": 2,
-        "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm",
-        "evidence": "Official page (runner text, run 48455416096): 'Submission deadline: Friday, May 28'. No cutoff time or time zone is specified."
-      },
-      "source": "https://www.chemcomp.com/en/UGM-2027-North_America.htm",
-      "evidence": "Official page changed 'Submission deadline: Saturday, May 29' to 'Friday, May 28'."
-    },
-    {
-      "at": "2026-12-08T12:30:00Z",
-      "event_id": "agsaiml-2027",
-      "event_name": "AGSAIML 2027 — Annual Global Summit on Artificial Intelligence and Machine Learning",
-      "field": "milestones.agsaiml-2027:abstract-2",
-      "previous": {
-        "id": "agsaiml-2027:abstract-2",
-        "version": 1,
-        "kind": "abstract",
-        "label": "Abstract submission",
-        "date": "2026-11-30",
-        "time": null,
-        "timezone": null,
-        "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official page reviewed on 3 November 2026 publishes this calendar date; no cutoff time or time zone was verified."
-      },
-      "value": {
-        "id": "agsaiml-2027:abstract-2",
-        "version": 2,
-        "kind": "abstract",
-        "label": "Abstract submission",
-        "date": "2026-12-25",
-        "time": null,
-        "timezone": null,
-        "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official page (runner text, run 48050101909): \"First Round of Abstract Submission: December 25, 2026\" and Key Dates \"Abstract Submission Deadline December 25, 2026\" (previously November 30, 2026). No time or time zone given."
-      },
-      "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
-      "evidence": "Official page (runner text, run 48050101909): \"First Round of Abstract Submission: December 25, 2026\" and Key Dates \"Abstract Submission Deadline December 25, 2026\" (previously November 30, 2026). No time or time zone given."
-    },
-    {
-      "at": "2026-12-08T12:30:00Z",
-      "event_id": "agsaiml-2027",
-      "event_name": "AGSAIML 2027 — Annual Global Summit on Artificial Intelligence and Machine Learning",
-      "field": "deadline",
-      "previous": "Abstract submission: 2026-11-30; Published early-bird deadline: 2026-06-25",
-      "value": "Abstract submission: 2026-12-25; Published early-bird deadline: 2026-06-25",
-      "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
-      "evidence": "Official page (runner text, run 48050101909): \"First Round of Abstract Submission: December 25, 2026\" and Key Dates \"Abstract Submission Deadline December 25, 2026\" (previously November 30, 2026). No time or time zone given."
-    },
-    {
-      "at": "2026-12-08T12:30:00Z",
-      "event_id": "ai4x-2027",
-      "event_name": "AI4X 2027",
-      "field": "people.committee",
-      "previous": null,
-      "value": {
-        "name": "Dmitry Vetrov",
-        "role": "ML Algorithmic Advances chair",
-        "source": "https://ai4x.cc/2027/about/committees/",
-        "affiliation": "Constructor University, Bremen"
-      },
-      "source": "https://ai4x.cc/2027/about/committees/",
-      "evidence": "Official committees page (runner text, run 48050101909), Scientific Committee: \"Dmitry Vetrov / ML Algorithmic Advances Chair; Constructor University, Bremen\"."
-    },
-    {
-      "at": "2026-12-08T12:30:00Z",
-      "event_id": "ai4x-2027",
-      "event_name": "AI4X 2027",
-      "field": "people.speakers",
-      "previous": null,
-      "value": {
-        "name": "Dmitry Vetrov",
-        "role": "Invited speaker",
-        "source": "https://ai4x.cc/2027/speakers/",
-        "affiliation": "Constructor University"
-      },
-      "source": "https://ai4x.cc/2027/speakers/",
-      "evidence": "Official speakers page (runner text, run 48050101909): \"Dmitry Vetrov / Constructor University / Invited speaker\"."
-    },
-    {
-      "at": "2026-12-08T12:30:00Z",
-      "event_id": "aichemy-winter-school-robotics-and-ai-for-materials-chemistry-2026",
-      "event_name": "AIchemy Winter School: Robotics and AI for Materials Chemistry 2026",
-      "field": "status",
-      "previous": "Applications closed; the school has not yet taken place.",
-      "value": "Finished: held 23–27 November 2026 in Liverpool.",
-      "source": "https://aichemy.ac.uk/event/winter-school-robotics-and-ai-for-materials-chemistry-2026/",
-      "evidence": "Official event page (runner text, run 48050101909, first readable fetch): \"DATE 23 – 27 NOVEMBER 26\", Novotel Hotel, University of Liverpool Campus. The dates have passed, so the stale \"has not yet taken place\" status is replaced."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "defects2027",
-      "event_name": "Computational Methods for Defects in Solids Workshop",
-      "field": "end",
-      "previous": "2027-01-08",
-      "value": "2027-01-08",
-      "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-      "evidence": "Runner text of run 47968413820 for the AIchemy event page shows \"START DATE/TIME 6 January 12:00\" and \"END DATE/TIME 8 January 14:30\"; the University of Cambridge booking page (same run) is titled \"Computational Defect Modelling Workshop, 6 - 8 January 2027\". The automatic change to 9 January came only from the page's structured data (JSON-LD), which contradicts the visible text; the stored end date is restored to 8 January 2027."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "defects2027",
-      "event_name": "Computational Methods for Defects in Solids Workshop",
-      "field": "milestones.defects2027:conference-end",
-      "previous": {
-        "kind": "conference_end",
-        "label": "Workshop ends",
-        "date": "2027-01-08",
-        "time": null,
-        "timezone": null,
-        "id": "defects2027:conference-end",
-        "version": 1,
-        "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "AIchemy lists the end as 8 January 14:30 but gives no time zone, so the milestone stays at date precision."
-      },
-      "value": {
-        "kind": "conference_end",
-        "label": "Workshop ends",
-        "date": "2027-01-08",
-        "time": null,
-        "timezone": null,
-        "id": "defects2027:conference-end",
-        "version": 2,
-        "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Runner text of run 47968413820 for the AIchemy event page shows \"START DATE/TIME 6 January 12:00\" and \"END DATE/TIME 8 January 14:30\"; the University of Cambridge booking page (same run) is titled \"Computational Defect Modelling Workshop, 6 - 8 January 2027\". The automatic change to 9 January came only from the page's structured data (JSON-LD), which contradicts the visible text; the stored end date is restored to 8 January 2027."
-      },
-      "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
-      "evidence": "Runner text of run 47968413820 for the AIchemy event page shows \"START DATE/TIME 6 January 12:00\" and \"END DATE/TIME 8 January 14:30\"; the University of Cambridge booking page (same run) is titled \"Computational Defect Modelling Workshop, 6 - 8 January 2027\". The automatic change to 9 January came only from the page's structured data (JSON-LD), which contradicts the visible text; the stored end date is restored to 8 January 2027."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "materials-science-2027-src",
-      "event_name": "SRC Materials Science 2027 — Advanced Materials, Nanotechnology & Structural Composites",
-      "field": "milestones.materials-science-2027-src:registration-4",
-      "previous": {
-        "id": "materials-science-2027-src:registration-4",
-        "version": 2,
-        "kind": "registration",
-        "label": "Final / on-site registration deadline — conflicting official dates",
-        "date": "2027-09-15",
-        "time": null,
-        "timezone": null,
-        "source": "https://www.srcmeetings.com/upcoming-conferences/materials-science-2027-advanced-materials-nanotechnology-structural-composites",
-        "precision": "date",
-        "status": "conflict",
-        "evidence": "Official page is internally inconsistent: Important Dates says \"Final Registration 20 September 2027\", while the fee table says \"Spot: 15 Sep 2027\". Runner 45584848221; the stored 15 September date is kept until resolved; no time or time zone given.",
-        "candidates": [
-          "2027-09-15",
-          "2027-09-20"
-        ]
-      },
-      "value": {
-        "id": "materials-science-2027-src:registration-4",
-        "version": 3,
-        "kind": "registration",
-        "label": "Final / on-site registration deadline — conflicting official dates",
-        "date": "2027-09-20",
-        "time": null,
-        "timezone": null,
-        "source": "https://www.srcmeetings.com/upcoming-conferences/materials-science-2027-advanced-materials-nanotechnology-structural-composites",
-        "precision": "date",
-        "status": "conflict",
-        "evidence": "Official page is internally inconsistent: Important Dates says \"Final Registration 20 September 2027\", while the fee table now says \"Spot: 23 Sep 2027\" and \"Spot Registrations 23 Sep 2027\" (previously \"Spot: 15 Sep 2027\"). Runner text of run 47968413820. The 15 September date no longer appears on the page; 20 September is stored as the conflict date until resolved; no time or time zone given.",
-        "candidates": [
-          "2027-09-20",
-          "2027-09-23"
-        ]
-      },
-      "source": "https://www.srcmeetings.com/upcoming-conferences/materials-science-2027-advanced-materials-nanotechnology-structural-composites",
-      "evidence": "Official page is internally inconsistent: Important Dates says \"Final Registration 20 September 2027\", while the fee table now says \"Spot: 23 Sep 2027\" and \"Spot Registrations 23 Sep 2027\" (previously \"Spot: 15 Sep 2027\"). Runner text of run 47968413820. The 15 September date no longer appears on the page; 20 September is stored as the conflict date until resolved; no time or time zone given."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "materials-science-2027-src",
-      "event_name": "SRC Materials Science 2027 — Advanced Materials, Nanotechnology & Structural Composites",
-      "field": "deadline",
-      "previous": "Abstracts: 2027-08-31; Early-bird registration: 2027-01-10; Midterm registration fee cutoff: 2027-05-10; Final registration: conflicting official dates (20 September 2027 in Important Dates vs 15 September 2027 spot fee)",
-      "value": "Abstracts: 2027-08-31; Early-bird registration: 2027-01-10; Midterm registration fee cutoff: 2027-05-10; Final registration: conflicting official dates (20 September 2027 in Important Dates vs 23 September 2027 spot fee)",
-      "source": "https://www.srcmeetings.com/upcoming-conferences/materials-science-2027-advanced-materials-nanotechnology-structural-composites",
-      "evidence": "Official page is internally inconsistent: Important Dates says \"Final Registration 20 September 2027\", while the fee table now says \"Spot: 23 Sep 2027\" and \"Spot Registrations 23 Sep 2027\" (previously \"Spot: 15 Sep 2027\"). Runner text of run 47968413820. The 15 September date no longer appears on the page; 20 September is stored as the conflict date until resolved; no time or time zone given."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "computational-electrochemistry-in-the-era-of-ai",
-      "event_name": "Computational electrochemistry in the era of AI",
-      "field": "location",
-      "previous": "China — CECAM-BJ; exact venue not verified",
-      "value": "Xiamen, China — Xiamen University (Siming Campus); CECAM-BJ node",
-      "source": "https://www.cecam.org/workshop-details/computational-electrochemistry-in-the-era-of-ai-1501",
-      "evidence": "Official CECAM workshop page (runner text, run 47968413820): \"Location: Xiamen University (Siming Campus)\" (previously \"Location: CECAM-BJ\")."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "interpore2027",
-      "event_name": "InterPore2027",
-      "field": "people.committee",
-      "previous": null,
-      "value": {
-        "name": "Mostafa Mollaali",
-        "affiliation": "TU Bergakademie Freiberg, Germany",
-        "role": "MS07 organiser-list member; individual lead/co-organiser designation not established",
-        "source": "https://event.fourwaves.com/interpore2027/pages/d4b1cb36-7fc0-481a-8595-2cfd0c1293e4"
-      },
-      "source": "https://event.fourwaves.com/interpore2027/pages/d4b1cb36-7fc0-481a-8595-2cfd0c1293e4",
-      "evidence": "Official minisymposia page (runner text, run 47968413820), MS07 \"Mathematical and Numerical Methods for Multi-scale Multi-physics, Nonlinear Coupled Processes\" organiser list now includes \"Mostafa Mollaali - TU Bergakademie Freiberg, Germany\"."
-    },
-    {
-      "at": "2026-12-08T03:00:00Z",
-      "event_id": "interpore2027",
-      "event_name": "InterPore2027",
-      "field": "people.committee",
-      "previous": {
-        "name": "Moran Wang",
-        "affiliation": "Tsinghua University, China",
-        "role": "MS23 organiser-list member; individual lead/co-organiser designation not established",
-        "source": "https://event.fourwaves.com/interpore2027/pages/d4b1cb36-7fc0-481a-8595-2cfd0c1293e4"
-      },
-      "value": {
-        "name": "Moran Wang",
-        "affiliation": "Tsinghua University, China",
-        "role": "MS23 organiser-list member; individual lead/co-organiser designation not established; MS07 organiser-list member; individual lead/co-organiser designation not established",
-        "source": "https://event.fourwaves.com/interpore2027/pages/d4b1cb36-7fc0-481a-8595-2cfd0c1293e4"
-      },
-      "source": "https://event.fourwaves.com/interpore2027/pages/d4b1cb36-7fc0-481a-8595-2cfd0c1293e4",
-      "evidence": "Official minisymposia page (runner text, run 47968413820), MS07 \"Mathematical and Numerical Methods for Multi-scale Multi-physics, Nonlinear Coupled Processes\" organiser list now includes \"Moran Wang - Tsinghua University, China\"."
-    },
-    {
-      "at": "2026-12-06T02:50:00Z",
-      "event_id": "math4aiml-2027",
-      "event_name": "Math4AIML 2027 — Mathematics for Artificial Intelligence and Machine Learning (5th UMI Group Workshop)",
-      "field": "event",
-      "source": "https://conference.unisalento.it/event/26/",
-      "message": "New activity added: Math4AIML 2027, Lecce, 27–29 January 2027.",
-      "evidence": "Official Indico site: \"Math4AIML 2027\", \"5th Workshop of UMI Group\", \"Mathematics for Artificial Intelligence and Machine Learning\", \"27–29 Jan 2027\", \"Università del Salento, Lecce, Department of Mathematics and Physics\" (Europe/Rome timezone). Important dates page: \"Submission deadline: 13rd Dicember 2026\", \"Author notification: 20th December 2026\", \"Registration deadline: 8th January 2027\". Call for abstracts closes 13 Dec 2026 23:59 in the Indico call; registration page: \"Registration is open\", \"Deadline 8 Jan 2027\"."
-    },
-    {
-      "at": "2026-12-06T02:45:00Z",
-      "event_id": "neurips-2026",
-      "event_name": "NeurIPS 2026",
-      "field": "people.speakers",
-      "previous": {
-        "name": "José Hernández-Orallo",
-        "role": "Sydney invited speaker",
-        "source": "https://nips.cc/Conferences/2026/InvitedSpeakers",
-        "affiliation": "University of Cambridge / TU Valencia"
-      },
-      "value": {
-        "name": "José Hernández-Orallo",
-        "role": "Sydney invited speaker",
-        "source": "https://nips.cc/Conferences/2026/InvitedSpeakers",
-        "affiliation": "University of Cambridge"
-      },
-      "source": "https://nips.cc/Conferences/2026/InvitedSpeakers",
-      "evidence": "Official invited-speakers page: \"Jose H. Orallo is Director of Research at the Leverhulme Centre for the Future of Intelligence, University of Cambridge, UK.\" The former \"Professor (on partial leave) at TU Valencia, Spain\" clause was removed. Runner 47596694779."
-    },
-    {
-      "at": "2026-12-06T00:20:00Z",
-      "event_id": "advanced-materials-world-congress-2027",
-      "event_name": "9th Advanced Materials Science World Congress 2027",
-      "field": "deadline",
-      "previous": "Early-bird registration: 2026-12-04 (moved from 13 and then 27 November); Regular registration fee cutoff: 2027-01-25 (moved from 2026-12-30); On-site registration date: 2027-03-22",
-      "value": "Early-bird registration: 2026-12-11 (moved from 13 and 27 November, then 4 December); Regular registration fee cutoff: 2027-01-25 (moved from 2026-12-30); On-site registration date: 2027-03-22",
-      "source": "https://www.materialsscienceconference.com/registration",
-      "evidence": "Official registration page fee tables: \"11 Dec, 2026 EarlyBird\" for every category (previously 4 Dec, 2026). Runner 47500080105; no clock time or time zone given."
-    },
-    {
-      "at": "2026-12-06T00:20:00Z",
-      "event_id": "advanced-materials-world-congress-2027",
-      "event_name": "9th Advanced Materials Science World Congress 2027",
-      "field": "milestones.advanced-materials-world-congress-2027:early-registration-2",
-      "previous": {
-        "id": "advanced-materials-world-congress-2027:early-registration-2",
-        "version": 3,
-        "kind": "early_registration",
-        "label": "Early-bird registration",
-        "date": "2026-12-04",
-        "time": null,
-        "timezone": null,
-        "source": "https://www.materialsscienceconference.com/registration",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official registration page: \"ACADEMIA SPEAKER 4 Dec, 2026 EarlyBird $745 ... 25 Jan, 2027 Regular $795 ... 22 Mar, 2027 On-Spot $845\". Runner 46558842478; no time or time zone given."
-      },
-      "value": {
-        "id": "advanced-materials-world-congress-2027:early-registration-2",
-        "version": 4,
-        "kind": "early_registration",
-        "label": "Early-bird registration",
-        "date": "2026-12-11",
-        "time": null,
-        "timezone": null,
-        "source": "https://www.materialsscienceconference.com/registration",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official registration page fee tables: \"11 Dec, 2026 EarlyBird\" for every category (previously 4 Dec, 2026). Runner 47500080105; no clock time or time zone given."
-      },
-      "source": "https://www.materialsscienceconference.com/registration",
-      "evidence": "Official registration page fee tables: \"11 Dec, 2026 EarlyBird\" for every category (previously 4 Dec, 2026). Runner 47500080105; no clock time or time zone given."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "ecai-2027-european-conference-on-artificial-intelligence",
-      "event_name": "ECAI 2027 — European Conference on Artificial Intelligence",
-      "field": "status",
-      "previous": "Future paper deadline announced.",
-      "value": "Main Track and PAIS calls for papers published; abstracts due 26 April 2027.",
-      "source": "https://ecai2027.org/",
-      "evidence": "News: \"Call for papers: Main Track now available\" (December 4, 2026) and \"Call for papers: PAIS now available\" (December 5, 2026)."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "ecai-2027-european-conference-on-artificial-intelligence",
-      "event_name": "ECAI 2027 — European Conference on Artificial Intelligence",
-      "field": "deadline",
-      "previous": "Full papers: 14 April 2027. The deadline time zone was not specified in the checked page.",
-      "value": "Main Track and PAIS abstracts: 26 April 2027; full papers: 30 April 2027; PAIS demo track: 20 May 2027; workshop and tutorial proposals: 15 February 2027. No deadline time zone is given on the home page.",
-      "source": "https://ecai2027.org/",
-      "evidence": "Important Dates list on the official home page, published with the Main Track call for papers (news item dated 4 December 2026)."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "ecai-2027-european-conference-on-artificial-intelligence",
-      "event_name": "ECAI 2027 — European Conference on Artificial Intelligence",
-      "field": "milestones.ecai-2027-european-conference-on-artificial-intelligence:abstract",
-      "previous": null,
-      "value": {
-        "kind": "abstract",
-        "label": "Main Track abstracts",
-        "date": "2027-04-26",
-        "time": null,
-        "timezone": null,
-        "id": "ecai-2027-european-conference-on-artificial-intelligence:abstract",
-        "version": 1,
-        "source": "https://ecai2027.org/",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official home page Important Dates: \"Main Track abstract submission Monday, 26 April 2027\" (also \"PAIS abstract submission Monday, 26 April 2027\"). No clock time or time zone given."
-      },
-      "source": "https://ecai2027.org/",
-      "evidence": "Official home page Important Dates: \"Main Track abstract submission Monday, 26 April 2027\" (also \"PAIS abstract submission Monday, 26 April 2027\"). No clock time or time zone given."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "ecai-2027-european-conference-on-artificial-intelligence",
-      "event_name": "ECAI 2027 — European Conference on Artificial Intelligence",
-      "field": "milestones.ecai-2027-european-conference-on-artificial-intelligence:paper",
-      "previous": {
-        "kind": "paper",
-        "label": "Full papers",
-        "date": "2027-04-14",
-        "time": null,
-        "timezone": null,
-        "id": "ecai-2027-european-conference-on-artificial-intelligence:paper",
-        "version": 1,
-        "source": "https://ecai2027.org/",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "The linked official source lists this date."
-      },
-      "value": {
-        "kind": "paper",
-        "label": "Main Track full papers",
-        "date": "2027-04-30",
-        "time": null,
-        "timezone": null,
-        "id": "ecai-2027-european-conference-on-artificial-intelligence:paper",
-        "version": 2,
-        "source": "https://ecai2027.org/",
-        "precision": "date",
-        "status": "verified",
-        "evidence": "Official home page Important Dates: \"Main Track full paper submission Friday, 30 April 2027\" (also \"PAIS full paper submission Friday, 30 April 2027\"). No clock time or time zone given."
-      },
-      "source": "https://ecai2027.org/",
-      "evidence": "Official home page Important Dates: \"Main Track full paper submission Friday, 30 April 2027\" (also \"PAIS full paper submission Friday, 30 April 2027\"). No clock time or time zone given."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "ai4am-2027-ai-for-advanced-materials",
-      "event_name": "AI4AM 2027 — AI for Advanced Materials",
-      "field": "people.speakers",
-      "previous": null,
-      "value": {
-        "name": "Zheyong Fan",
-        "affiliation": "Bohai University, China",
-        "role": "Invited parallel-workshop speaker — W1",
-        "source": "https://www.ai4am.net/2027/speakers.php"
-      },
-      "source": "https://www.ai4am.net/2027/speakers.php",
-      "evidence": "Speakers page: \"Zheyong Fan / Bohai University / China / Invited / W1\"; home page now reads \"31 Plenary, Keynote & Invited speakers confirmed\"."
-    },
-    {
-      "at": "2026-12-05T02:50:00Z",
-      "event_id": "fomms2027",
-      "event_name": "FOMMS 2027 — Foundations of Molecular Modeling and Simulation",
-      "field": "note",
-      "previous": null,
-      "value": "Molecular simulation, statistical mechanics, classical force fields, electronic structure and AI/ML, under the theme From Property Prediction to Inverse Design. CACHE explicitly states the abstract deadline uses AoE. The official site gives two end dates (15 July in the banner and heading, 16 July in the dates table and the CACHE announcement); the stored 16 July end is kept until FOMMS resolves it.",
-      "source": "https://fomms.cache.org/2027/important-dates",
-      "evidence": "Banner and heading: \"11 - 15 July 2027\"; dates table: \"FOMMS Conference 11 - 16 July 2027\"; CACHE announcement: \"July 11-16, 2027\"."
-    },
-    {
-      "at": "2026-12-04T03:00:00+00:00",
-      "event_id": "sci-big-data-iv-2027",
-      "event_name": "Big Data IV: Breakthroughs in Drug Discovery with AI (SCI Fine Chemicals Group)",
-      "field": "event",
-      "source": "https://www.soci.org/events/fine-chemicals-group/2027/big-data-iv-breakthroughs-in-drug-discovery-with-ai",
-      "message": "New activity added: SCI Big Data IV, London, 9 February 2027.",
-      "evidence": "Official SCI event page: \"Big Data IV: breakthroughs in drug discovery with AI\", 9 February 2027, SCI, 14/15 Belgrave Square, London SW1X 8PS; organised by SCI's Fine Chemicals group; \"Early bird offer ends 12 January 2027\" (SCI Member £80, Non-member £155, Student Member £55)."
-    },
-    {
-      "at": "2026-12-04T03:00:00+00:00",
-      "event_id": "aicomp-2027",
-      "event_name": "AICOMP 2027 — Artificial Intelligence for Composite Materials Conference",
-      "field": "event",
-      "source": "https://composites-ai.org/",
-      "message": "New activity added: AICOMP 2027, Madrid, 8–10 September 2027.",
-      "evidence": "Official site: \"Artificial Intelligence for Composite Materials Conference – AICOMP 2027\", \"SEPTEMBER 8-10, 2027\", Madrid, Spain, \"ORGANIZED BY\" UPM and IMDEA logos, \"Abstract submission is now open\". Agenda page (aicomp2027): \"Abstract submission deadline 31 Jan 2027\", \"Notification of acceptance 15 Mar 2027\", \"15 Jun 2027 Deadline for Early-Bird Registration\". Registration page: \"Registration is not available yet\", \"requires one full paid registration by the presenting author by 31 May 2027\"."
-    },
-    {
-      "at": "2026-12-04T02:40:00+00:00",
-      "event_id": "materiais-2027-xxiii-portuguese-materials-congress-xiv-international-symposium-on-materials",
-      "event_name": "MATERIAIS 2027 — XXIII Portuguese Materials Congress / XIV International Symposium on Materials",
-      "field": "milestones.materiais-2027-xxiii-portuguese-materials-congress-xiv-international-symposium-on-materials:abstract",
-      "source": "https://congressomateriais.pt/editions/2027",
-      "message": "Abstract deadline moved to a final 15 December 2026 (was 2026-12-01).",
-      "evidence": "Official text: \"First submission deadline extension: December 1st / Final abstract submission deadline — December 15th\". Runner 47244823937; no time or time zone given."
     }
   ]
 }
