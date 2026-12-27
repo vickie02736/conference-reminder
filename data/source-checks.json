@@ -6074,15 +6074,15 @@
       "changed_at": "2026-12-27T02:11:21Z",
       "checks": {
         "interpore2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-24T02:40:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
           "reviewed_hash": "255eb8ca3ab085c62f5d6b5de652d9fb35ff479cebc335757a9335114b888f1c",
-          "evidence": "LinkedIn layout and sign-in prompt changes; follower/reaction counters. The LOC post text is unchanged. Reviewed against run 51488786214 text.",
+          "evidence": "LinkedIn follower count changed only (7,552 -> 7,554); the content hash matches the previously reviewed value and the post text is unchanged. No stored facts affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 51488786214,
+          "review_run": 52042382399,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -6091,13 +6091,7 @@
             "stored_people_roles_affiliations"
           ],
           "reviewed_artifact_hash": "e222c366cbe76ffb459aaf7f4313762a94a236aa528d3947533ab3254b9d29c8",
-          "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-27T02:11:21Z"
         }
       },
       "fingerprint_migration": {
@@ -7159,15 +7153,15 @@
       "changed_at": "2026-12-27T02:11:21Z",
       "checks": {
         "tms2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-26T02:14:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
           "reviewed_hash": "cc9941abda3dc923aadd43215fcb8e24320be444297fb63198e1a0b454db838e",
-          "evidence": "LinkedIn layout and follower-count changes only; the post text (abstract deadline extended to July 15, 2026; Orlando) is unchanged. No stored facts affected. Reviewed against run 51881905994 text.",
+          "evidence": "LinkedIn follower count changed only (11,452 -> 11,459); the content hash matches the previously reviewed value and the post text (abstract deadline extended to July 15, 2026; Orlando) is unchanged. No stored facts affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 51881905994,
+          "review_run": 52042382399,
           "review_invalidated_at": "2026-12-27T02:11:21Z",
           "reviewed_fields": [
             "associated_dates",
@@ -7175,12 +7169,6 @@
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -8056,15 +8044,15 @@
       "message": null,
       "checks": {
         "bps-protons-in-biology-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-12-26T02:14:00Z",
-          "reviewed_hash": "ec29496ed007f3ba7973e66817e1003097e4aff7c0bd7e17cce30579cb45f66b",
-          "evidence": "Only the blog view counter changed. No stored facts affected. Reviewed against run 51881905994 text.",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
+          "reviewed_hash": "fc4c994affe4ff45fc00b8321eb4064961f1f00b936c15adefb8fb7b04b171b0",
+          "evidence": "Only the page view counter changed (1116 -> 1133). No stored dates, deadlines, location, status or people affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 51881905994,
+          "review_run": 52042382399,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -8072,13 +8060,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-27T02:11:21Z"
         }
       },
       "changed_at": "2026-12-27T02:11:21Z"
@@ -8287,15 +8269,15 @@
       "message": null,
       "checks": {
         "biomolecular-dynamics-berlin-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-12-26T02:14:00Z",
-          "reviewed_hash": "1bea3473930c653b9f5b5fe29da6a5613575a975e76552fef51c06cfa1920e1f",
-          "evidence": "Only a page view counter changed. No stored facts affected. Reviewed against run 51881905994 text.",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
+          "reviewed_hash": "c59114b3bb90ea286fc67c5a1c3d8f4103cc886fe7a1eaec121bad728d9661a5",
+          "evidence": "Only the page view counter changed (2023 -> 2056). No stored dates, deadlines, location, status or people affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 51881905994,
+          "review_run": 52042382399,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -8303,13 +8285,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-27T02:11:21Z"
         }
       },
       "changed_at": "2026-12-27T02:11:21Z"
@@ -9243,14 +9219,14 @@
       "changed_at": "2026-12-27T02:11:21Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "fc1f2ce5bab7a8a73c1bd5200d0ab303dc8764cebcd84c77e9e84c8ad2bb22fc",
-          "reviewed_at": "2026-12-25T02:50:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "70346fe42a216615d7eed23870bf54145de04dbd76b085c51a0279348839291f",
+          "reviewed_at": "2026-12-27T02:30:00Z",
           "review_method": "runner_text",
-          "review_run": 51707023260,
-          "evidence": "An unrelated \"upcoming conference\" promotion rotated (Tokyo to Paris) and the countdown changed. Stored dates (13-14 Sep 2027) unchanged. Reviewed against run 51707023260 text.",
+          "review_run": 52042382399,
+          "evidence": "Only the countdown figures for other listed events changed (e.g. 'in 262 days' -> 'in 260 days'). No stored dates, deadlines, location, status or people affected. Reviewed against run 52042382399 text.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9259,13 +9235,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-27T02:11:21Z"
         }
       }
     },
@@ -9280,14 +9250,14 @@
       "changed_at": "2026-12-27T02:11:21Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "fc1f2ce5bab7a8a73c1bd5200d0ab303dc8764cebcd84c77e9e84c8ad2bb22fc",
-          "reviewed_at": "2026-12-25T02:50:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "70346fe42a216615d7eed23870bf54145de04dbd76b085c51a0279348839291f",
+          "reviewed_at": "2026-12-27T02:30:00Z",
           "review_method": "runner_text",
-          "review_run": 51707023260,
-          "evidence": "An unrelated \"upcoming conference\" promotion rotated and the countdown changed. Stored dates unchanged. Reviewed against run 51707023260 text.",
+          "review_run": 52042382399,
+          "evidence": "Only the countdown figures for other listed events changed (e.g. 'in 262 days' -> 'in 260 days'). No stored dates, deadlines, location, status or people affected. Reviewed against run 52042382399 text.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9296,13 +9266,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "review_invalidated_at": "2026-12-27T02:11:21Z"
         }
       }
     },
@@ -10219,15 +10183,15 @@
       "message": null,
       "checks": {
         "fems-euromat-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-12-26T02:14:00Z",
-          "reviewed_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
-          "evidence": "A cookie banner was added. No stored facts affected. Reviewed against run 51881905994 text.",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
+          "reviewed_hash": "ab0c300e416084548eac39d90c1a4352bd36e8d3d209cd2707d3ad36f8972e79",
+          "evidence": "The cookie banner text was removed from the page; no other text changed. No stored dates, deadlines, location, status or people affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "review_invalidated_at": "2026-12-26T06:54:28Z",
-          "review_run": 51881905994,
+          "review_run": 52042382399,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -10235,13 +10199,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       },
       "changed_at": "2026-12-26T06:54:28Z"
@@ -10256,15 +10214,15 @@
       "message": null,
       "checks": {
         "fems-euromat-2027": {
-          "review_required": true,
-          "reason": "content_changed",
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reviewed_at": "2026-12-25T02:50:00Z",
+          "review_required": false,
+          "reason": null,
+          "message": null,
+          "reviewed_at": "2026-12-27T02:30:00Z",
           "reviewed_hash": "9a6dfdcf561ea850826aaf0726b27d7d0f526597332481e073465810d279ec24",
-          "evidence": "A cookie banner was removed. No stored dates, deadlines, location, status or people affected. Reviewed against run 51707023260 text.",
+          "evidence": "The content hash matches the previously reviewed value; the abstract-submission announcement text is unchanged. No stored facts affected. Reviewed against run 52042382399 text.",
           "review_method": "runner_text",
           "review_invalidated_at": "2026-12-27T02:11:21Z",
-          "review_run": 51707023260,
+          "review_run": 52042382399,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -10272,13 +10230,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       },
       "changed_at": "2026-12-27T02:11:21Z"
