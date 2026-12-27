@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-27",
-  "remaining_count": 36,
-  "remaining_source_count": 34,
+  "remaining_count": 40,
+  "remaining_source_count": 38,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -273,9 +273,24 @@
       "event_id": "aichemy-annual-conference-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "a17a702318ec3d4ab8ead70f21b3fd64373fa607096dcf1f4d81a94036821999",
+      "content_hash": "3f97702c1cc4ab3c71a7008b335ab17ec7fbd81461c5f32fb2574746be01d042",
       "priority": 1,
       "next_deadline": "2027-01-15",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.linkedin.com/posts/the-minerals-metals-materials-society_tms2027-tmsannualmeeting-activity-7479881986120208384-xxzm",
+      "event_id": "tms2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "7a1fa65db25e1366b4512024c978faaf36dab224bef80b528f7728fd030ceb67",
+      "priority": 1,
+      "next_deadline": "2027-01-22",
       "remaining_fields": [
         "dates",
         "times",
@@ -323,6 +338,36 @@
       "next_deadline": null,
       "remaining_fields": [
         "dates and location (Psi-k list not present in current capture; re-fetch needed)"
+      ]
+    },
+    {
+      "source": "https://www.biophysics.org/upcoming-thematic-meetings/biomolecular-dynamics-integrating-experiments-and-computation",
+      "event_id": "biomolecular-dynamics-berlin-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "fb11757656ae7ca453c3878e819e1df97e24aa9240cb262504269277e963ac7c",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.biophysics.org/blog/message-from-the-organizers",
+      "event_id": "bps-protons-in-biology-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "776f779050838a6e815c5e756dbf2ab3b71381fad6672f4850ac112c21191f46",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
@@ -388,6 +433,21 @@
       "reason": "observation",
       "message": "Submission platform status is no longer recognised; verify it before changing the status.",
       "content_hash": "0404b1d266de5d328ef8ac28c9d7c150fbde3b693a32da32e6eaf5098b699ebf",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://fems.org/fems-euromat-2027/",
+      "event_id": "fems-euromat-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "5bc0a042832b101a3cc9fcb64d59c3fdcb8cd8225c69add9225cde26ea27d739",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -491,37 +551,27 @@
     {
       "source": "https://aichemy.ac.uk/event/2027-mediterranean-winter-school-robotics-and-ai-for-chemical-discovery-malta/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
+      "reason": "IncompleteRead(7618 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
+      "reason": "IncompleteRead(7761 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15940 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)"
+      "reason": "IncompleteRead(25564 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/our-events/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15964 bytes read)"
-    },
-    {
-      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(8192 bytes read)"
+      "reason": "IncompleteRead(7780 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
@@ -720,6 +770,12 @@
     }
   ],
   "covered_transport_issues": [
+    {
+      "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(15945 bytes read)",
+      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522"
+    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
