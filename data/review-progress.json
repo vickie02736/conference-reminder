@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-28",
-  "remaining_count": 41,
-  "remaining_source_count": 39,
+  "as_of": "2026-12-29",
+  "remaining_count": 48,
+  "remaining_source_count": 46,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -113,7 +113,7 @@
       "event_id": "interpore2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7c0f18c61696c59740359be558fe98b74936cc49f3fc2ddf229c25aa0a6739f7",
+      "content_hash": "255eb8ca3ab085c62f5d6b5de652d9fb35ff479cebc335757a9335114b888f1c",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
@@ -126,13 +126,16 @@
     {
       "source": "https://lmc2027.com/LMC2027",
       "event_id": "lmc-2027",
-      "reason": "content_conflict",
+      "reason": "content_changed",
       "message": "Unresolved after runner-text review: abstract deadline year: printed \"Tue 12 January 2026\" vs weekday matching 2027-01-12",
-      "content_hash": "7f1b3e3b49dc2c5c6ec26b087b2d0e9a69d0d8b8eb95dc3df28966f851c82ad4",
+      "content_hash": "7c9e8914ab954d1a47616e019a1ae48a25a283611606baf228ad24f806fccdf0",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
-        "abstract deadline year: printed 2026 vs weekday 2027"
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
@@ -244,6 +247,36 @@
       ]
     },
     {
+      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
+      "event_id": "ai-ml-2027-cognition",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "ec3eeec8da0afc97218cfff449d5bffb85d6034030131414cbf66dfdec1283b8",
+      "priority": 1,
+      "next_deadline": "2026-12-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.chem.iitb.ac.in/ibs2027/",
+      "event_id": "ibs-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "bc9c35d22d4b38bb6335cdc9582a2917f6eb4e9d90836d771b83e13abedbb825",
+      "priority": 1,
+      "next_deadline": "2026-12-30",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://psi-k.net/workshops/",
       "event_id": "defects2027",
       "reason": "content_changed",
@@ -268,6 +301,21 @@
       ]
     },
     {
+      "source": "https://indico.cern.ch/event/1735622/",
+      "event_id": "agentic-ai-gigantic-aims-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "d3c8959608c064108b20466152c3dc464c659a172a8b5470dfdc6ff26c50d42b",
+      "priority": 1,
+      "next_deadline": "2027-01-08",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "event_id": "aric-advanced-adsorption-course-kinetic-measurements-using-macroscopic-techniques",
       "reason": "manual_review_partial",
@@ -281,6 +329,21 @@
         "people.speakers: Peter Ravikovitch",
         "people.organizers: University of Edinburgh Adsorption Group",
         "daily schedule times"
+      ]
+    },
+    {
+      "source": "https://icml.cc/",
+      "event_id": "icml-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "7078c4daf1a594271855332322d528e5c00016446dd0d75b28b63772cded3e30",
+      "priority": 1,
+      "next_deadline": "2027-01-08",
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
@@ -318,7 +381,7 @@
       "event_id": "7th-fems-industry-symposium-materials-assisted-by-digital-science",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "be9af14c4321e31496915dee22ea0d7b88d51437c587011e47f62b7a6dbe8871",
+      "content_hash": "1fe27c85fbf9df22c77cb33425f7e4ed083203ab20c3c5298555d8248e8222d9",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -375,7 +438,7 @@
       "event_id": "biomolecular-dynamics-berlin-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "7fa0a66997f814de216f393766107606199d7189c695b63a86290b2b01ecd826",
+      "content_hash": "726a4193980ba184b01bdc61874d967af85a5ece4c6d024911b382588bb0fc11",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -390,7 +453,7 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "2415d1bdb0cd310cd29c72b72dfafba78b111a7b03bef9b092a1727181fdedb9",
+      "content_hash": "a3ef65f20cbd22791262848c2ba157d3beee1efff8e1ee404d4036051eb646c4",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -473,11 +536,56 @@
       ]
     },
     {
+      "source": "https://fems.org/fems-euromat-2027/",
+      "event_id": "fems-euromat-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "ab0c300e416084548eac39d90c1a4352bd36e8d3d209cd2707d3ad36f8972e79",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://innovatexconference.com/artificialintelligence/registration/",
+      "event_id": "innovatex-ai-2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "2b1bcf796b84ca8fe1fa1455e6235dcb49a08e05d7b6fc70c2765959738add0b",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "event_id": "introduction-to-machine-learning-for-chemists-workshop",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "bd39c149c188c6399333f855100d344e216e517061d9d453ad409b9111f8c7bc",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://www.linkedin.com/posts/youssef-belmabkhout-6a18abb_medpore2023-medpore2025-acercoe-activity-7333905933359632384-31gE",
+      "event_id": "medpore2027",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "6f511e6a2f9d5256510b2f51373c8be1f65c0ff0fc0c528ff3fe617639f77521",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -564,44 +672,29 @@
   ],
   "active_transport_issues": [
     {
-      "source": "https://advancedmaterialsshow.com/full-conference/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://ai4x.cc/2027/about/committees/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://ai4x.cc/2027/call-for-papers/important-dates/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://ai4x.cc/2027/speakers/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "https://aichemy.ac.uk/event/2027-mediterranean-winter-school-robotics-and-ai-for-chemical-discovery-malta/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(7625 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(40218 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(15945 bytes read)"
+    },
+    {
+      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
+      "status": "unverifiable",
+      "reason": "IncompleteRead(15940 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7625 bytes read)"
+      "reason": "IncompleteRead(7761 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/our-events/",
@@ -611,42 +704,17 @@
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
       "status": "unverifiable",
-      "reason": "IncompleteRead(8192 bytes read)"
+      "reason": "IncompleteRead(14719 bytes read)"
     },
     {
-      "source": "https://aicmsn2027.synergiasummits.com/",
+      "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://aicmsn2027.synergiasummits.com/abstract",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://aicmsn2027.synergiasummits.com/committee",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://aicmsn2027.synergiasummits.com/register",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://aicmsn2027.synergiasummits.com/venue",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "IncompleteRead(7641 bytes read)"
     },
     {
       "source": "https://cecamsimul.eu/events/events-2026",
-      "status": "failed",
-      "reason": "HTTP Error 503: Service Unavailable"
+      "status": "unverifiable",
+      "reason": "HTTP Error 403: Forbidden"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -659,21 +727,6 @@
       "reason": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "https://cognitionconferences.com/artificialintelligence/",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "https://cognitionconferences.com/artificialintelligence/registration/",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "https://daf-workshop.com/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
       "source": "https://dechema.de/en/cpm10.html",
       "status": "unverifiable",
       "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
@@ -682,111 +735,6 @@
       "source": "https://dechema.de/en/dzt38.html",
       "status": "unverifiable",
       "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "source": "https://euromof2027.com/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://euromof2027.com/abstracts/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://euromof2027.com/committees/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://euromof2027.com/programme/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://euromof2027.com/registration/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://euromof2027.com/speakers/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://europacat2027.com/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://europacat2027.com/main-topic/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://europacat2027.com/programme/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://europacat2027.com/registration/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://europacat2027.com/speakers/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://europacat2027.com/welcome/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://event-partners.com/our-shows/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/?p=103",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/?p=2234",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/call-for-abstract/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/i5-molecular-and-ionic-transport-in-nanoconfined-channels-materials-mechanisms-and-applications/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://icmat2027.mrs.org.sg/registration/",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://innovatexconference.com/artificialintelligence/",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "https://innovatexconference.com/artificialintelligence/registration/",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "https://materialscienceconferences.com/",
@@ -804,29 +752,14 @@
       "reason": "Official source returned no readable page content."
     },
     {
-      "source": "https://mofs.lakecomoschool.org/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://pcig.co.uk/the-forge-2027/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
       "source": "https://unibook.upjs.sk/img/cms/2026/PF/pmea-2026.pdf",
       "status": "unverifiable",
       "reason": "<urlopen error timed out>"
     },
     {
-      "source": "https://vividglobalsummits.com/2027/artificial-intelligence",
-      "status": "failed",
-      "reason": "HTTP Error 401: Unauthorized"
-    },
-    {
       "source": "https://watoc2028.org/",
       "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
+      "reason": "Official source returned no readable page content."
     },
     {
       "source": "https://www.aiche.org/community/sites/divisions-forums/nanoscale-science-engineering-forum/announcements/help-shape-2027-annual-meeting-program",
@@ -864,124 +797,14 @@
       "reason": "HTTP Error 502: Bad Gateway"
     },
     {
+      "source": "https://www.date-conference.com/call-for-papers",
+      "status": "failed",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
       "source": "https://www.euchems.eu/divisions/computational-chemistry-2/honours/",
-      "status": "failed",
-      "reason": "<urlopen error [Errno 113] No route to host>"
-    },
-    {
-      "source": "https://www.grc.org/carbon-capture-utilization-and-storage-conference/2027/",
-      "status": "failed",
-      "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-conference/2027/",
       "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/chemistry-and-physics-of-liquids-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/computer-aided-drug-design-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/computer-aided-drug-design-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/nanoporous-materials-and-their-applications-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/self-driving-labs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/soft-condensed-matter-physics-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.grc.org/soft-condensed-matter-physics-grs-conference/2027/",
-      "status": "unverifiable",
-      "reason": "Official source returned no readable page content."
-    },
-    {
-      "source": "https://www.machinelearning.theiconicmeetings.com/",
-      "status": "failed",
-      "reason": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.mgms.org/WordPress/tenth-north-of-england-chemoinformatics-meeting/noe-chemoinformatics-2027-submit-an-abstract/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/18th-international-conference-on-materials-chemistry-%28mc18%29",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/characterisation-of-catalysts",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/designing-catalysts-for-a-sustainable-future-faraday-discussion",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/digital-chemistry-discovery-faraday-discussion",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/high-throughput-materials-science-for-solar-fuels-and-chemicals",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/molecular-simulations-for-chemistry-2027",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/rsc-theoretical-chemistry-group-graduate-student-meeting",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/the-forge-2027",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rsc.org/events/find-an-event/understanding-molecular-catalysis-through-computation-and-experiment-faraday-discussion",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.rscbmcs.org/events/aichem10/",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "https://www.siam.org/conferences-events/siam-conferences/ms27/",
@@ -1027,20 +850,9 @@
       "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
       "status": "unverifiable",
       "reason": "Official source returned an access challenge, not conference content."
-    },
-    {
-      "source": "https://www.watoc.net/watoc.congress.html",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
     }
   ],
   "covered_transport_issues": [
-    {
-      "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
-      "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)",
-      "alternative": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552"
-    },
     {
       "source": "https://event.fourwaves.com/interpore2027/submission",
       "status": "unverifiable",
