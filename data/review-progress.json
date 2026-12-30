@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-29",
-  "remaining_count": 44,
-  "remaining_source_count": 42,
+  "as_of": "2026-12-30",
+  "remaining_count": 48,
+  "remaining_source_count": 46,
   "queue": [
     {
       "source": "https://spring2027.camml.ac.uk/about/",
@@ -175,25 +175,28 @@
       ]
     },
     {
-      "source": "https://multimodalai.github.io/omaib-r3/",
+      "source": "https://multimodalai.github.io/",
       "event_id": "ukomain-omaib-round-3-sandpit-2027",
-      "reason": "content_conflict",
-      "message": "Unresolved after runner-text review: historical application opening date: full-call timeline 19 November vs call and instructions 20 November",
-      "content_hash": "32642424c04537093e0395a8b2ea5b82433acd9f9b904e130d53d614505d7662",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "d2f5f19af5263dc7ce3f52941e582f990772d9328e5e064bb5b8d148d3012438",
       "priority": 0,
       "next_deadline": null,
       "remaining_fields": [
-        "historical application opening date: full-call timeline 19 November vs call and instructions 20 November"
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
       ]
     },
     {
-      "source": "https://magnusconferences.com/materials-science/",
-      "event_id": "materials-2027-magnus",
+      "source": "https://multimodalai.github.io/omaib-r3/",
+      "event_id": "ukomain-omaib-round-3-sandpit-2027",
       "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "aef8d926f199f16469cd4ccc6571e3a02983e00d106b23b313359ebf0e3179c8",
-      "priority": 1,
-      "next_deadline": "2026-12-29",
+      "message": "Unresolved after runner-text review: historical application opening date: full-call timeline 19 November vs call and instructions 20 November",
+      "content_hash": "9db602b78becc8e7205ba58b6222a1a318278541d9aa7f62fac409b4b46b7ea8",
+      "priority": 0,
+      "next_deadline": null,
       "remaining_fields": [
         "dates",
         "times",
@@ -202,28 +205,13 @@
       ]
     },
     {
-      "source": "https://magnusconferences.com/materials-science/information/important-dates",
-      "event_id": "materials-2027-magnus",
+      "source": "https://chemistryworldconference.com/information/important-dates",
+      "event_id": "chemistry-world-conference-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "256339f5c625c30b51f28ed6cb63a1b76823e09e50f302a0e4eea84bc0b5dbff",
+      "content_hash": "9962d354f3ffc5a601fe892b1c43a573f0495eb058c422bfc54bb19d25fa8484",
       "priority": 1,
-      "next_deadline": "2026-12-29",
-      "remaining_fields": [
-        "dates",
-        "times",
-        "timezones",
-        "people_roles_affiliations"
-      ]
-    },
-    {
-      "source": "https://magnusconferences.com/materials-science/register",
-      "event_id": "materials-2027-magnus",
-      "reason": "content_changed",
-      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "aef6c747edcfe72dda91a4ee36107e6342535dc2aa47502da0df0ec8d72def7d",
-      "priority": 1,
-      "next_deadline": "2026-12-29",
+      "next_deadline": "2026-12-31",
       "remaining_fields": [
         "dates",
         "times",
@@ -302,11 +290,26 @@
       ]
     },
     {
+      "source": "https://fems.org/industry-symposium-frankfurt-14-january-2027/",
+      "event_id": "7th-fems-industry-symposium-materials-assisted-by-digital-science",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "be9af14c4321e31496915dee22ea0d7b88d51437c587011e47f62b7a6dbe8871",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
       "source": "https://www.materialsscienceconference.com/",
       "event_id": "advanced-materials-world-congress-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "9a90d21864d94d9522c7dbac36ca9c7d600c509d0d33860616847eea28449759",
+      "content_hash": "52c9cf197d779f8f2037c846807c6363b0c663e142f3536fc1480826e82e4dba",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -363,7 +366,7 @@
       "event_id": "biomolecular-dynamics-berlin-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "d058b6f476ca01b1794a0507142a64610d49cdb682809aff304472fa313ed017",
+      "content_hash": "7c32039873689c0f77a9bc08ff46a4865ea0c29c700b94676014dcdfe06bcdff",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -378,7 +381,7 @@
       "event_id": "bps-protons-in-biology-2027",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "2dd08a124754bca37f2ae0f2f8425d40dec7066e428c417d516e9a2c7b1063dd",
+      "content_hash": "154990925faaa391647f39badd575fcf3123f397332515d49bb90f3f7054d5c0",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -424,6 +427,21 @@
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
       "content_hash": "3e42bed9acc3aa2edc28b229ff4edb699c1014be5a26039b8e345409a71c7759",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://ecai2027.org/",
+      "event_id": "ecai-2027-european-conference-on-artificial-intelligence",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "bc9e337017d81ede5b7b906aeead4011acb2e774d12e320534564222f7725c4d",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -495,7 +513,7 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "76d4927b06a51ec617a9614e13191036f65fb5acd3db7ce4b93337ebefa2348f",
+      "content_hash": "731d2d72c69abbdbeba3d921467d99a11b306d8fe06c5bfd4c6031ea79aae2c4",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -510,7 +528,52 @@
       "event_id": "material-science-engineering-2027-conference-series",
       "reason": "content_changed",
       "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-      "content_hash": "76d4927b06a51ec617a9614e13191036f65fb5acd3db7ce4b93337ebefa2348f",
+      "content_hash": "731d2d72c69abbdbeba3d921467d99a11b306d8fe06c5bfd4c6031ea79aae2c4",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://magnusconferences.com/materials-science/",
+      "event_id": "materials-2027-magnus",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "398891a91dff8577532bfcc6580854f9976b19c916fdac14af5a67b4678cc4fb",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://magnusconferences.com/materials-science/information/important-dates",
+      "event_id": "materials-2027-magnus",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "4019acafc11e6db73bca19ed98eabdfb10607bd686edf89a7f7b2d48d7caf437",
+      "priority": 2,
+      "next_deadline": null,
+      "remaining_fields": [
+        "dates",
+        "times",
+        "timezones",
+        "people_roles_affiliations"
+      ]
+    },
+    {
+      "source": "https://magnusconferences.com/materials-science/register",
+      "event_id": "materials-2027-magnus",
+      "reason": "content_changed",
+      "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
+      "content_hash": "aef6c747edcfe72dda91a4ee36107e6342535dc2aa47502da0df0ec8d72def7d",
       "priority": 2,
       "next_deadline": null,
       "remaining_fields": [
@@ -619,27 +682,27 @@
     {
       "source": "https://aichemy.ac.uk/event/aichemy-annual-conference-2027/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(23177 bytes read)"
+      "reason": "IncompleteRead(7761 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/computational-methods-for-defects-in-solids-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(15945 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/introduction-to-machine-learning-for-chemists-workshop/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(15945 bytes read)"
+      "reason": "IncompleteRead(17385 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/event/new-starters-in-ai-for-chemistry/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7761 bytes read)"
+      "reason": "IncompleteRead(15945 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/our-events/",
       "status": "unverifiable",
-      "reason": "IncompleteRead(7780 bytes read)"
+      "reason": "IncompleteRead(17404 bytes read)"
     },
     {
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14522",
@@ -650,11 +713,6 @@
       "source": "https://aichemy.ac.uk/wp-json/wp/v2/tribe_events/14552",
       "status": "unverifiable",
       "reason": "IncompleteRead(7641 bytes read)"
-    },
-    {
-      "source": "https://cecamsimul.eu/events/events-2026",
-      "status": "unverifiable",
-      "reason": "HTTP Error 403: Forbidden"
     },
     {
       "source": "https://ceramics.org/event/acers-spring-meeting-2027/symposium-23-ai-ml-for-materials-discovery-and-intelligent-manufacturing/",
@@ -730,66 +788,6 @@
       "source": "https://www.carboncapture.eng.ed.ac.uk/ARIC_Course",
       "status": "failed",
       "reason": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/1272",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/1480",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/2nd-quantum-transport-methods-and-algorithms-meeting-from-particles-to-waves-approaches-1490",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/all-electron-dft-with-fleur-a-hands-on-tutorial-1506",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/automating-atomistic-machine-learning-1494",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/challenges-in-ionic-fluids-theory-simulation-and-experiment-1483",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/computational-electrochemistry-in-the-era-of-ai-1501",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/fracture-of-amorphous-materials-across-the-scales-1564",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/mathematics-for-quantum-dynamics-1486",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/molsim-2027-1542",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/self-assembly-of-materials-merging-direct-experiments-with-simulations-at-different-resolutions-and-data-science-techniques-1522",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "https://www.cecam.org/workshop-details/theoretical-spectroscopy-lectures-1482",
-      "status": "unverifiable",
-      "reason": "<urlopen error timed out>"
     },
     {
       "source": "https://www.cranfield.ac.uk/events/events-2027/materials-innovation-discovery-to-deployment-summit",
@@ -890,6 +888,11 @@
       "source": "https://www.tms.org/TMS2027/TMS2027/RegTravel/registration.aspx",
       "status": "unverifiable",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://www.tvt.tf.fau.de/ankuendigung-der-cpm-10-internationaler-workshop-zur-charakterisierung-poroeser-materialien-kommt-2027-nach-deutschland/",
+      "status": "unverifiable",
+      "reason": "Official source returned an access challenge, not conference content."
     }
   ],
   "covered_transport_issues": [
