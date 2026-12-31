@@ -11,28 +11,21 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "aaai-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-15T02:30:00Z",
-          "reviewed_hash": "bdd2c10e0480109ff8c70af212bd8d33fa4e9fb1bf44ccdaf2b1befd69f18749",
-          "evidence": "A navigation link (\"AAAI-27 Program Overview\") was added. No stored dates, deadlines, location, status or people affected. Reviewed against run 49444275789 text.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "94bccc78550eb55aa856153f9667f73c9e86da528ac8dde7a2f8d3dc62bd864e",
+          "evidence": "A \"Community Activities\" navigation link was added. No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "review_run": 49444275789,
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -5053,14 +5046,14 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "aaai-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-11T03:00:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "evidence": "Diff vs run 48573888872 text: a navigation link \"AAAI-27 Program Overview\" was added. No stored dates, deadlines or people affected.",
-          "reviewed_hash": "34014c4c9cebe07ae7d4c1847e2e8095faa98daba0b5a810c64b6770d90b2ba7",
-          "review_run": 48695829476,
+          "evidence": "A \"Community Activities\" navigation link was added. No stored organisers, roles or affiliations affected. Reviewed against run 52884020079 text.",
+          "reviewed_hash": "d08952792144b48e332691177699f8b20ed7814cdbbfee18bcec3ececb9935c2",
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -5068,14 +5061,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       }
     },
@@ -5167,28 +5153,21 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "ai4x-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-22T02:45:00Z",
-          "reviewed_hash": "831aabef7e4156c869c48bfb08cb485a2efd3f0859f3efad769d440575d34555",
-          "evidence": "Two invited speakers added (Tomáš Bučko, Comenius University in Bratislava; Rafael Gómez-Bombarelli, MIT) and stored in people.speakers. Other changes: bracketed abbreviations removed from affiliation lines and a longer biography for Dmitry Vetrov; no stored affiliation changed in substance. No dates affected.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "f802b18115f8560e75280ef1db23c94acb22340170019fc58ee88af2a55f2b56",
+          "evidence": "Affiliation lines corrected: Xavier Bresson now \"National University of Singapore\" (previously showed a copied Constructor/I-FIM line); Andrey Ustyuzhanin reformatted as \"National University of Singapore; Institute for Functional Intelligent Materials; Constructor University; Constructor Knowledge Labs\". Both stored affiliations updated. No dates affected. Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "review_run": 50951177374,
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       }
@@ -6523,28 +6502,21 @@
       "fingerprint_version": 2,
       "checks": {
         "materials-2027-magnus": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-30T02:20:32Z",
-          "reviewed_hash": "398891a91dff8577532bfcc6580854f9976b19c916fdac14af5a67b4678cc4fb",
-          "evidence": "Early-bird registration moved from 29 to 31 December 2026 (\"Early Bird Registration Deadline December 31, 2026 Open now\"; register page \"Before December 31, 2026\"); updated. The first abstract round (29 December 2026) is now shown as \"Closed\"; the second (1 February 2027) is \"Open now\". Other dates unchanged. Reviewed against run 52660354066 text.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "55c3ecbb92d587a5b99ff7a5f629b6061f01f3657d0703f5891d8c9bf54e00ef",
+          "evidence": "\"Abstract Submissions (1st round) Jan 12, 2027\" replaces the second-round 1 February teaser; first-round milestone moved to 12 January 2027. Oomman K Varghese (University of Houston) added to the committee carousel; the stored committee is a selected list, so no entry was added. Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 52660354066,
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -6589,28 +6561,21 @@
       "fingerprint_version": 2,
       "checks": {
         "materials-2027-magnus": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-30T02:20:32Z",
-          "reviewed_hash": "4019acafc11e6db73bca19ed98eabdfb10607bd686edf89a7f7b2d48d7caf437",
-          "evidence": "Early-bird registration moved from 29 to 31 December 2026 (\"Early Bird Registration Deadline December 31, 2026 Open now\"; register page \"Before December 31, 2026\"); updated. The first abstract round (29 December 2026) is now shown as \"Closed\"; the second (1 February 2027) is \"Open now\". Other dates unchanged. Reviewed against run 52660354066 text.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "bbd31a4522841e7757181c378307afa16631879989ddb66bf582cac27e608e25",
+          "evidence": "\"First Round Submission Deadline January 12, 2027 Open now\" (was December 29, 2026 Closed); second round February 1, 2027 now \"Upcoming\"; final round, registration dates and the 23:59 Singapore-time note unchanged. First-round milestone updated (v6). Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_run": 52660354066,
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -6672,14 +6637,14 @@
       "fingerprint_version": 2,
       "checks": {
         "materials-2027-magnus": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-22T02:45:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "evidence": "A \"Journal Collaboration\" navigation item was added. No stored dates, deadlines, location, status or people affected.",
-          "reviewed_hash": "5ebde9703616db74cb4b02cdaa05289cb5607851cd8a08cae5975d56c63f7923",
-          "review_run": 50951177374,
+          "evidence": "Oomman K Varghese (University of Houston, United States) added to the scientific committee. The stored committee is a selected list; no stored entry affected. Reviewed against run 52884020079 text.",
+          "reviewed_hash": "1d3278d7f7adf32c53b52d331f02f87bea0aa672a3305ebab694ebae85a54fab",
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -6687,14 +6652,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "resolved_reason": "content_changed",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       },
       "changed_at": "2026-12-31T02:10:51Z"
@@ -7057,28 +7015,21 @@
       "message": null,
       "checks": {
         "aric-advanced-adsorption-course-kinetic-measurements-using-macroscopic-techniques": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-24T02:40:00Z",
-          "reviewed_hash": "2be454133065027bc189c2759f2c4abd27948937949248a4f8a512d03fb30d86",
-          "evidence": "A school name was added to the site navigation. No stored facts affected. Reviewed against run 51488786214 text.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "bbdeaed5c8b6e92dc6295185363869a13b93fdfb2104c06714fa16c9d6fec595",
+          "evidence": "Only a \"School of Biomedical Sciences\" navigation entry was removed. No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "review_run": 51488786214,
+          "review_run": 52884020079,
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       },
@@ -8793,14 +8744,14 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "aiml-2027-urf": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "1958855a80018c6b39c7dc5e0f27c403bf1488c5b9e429a3124c51481a6bf154",
-          "reviewed_at": "2026-12-28T02:40:00Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "4cd8bbf02ac6fbeca72a5a55022a0caff020fd46a15117b5adc81281673aad04",
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 52207285684,
-          "evidence": "Only the order of related-conference links changed (NextMat-2027 moved within the list). No stored dates, deadlines, location, status or people affected. Reviewed against run 52207285684 text.",
+          "review_run": 52884020079,
+          "evidence": "Headline changed from the first-round abstract deadline (30 December 2026) to \"Second round of Abstract submission ends on April 14, 2027\", matching the Important Dates page. Second-round milestone added; other dates unchanged. Reviewed against run 52884020079 text.",
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -8808,14 +8759,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       }
     },
@@ -9000,14 +8944,14 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "chemistry-world-conference-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "9962d354f3ffc5a601fe892b1c43a573f0495eb058c422bfc54bb19d25fa8484",
-          "reviewed_at": "2026-12-30T02:20:32Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "af275412c1eeecb1ba8010c5c33f09a8c25f3766dcb92ee179cfabe3ca05c08f",
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 52660354066,
-          "evidence": "The first abstract round (29 December 2026) is now marked \"Closed\" and the second round (29 March 2027) \"Open now\"; the next-deadline banner now shows early-bird registration on 31 December 2026. Status updated; all stored dates are unchanged. Reviewed against run 52660354066 text.",
+          "review_run": 52884020079,
+          "evidence": "\"First Round Submission Deadline January 12, 2027 Open now\" (was December 29, 2026 Closed); \"Second Round Submission Deadline April 12, 2027 Upcoming\" (was March 29, 2027). Both milestones updated; final round and registration dates unchanged. Reviewed against run 52884020079 text.",
           "reviewed_fields": [
             "associated_dates",
             "cutoff_times_and_timezones",
@@ -9015,14 +8959,7 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "resolved_reason": "content_changed",
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "resolved_reason": "content_changed"
         }
       }
     },
@@ -9271,14 +9208,14 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "731d2d72c69abbdbeba3d921467d99a11b306d8fe06c5bfd4c6031ea79aae2c4",
-          "reviewed_at": "2026-12-30T02:20:32Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "41477c5fcf4689345cb04cea6db967006073516f47390ac5f40f88d51e0ae876",
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 52660354066,
-          "evidence": "Only the days-remaining countdown changed; 13–14 September 2027 is unchanged. No stored dates, deadlines, location, status or people affected. Reviewed against run 52660354066 text.",
+          "review_run": 52884020079,
+          "evidence": "Only the countdown counters changed (257 to 256 days). No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9286,13 +9223,6 @@
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       }
@@ -9308,14 +9238,14 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "material-science-engineering-2027-conference-series": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_hash": "731d2d72c69abbdbeba3d921467d99a11b306d8fe06c5bfd4c6031ea79aae2c4",
-          "reviewed_at": "2026-12-30T02:20:32Z",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_hash": "41477c5fcf4689345cb04cea6db967006073516f47390ac5f40f88d51e0ae876",
+          "reviewed_at": "2026-12-31T02:45:00Z",
           "review_method": "runner_text",
-          "review_run": 52660354066,
-          "evidence": "Only the days-remaining countdown changed; 13–14 September 2027 is unchanged. No stored dates, deadlines, location, status or people affected. Reviewed against run 52660354066 text.",
+          "review_run": 52884020079,
+          "evidence": "Only the countdown counters changed (257 to 256 days). No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
             "associated_dates",
@@ -9323,13 +9253,6 @@
             "event_status",
             "location",
             "stored_people_roles_affiliations"
-          ],
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
           ]
         }
       }
@@ -9568,12 +9491,12 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "advanced-chemistry-world-congress-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed",
-          "reviewed_at": "2026-12-15T02:30:00Z",
-          "reviewed_hash": "03b21122132c1b2f1eef39214e2010d0979f1c3a1bf442dfdd9c7de60b6c940f",
-          "evidence": "Only rotating marketing links and sample abstract listings changed. No stored dates, deadlines, location, status or people affected. Reviewed against run 49444275789 text.",
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "3cfa8c2dace938ae5abc4155ec5376aef761dd4fa1a7c0b339488722d7f7c145",
+          "evidence": "Only rotating related-conference link lists changed. No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
           "review_method": "runner_text",
           "resolved_reason": "content_changed",
           "reviewed_fields": [
@@ -9583,20 +9506,13 @@
             "location",
             "stored_people_roles_affiliations"
           ],
-          "review_run": 49444275789,
-          "review_invalidated_at": "2026-12-31T02:10:51Z",
+          "review_run": 52884020079,
           "triage": {
             "at": "2026-11-04T09:06:17+00:00",
             "run": 41792669115,
             "reason": "附件diff显示随机SEO标签/往届图库或费率卡片顺序变化；待补安全指纹归一化与回归测试、用附件迁移基准。本批不每天人工结案，不宣称日期或人员已变化。"
           },
-          "reviewed_artifact_hash": "51c0f4b99ba77058eb3bc57a6673f98ba5293961e3f8fa3fe2f2e7b7d8ca905c",
-          "remaining_fields": [
-            "dates",
-            "times",
-            "timezones",
-            "people_roles_affiliations"
-          ]
+          "reviewed_artifact_hash": "51c0f4b99ba77058eb3bc57a6673f98ba5293961e3f8fa3fe2f2e7b7d8ca905c"
         }
       },
       "fingerprint_migration": {
@@ -11727,9 +11643,22 @@
       "changed_at": "2026-12-31T02:10:51Z",
       "checks": {
         "agentic-laboratories-aaai-2027": {
-          "review_required": true,
-          "message": "Official content changed; recognised fields may be updated, but the remaining content requires review.",
-          "reason": "content_changed"
+          "review_required": false,
+          "message": null,
+          "reason": null,
+          "reviewed_at": "2026-12-31T02:45:00Z",
+          "reviewed_hash": "54f45288769e261175469ae944125a094d7ae8cab8de4ee4d606a8a80a319937",
+          "evidence": "A \"Community Activities\" navigation link was added. No stored dates, deadlines, location, status or people affected. Reviewed against run 52884020079 text.",
+          "review_method": "runner_text",
+          "resolved_reason": "content_changed",
+          "review_run": 52884020079,
+          "reviewed_fields": [
+            "associated_dates",
+            "cutoff_times_and_timezones",
+            "event_status",
+            "location",
+            "stored_people_roles_affiliations"
+          ]
         }
       }
     },
